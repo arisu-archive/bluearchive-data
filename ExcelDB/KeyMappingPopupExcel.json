@@ -3891,6 +3891,15 @@
       ]
     },
     {
+      "prefab_name": "UIPopup_JankenReward",
+      "button_name": [
+        "Btn_Ok"
+      ],
+      "key_mapping_id": [
+        "UI_KeyMapping_Common_BtnOK01"
+      ]
+    },
+    {
       "prefab_name": "UIJankenStageLobby",
       "button_name": [
         "UIJankenStageLobby/Front/Right_Bottom/DifficultBtn"
@@ -3955,6 +3964,46 @@
       "key_mapping_id": [
         "UI_KeyMapping_RecommendPage_Btn_Left",
         "UI_KeyMapping_RecommendPage_Btn_Right"
+      ]
+    },
+    {
+      "prefab_name": "UIPopup_RecruitMileageRewardInfo",
+      "button_name": [
+        "Btn_Ok",
+        "Popup/Tab"
+      ],
+      "key_mapping_id": [
+        "UI_KeyMapping_Common_BtnOK01",
+        "Tab_UIPopup_RecruitMileageRewardInfo"
+      ]
+    },
+    {
+      "prefab_name": "UIPopup_GachaDesc",
+      "button_name": [
+        "Btn_1"
+      ],
+      "key_mapping_id": [
+        "UI_KeyMapping_Common_BtnOK01"
+      ]
+    },
+    {
+      "prefab_name": "UIPermanentRaidLobby",
+      "button_name": [
+        "UIPermanentRaidLobby/Front/Btn_Arrow/Btn_prev",
+        "UIPermanentRaidLobby/Front/Btn_Arrow/Btn_Next"
+      ],
+      "key_mapping_id": [
+        "UI_KeyMapping_UIPermanentRaidLobby_Btn_Left",
+        "UI_KeyMapping_UIPermanentRaidLobby_Btn_Right"
+      ]
+    },
+    {
+      "prefab_name": "UIPopup_AutoSelect_Product_CharList",
+      "button_name": [
+        "Btn_Ok"
+      ],
+      "key_mapping_id": [
+        "UI_KeyMapping_Common_BtnOK06_Controller"
       ]
     }
   ]

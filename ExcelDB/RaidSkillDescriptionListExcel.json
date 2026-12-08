@@ -2525,6 +2525,43 @@
       ]
     },
     {
+      "boss_group": "Perorozilla",
+      "difficulty": "Lunatic",
+      "phase_name_override_key": "",
+      "skill_group_id": [
+        "Perorozilla01LunaticEx01",
+        "Perorozilla01LunaticEx02",
+        "Perorozilla01LunaticEx03",
+        "Perorozilla01LunaticEx09",
+        "Perorozilla01LunaticEx10",
+        "Perorozilla01LunaticPassive02"
+      ],
+      "skill_use_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
       "boss_group": "Perorozilla_Outdoor",
       "difficulty": "Normal",
       "phase_name_override_key": "",
