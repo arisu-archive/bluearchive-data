@@ -3449,6 +3449,47 @@
       ]
     },
     {
+      "boss_group": "HOD_Indoor",
+      "difficulty": "Lunatic",
+      "phase_name_override_key": "",
+      "skill_group_id": [
+        "HODEx03_NotUse_Torment",
+        "HODPassive01_Lunatic",
+        "HODLunaticPassive02",
+        "HODInsaneEx01",
+        "HODInsaneEx02",
+        "HODInsaneEx04",
+        "HODLunaticEx05"
+      ],
+      "skill_use_phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "show_skill_slot": [
+        1,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "highlight_resource": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
       "boss_group": "Goz",
       "difficulty": "Normal",
       "phase_name_override_key": "",

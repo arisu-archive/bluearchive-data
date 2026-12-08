@@ -911,6 +911,462 @@
         10000,
         2000
       ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280001,
+      "dice_group": 90082800,
+      "dice_result": 1,
+      "prob": 1666,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -1328,
+        -250
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280002,
+      "dice_group": 90082800,
+      "dice_result": 2,
+      "prob": 1666,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -1328,
+        -250
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280003,
+      "dice_group": 90082800,
+      "dice_result": 3,
+      "prob": 1667,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -1328,
+        -250
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280004,
+      "dice_group": 90082800,
+      "dice_result": 4,
+      "prob": 1667,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -830,
+        250
+      ],
+      "prob_modify_limit": [
+        0,
+        3333
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280005,
+      "dice_group": 90082800,
+      "dice_result": 5,
+      "prob": 1667,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -830,
+        250
+      ],
+      "prob_modify_limit": [
+        0,
+        3334
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280006,
+      "dice_group": 90082800,
+      "dice_result": 6,
+      "prob": 1667,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        5644,
+        250
+      ],
+      "prob_modify_limit": [
+        10000,
+        3333
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280101,
+      "dice_group": 90082801,
+      "dice_result": 1,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -1000,
+        -200
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280102,
+      "dice_group": 90082801,
+      "dice_result": 2,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -1000,
+        -200
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280103,
+      "dice_group": 90082801,
+      "dice_result": 3,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -1000,
+        -200
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280104,
+      "dice_group": 90082801,
+      "dice_result": 4,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -625,
+        -200
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280105,
+      "dice_group": 90082801,
+      "dice_result": 5,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -625,
+        200
+      ],
+      "prob_modify_limit": [
+        0,
+        2500
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280106,
+      "dice_group": 90082801,
+      "dice_result": 6,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -625,
+        200
+      ],
+      "prob_modify_limit": [
+        0,
+        2500
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280107,
+      "dice_group": 90082801,
+      "dice_result": 7,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -250,
+        200
+      ],
+      "prob_modify_limit": [
+        0,
+        2500
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280108,
+      "dice_group": 90082801,
+      "dice_result": 8,
+      "prob": 1250,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        5125,
+        200
+      ],
+      "prob_modify_limit": [
+        10000,
+        2500
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280201,
+      "dice_group": 90082802,
+      "dice_result": 1,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -800,
+        -150
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280202,
+      "dice_group": 90082802,
+      "dice_result": 2,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -800,
+        -150
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280203,
+      "dice_group": 90082802,
+      "dice_result": 3,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -800,
+        -150
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280204,
+      "dice_group": 90082802,
+      "dice_result": 4,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -500,
+        -150
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280205,
+      "dice_group": 90082802,
+      "dice_result": 5,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -500,
+        -150
+      ],
+      "prob_modify_limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280206,
+      "dice_group": 90082802,
+      "dice_result": 6,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -500,
+        150
+      ],
+      "prob_modify_limit": [
+        0,
+        2000
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280207,
+      "dice_group": 90082802,
+      "dice_result": 7,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -200,
+        150
+      ],
+      "prob_modify_limit": [
+        0,
+        2000
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280208,
+      "dice_group": 90082802,
+      "dice_result": 8,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -200,
+        150
+      ],
+      "prob_modify_limit": [
+        0,
+        2000
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280209,
+      "dice_group": 90082802,
+      "dice_result": 9,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        -200,
+        150
+      ],
+      "prob_modify_limit": [
+        0,
+        2000
+      ]
+    },
+    {
+      "event_content_id": 900828,
+      "unique_id": 9008280210,
+      "dice_group": 90082802,
+      "dice_result": 10,
+      "prob": 1000,
+      "prob_modify_condition": [
+        1,
+        2
+      ],
+      "prob_modify_value": [
+        4500,
+        150
+      ],
+      "prob_modify_limit": [
+        10000,
+        2000
+      ]
     }
   ]
 }

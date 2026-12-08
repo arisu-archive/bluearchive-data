@@ -5748,6 +5748,55 @@
       "echelon_extension_type": 0
     },
     {
+      "id": 1068,
+      "use_boss_index": false,
+      "use_boss_ai_phase_sync": true,
+      "raid_boss_group": "HOD_Indoor",
+      "portrait_path": "UIs/02_Tactics/06_Raid/Boss_Portrait_HOD_Insane_Lobby",
+      "bg_path": "UIs/02_Tactics/06_Raid/Boss_Portrait_HOD_LobbyBG_Indoor",
+      "raid_character_id": 7306800,
+      "boss_character_id": [
+        7306800
+      ],
+      "difficulty": 7,
+      "difficulty_open_condition": false,
+      "max_player_count": 1,
+      "raid_room_life_time": 3600000,
+      "extra_room_life_time": 600000,
+      "battle_duration": 240000,
+      "ground_id": 207300008,
+      "raid_boss_group_type": 7,
+      "enter_time_line": "",
+      "tactic_environment": 0,
+      "default_clear_score": 17710000,
+      "maximum_score": 10368000,
+      "per_second_minus_score": 28800,
+      "hp_percent_score": 26315000,
+      "minimum_acquisition_score": 44025000,
+      "maximum_acquisition_score": 54393000,
+      "raid_reward_group_id": 707,
+      "battle_ready_timeline_path": [
+        "Timeline/Timeline_Hod_Indoor_Insane_OP",
+        "Timeline/Timeline_Hod_Indoor_Insane_PhaseChange"
+      ],
+      "battle_ready_timeline_phase_start": [
+        0,
+        2
+      ],
+      "battle_ready_timeline_phase_end": [
+        1,
+        3
+      ],
+      "victory_timeline_path": "Timeline/Timeline_Victory",
+      "phase_change_timeline_path": "-1",
+      "time_line_phase": 2,
+      "enter_scenario_key": 0,
+      "clear_scenario_key": 0,
+      "show_skill_card": true,
+      "boss_bg_info_key": 2223988532,
+      "echelon_extension_type": 0
+    },
+    {
       "id": 1071,
       "use_boss_index": false,
       "use_boss_ai_phase_sync": false,

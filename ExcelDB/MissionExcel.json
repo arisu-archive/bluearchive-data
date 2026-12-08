@@ -96013,6 +96013,49 @@
       ]
     },
     {
+      "id": 101255,
+      "category": 3,
+      "description": 1100109661,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 101000,
+      "pre_mission_id": [
+        101176
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UIRaidLobby",
+        "UIEliminateRaidLobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 45,
+      "complete_condition_count": 1,
+      "complete_condition_parameter": [
+        1068
+      ],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        100
+      ]
+    },
+    {
       "id": 101178,
       "category": 3,
       "description": 2552244703,
@@ -147580,6 +147623,46 @@
       ],
       "mission_reward_parcel_id": [
         302309
+      ],
+      "mission_reward_amount": [
+        1
+      ]
+    },
+    {
+      "id": 390109,
+      "category": 3,
+      "description": 3993341962,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 390012,
+      "pre_mission_id": [],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UIStageSelect|1021103"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 78,
+      "complete_condition_count": 1,
+      "complete_condition_parameter": [
+        1021103
+      ],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        13
+      ],
+      "mission_reward_parcel_id": [
+        211322
       ],
       "mission_reward_amount": [
         1
