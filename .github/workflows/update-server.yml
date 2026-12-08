@@ -127,22 +127,6 @@ jobs:
             scripts
             key-tools
 
-      - name: Set up Go
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
-        with:
-          go-version: "1.26.2"
-
-      - name: Install assets-dumper
-        env:
-          ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
-          GOBIN: ${{ runner.temp }}/bin
-        run: |
-          if [[ ! "$ASSETS_DUMPER_VERSION" =~ ^(latest|[0-9a-f]{40})$ ]]; then
-            echo "::error title=Invalid assets-dumper Version::Invalid assets_dumper_version: $ASSETS_DUMPER_VERSION"
-            exit 1
-          fi
-          GOPRIVATE=github.com/arisu-archive go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION}"
-
       - name: Read key tool version
         id: key-tool-version
         env:
@@ -166,6 +150,22 @@ jobs:
             exit 1
           fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Go
+        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
+        with:
+          go-version: "1.26.2"
+
+      - name: Install assets-dumper
+        env:
+          ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
+          GOBIN: ${{ runner.temp }}/bin
+        run: |
+          if [[ ! "$ASSETS_DUMPER_VERSION" =~ ^(latest|[0-9a-f]{40})$ ]]; then
+            echo "::error title=Invalid assets-dumper Version::Invalid assets_dumper_version: $ASSETS_DUMPER_VERSION"
+            exit 1
+          fi
+          GOPRIVATE=github.com/arisu-archive go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION}"
 
       - name: Cache key tool
         id: cache-key-tool

@@ -272,6 +272,36 @@ class GetVersionScriptTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
         self.assertEqual(outputs.get("skip"), "true")
 
+    def test_client_part_uses_text_before_first_hyphen(self) -> None:
+        result, outputs, gh_calls = self._run_script(
+            server="japan",
+            server_version="1.75.479435-r98-hotfix",
+            current_file_content="1.75.479435-r98_prev",
+            expected_client_version="1.75.479435",
+            force_update="false",
+            release_exists=False,
+        )
+        self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+        self.assertEqual(outputs.get("skip"), "false")
+        self.assertEqual(outputs.get("version"), "1.75.479435-r98-hotfix")
+        self.assertEqual(len(gh_calls), 1)
+        self.assertIn("japan-1.75.479435-r98-hotfix", gh_calls[0])
+
+    def test_cron_existing_release_skips(self) -> None:
+        result, outputs, gh_calls = self._run_script(
+            server="global",
+            server_version="1.96.484093-1812",
+            current_file_content="1.96.484093-1811",
+            expected_client_version="",
+            force_update="false",
+            release_exists=True,
+        )
+        self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+        self.assertEqual(outputs.get("skip"), "true")
+        self.assertEqual(outputs.get("version"), "1.96.484093-1812")
+        self.assertEqual(len(gh_calls), 1)
+        self.assertIn("global-1.96.484093-1812", gh_calls[0])
+
 
 if __name__ == "__main__":
     unittest.main()
