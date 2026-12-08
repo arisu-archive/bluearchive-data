@@ -44,7 +44,7 @@ jobs:
         run: |
           set -euo pipefail
           export LC_ALL=C
-          shopt -s nullglob
+          shopt -s nullglob dotglob
           files=(key-tools/*.txt)
           if (( ${#files[@]} == 0 )); then
             echo "No key-tools/*.txt files found" >&2

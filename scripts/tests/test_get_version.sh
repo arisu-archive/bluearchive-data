@@ -21,6 +21,7 @@ LAST_STDOUT=""
 LAST_STDERR=""
 LAST_OUTPUT_FILE=""
 LAST_GH_LOG=""
+LAST_DUMPER_LOG=""
 
 run_case() {
   local server="global"
@@ -100,6 +101,7 @@ run_case() {
   cat > "$bin_dir/assets-dumper" <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
+printf '%s\n' "$*" >> "$RUNNER_TEMP/dumper_calls.log"
 for arg in "$@"; do
   if [[ "$arg" == "--without-patch" ]]; then
     cat "$RUNNER_TEMP/stub_version_without_patch"
@@ -137,6 +139,7 @@ EOF
 
   LAST_OUTPUT_FILE="$case_dir/github_output.txt"
   LAST_GH_LOG="$case_dir/gh_calls.log"
+  LAST_DUMPER_LOG="$case_dir/dumper_calls.log"
   : > "$LAST_OUTPUT_FILE"
 
   local stdout_file="$case_dir/stdout.txt"
@@ -144,7 +147,7 @@ EOF
 
   LAST_RC=0
   (
-    cd "$work_dir"
+    cd "$work_dir" &&
     PATH="$bin_dir:$PATH" \
     RUNNER_TEMP="$case_dir" \
     GITHUB_OUTPUT="$LAST_OUTPUT_FILE" \
@@ -190,6 +193,14 @@ gh_call_count() {
   wc -l < "$LAST_GH_LOG" | tr -d ' '
 }
 
+dumper_call_count() {
+  if [[ ! -f "$LAST_DUMPER_LOG" ]]; then
+    printf '0'
+    return
+  fi
+  wc -l < "$LAST_DUMPER_LOG" | tr -d ' '
+}
+
 record_ok() {
   local name="$1"
   PASS_COUNT=$((PASS_COUNT + 1))
@@ -221,10 +232,14 @@ test_expected_client_version_mismatch_exits_nonzero() {
 
   if [[ "$LAST_RC" -ne 1 ]]; then
     record_fail "$name" "expected exit 1, got $LAST_RC"
-  elif [[ "$LAST_STDOUT" != *"::error"* ]]; then
-    record_fail "$name" "expected ::error in stdout"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
+  elif [[ "$LAST_STDOUT" != *"::error title=Client Version Mismatch::"* ]]; then
+    record_fail "$name" "expected Client Version Mismatch ::error in stdout"
   elif has_output "skip"; then
     record_fail "$name" "expected no skip output, got skip=$(get_output skip)"
+  elif [[ "$(gh_call_count)" -ne 0 ]]; then
+    record_fail "$name" "expected 0 gh calls, got $(gh_call_count)"
   else
     record_ok "$name"
   fi
@@ -242,6 +257,8 @@ test_new_client_version_without_expectation_skips_for_release_chain() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "true" ]]; then
     record_fail "$name" "expected skip=true, got '$(get_output skip)'"
   elif [[ "$(get_output version)" != "1.96.484093-1811" ]]; then
@@ -269,6 +286,8 @@ test_same_client_new_resource_suffix_proceeds() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "false" ]]; then
     record_fail "$name" "expected skip=false, got '$(get_output skip)'"
   elif [[ "$(get_output version)" != "1.96.484093-1812" ]]; then
@@ -277,7 +296,7 @@ test_same_client_new_resource_suffix_proceeds() {
     record_fail "$name" "expected version_without_patch=1.96.484093, got '$(get_output version_without_patch)'"
   elif [[ "$(gh_call_count)" -ne 1 ]]; then
     record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
-  elif ! grep -q "global-1.96.484093-1812" "$LAST_GH_LOG"; then
+  elif ! grep -Fq "global-1.96.484093-1812" "$LAST_GH_LOG"; then
     record_fail "$name" "expected gh call for global-1.96.484093-1812"
   else
     record_ok "$name"
@@ -297,13 +316,15 @@ test_existing_release_skips() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "true" ]]; then
     record_fail "$name" "expected skip=true, got '$(get_output skip)'"
   elif [[ "$(get_output version)" != "1.96.484093-1811" ]]; then
     record_fail "$name" "expected version=1.96.484093-1811, got '$(get_output version)'"
   elif [[ "$(gh_call_count)" -ne 1 ]]; then
     record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
-  elif ! grep -q "global-1.96.484093-1811" "$LAST_GH_LOG"; then
+  elif ! grep -Fq "global-1.96.484093-1811" "$LAST_GH_LOG"; then
     record_fail "$name" "expected gh call for global-1.96.484093-1811"
   else
     record_ok "$name"
@@ -320,10 +341,14 @@ test_invalid_error_522_body_exits_nonzero() {
 
   if [[ "$LAST_RC" -ne 1 ]]; then
     record_fail "$name" "expected exit 1, got $LAST_RC"
-  elif [[ "$LAST_STDOUT" != *"::error"* ]]; then
-    record_fail "$name" "expected ::error in stdout"
+  elif [[ "$(dumper_call_count)" -ne 1 ]]; then
+    record_fail "$name" "expected 1 assets-dumper call, got $(dumper_call_count)"
+  elif [[ "$LAST_STDOUT" != *"::error title=Invalid Resources Version::"* ]]; then
+    record_fail "$name" "expected Invalid Resources Version ::error in stdout"
   elif has_output "skip"; then
     record_fail "$name" "expected no skip output"
+  elif [[ "$(gh_call_count)" -ne 0 ]]; then
+    record_fail "$name" "expected 0 gh calls, got $(gh_call_count)"
   else
     record_ok "$name"
   fi
@@ -340,10 +365,14 @@ test_expected_client_version_mismatch_fails_even_with_force_update() {
 
   if [[ "$LAST_RC" -ne 1 ]]; then
     record_fail "$name" "expected exit 1, got $LAST_RC"
-  elif [[ "$LAST_STDOUT" != *"::error"* ]]; then
-    record_fail "$name" "expected ::error in stdout"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
+  elif [[ "$LAST_STDOUT" != *"::error title=Client Version Mismatch::"* ]]; then
+    record_fail "$name" "expected Client Version Mismatch ::error in stdout"
   elif has_output "skip"; then
     record_fail "$name" "expected no skip output"
+  elif [[ "$(gh_call_count)" -ne 0 ]]; then
+    record_fail "$name" "expected 0 gh calls, got $(gh_call_count)"
   else
     record_ok "$name"
   fi
@@ -360,6 +389,8 @@ test_matching_expected_client_version_proceeds_when_release_missing() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "false" ]]; then
     record_fail "$name" "expected skip=false, got '$(get_output skip)'"
   elif [[ "$(get_output version)" != "1.75.479435-r98_m81s8lujoe758v7hx7q3" ]]; then
@@ -368,7 +399,7 @@ test_matching_expected_client_version_proceeds_when_release_missing() {
     record_fail "$name" "unexpected version_without_patch '$(get_output version_without_patch)'"
   elif [[ "$(gh_call_count)" -ne 1 ]]; then
     record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
-  elif ! grep -q "japan-1.75.479435-r98_m81s8lujoe758v7hx7q3" "$LAST_GH_LOG"; then
+  elif ! grep -Fq "japan-1.75.479435-r98_m81s8lujoe758v7hx7q3" "$LAST_GH_LOG"; then
     record_fail "$name" "expected gh call for japan-1.75.479435-r98_m81s8lujoe758v7hx7q3"
   else
     record_ok "$name"
@@ -387,6 +418,8 @@ test_force_update_overrides_client_change_and_existing_release() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "false" ]]; then
     record_fail "$name" "expected skip=false, got '$(get_output skip)'"
   elif [[ "$(gh_call_count)" -ne 0 ]]; then
@@ -407,8 +440,12 @@ test_same_version_as_current_skips() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "true" ]]; then
     record_fail "$name" "expected skip=true, got '$(get_output skip)'"
+  elif [[ "$(gh_call_count)" -ne 1 ]]; then
+    record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
   else
     record_ok "$name"
   fi
@@ -424,8 +461,12 @@ test_gh_unexpected_error_fails_closed() {
 
   if [[ "$LAST_RC" -ne 1 ]]; then
     record_fail "$name" "expected exit 1, got $LAST_RC"
-  elif [[ "$LAST_STDOUT" != *"::error"* ]]; then
-    record_fail "$name" "expected ::error in stdout"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
+  elif [[ "$(gh_call_count)" -ne 1 ]]; then
+    record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
+  elif [[ "$LAST_STDOUT" != *"::error title=Release Check Failed::"* || "$LAST_STDOUT" != *"HTTP 500: Internal Server Error"* ]]; then
+    record_fail "$name" "expected Release Check Failed ::error with HTTP 500 in stdout"
   elif has_output "skip"; then
     record_fail "$name" "expected no skip output"
   else
@@ -442,10 +483,14 @@ test_empty_version_with_expectation_exits_nonzero() {
 
   if [[ "$LAST_RC" -ne 1 ]]; then
     record_fail "$name" "expected exit 1, got $LAST_RC"
-  elif [[ "$LAST_STDOUT" != *"::error"* ]]; then
-    record_fail "$name" "expected ::error in stdout"
+  elif [[ "$(dumper_call_count)" -ne 1 ]]; then
+    record_fail "$name" "expected 1 assets-dumper call, got $(dumper_call_count)"
+  elif [[ "$LAST_STDOUT" != *"::error title=Client Version Mismatch::"* ]]; then
+    record_fail "$name" "expected Client Version Mismatch ::error in stdout"
   elif has_output "skip"; then
     record_fail "$name" "expected no skip output"
+  elif [[ "$(gh_call_count)" -ne 0 ]]; then
+    record_fail "$name" "expected 0 gh calls, got $(gh_call_count)"
   else
     record_ok "$name"
   fi
@@ -460,8 +505,12 @@ test_empty_version_without_expectation_skips() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 1 ]]; then
+    record_fail "$name" "expected 1 assets-dumper call, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "true" ]]; then
     record_fail "$name" "expected skip=true, got '$(get_output skip)'"
+  elif [[ "$(gh_call_count)" -ne 0 ]]; then
+    record_fail "$name" "expected 0 gh calls, got $(gh_call_count)"
   else
     record_ok "$name"
   fi
@@ -478,13 +527,15 @@ test_client_part_uses_text_before_first_hyphen() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "false" ]]; then
     record_fail "$name" "expected skip=false, got '$(get_output skip)'"
   elif [[ "$(get_output version)" != "1.75.479435-r98-hotfix" ]]; then
     record_fail "$name" "unexpected version '$(get_output version)'"
   elif [[ "$(gh_call_count)" -ne 1 ]]; then
     record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
-  elif ! grep -q "japan-1.75.479435-r98-hotfix" "$LAST_GH_LOG"; then
+  elif ! grep -Fq "japan-1.75.479435-r98-hotfix" "$LAST_GH_LOG"; then
     record_fail "$name" "expected gh call for japan-1.75.479435-r98-hotfix"
   else
     record_ok "$name"
@@ -503,19 +554,22 @@ test_cron_existing_release_skips() {
 
   if [[ "$LAST_RC" -ne 0 ]]; then
     record_fail "$name" "expected exit 0, got $LAST_RC"
+  elif [[ "$(dumper_call_count)" -ne 2 ]]; then
+    record_fail "$name" "expected 2 assets-dumper calls, got $(dumper_call_count)"
   elif [[ "$(get_output skip)" != "true" ]]; then
     record_fail "$name" "expected skip=true, got '$(get_output skip)'"
   elif [[ "$(get_output version)" != "1.96.484093-1812" ]]; then
     record_fail "$name" "unexpected version '$(get_output version)'"
   elif [[ "$(gh_call_count)" -ne 1 ]]; then
     record_fail "$name" "expected 1 gh call, got $(gh_call_count)"
-  elif ! grep -q "global-1.96.484093-1812" "$LAST_GH_LOG"; then
+  elif ! grep -Fq "global-1.96.484093-1812" "$LAST_GH_LOG"; then
     record_fail "$name" "expected gh call for global-1.96.484093-1812"
   else
     record_ok "$name"
   fi
 }
 
+EXPECTED_TESTS=14
 test_expected_client_version_mismatch_exits_nonzero
 test_new_client_version_without_expectation_skips_for_release_chain
 test_same_client_new_resource_suffix_proceeds
@@ -532,6 +586,6 @@ test_client_part_uses_text_before_first_hyphen
 test_cron_existing_release_skips
 
 printf '\nSummary: %d passed, %d failed\n' "$PASS_COUNT" "$FAIL_COUNT"
-if (( FAIL_COUNT > 0 )); then
+if (( FAIL_COUNT > 0 || PASS_COUNT != EXPECTED_TESTS )); then
   exit 1
 fi
