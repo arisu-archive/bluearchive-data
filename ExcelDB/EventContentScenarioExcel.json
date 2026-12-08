@@ -16630,15 +16630,9 @@
       "recollection_summary_localize_scenario_id": 1365677961,
       "recollection_resource": "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_837_01",
       "is_recollection_horizon": true,
-      "reward_parcel_type": [
-        2
-      ],
-      "reward_id": [
-        3
-      ],
-      "reward_amount": [
-        10
-      ]
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
     },
     {
       "id": 604,
@@ -16660,15 +16654,9 @@
       "recollection_summary_localize_scenario_id": 1607164129,
       "recollection_resource": "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_837_02",
       "is_recollection_horizon": true,
-      "reward_parcel_type": [
-        2
-      ],
-      "reward_id": [
-        3
-      ],
-      "reward_amount": [
-        10
-      ]
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
     },
     {
       "id": 605,
@@ -16690,15 +16678,9 @@
       "recollection_summary_localize_scenario_id": 258391677,
       "recollection_resource": "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_837_03",
       "is_recollection_horizon": true,
-      "reward_parcel_type": [
-        2
-      ],
-      "reward_id": [
-        3
-      ],
-      "reward_amount": [
-        10
-      ]
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
     },
     {
       "id": 606,
@@ -16720,15 +16702,9 @@
       "recollection_summary_localize_scenario_id": 1619600820,
       "recollection_resource": "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_837_04",
       "is_recollection_horizon": true,
-      "reward_parcel_type": [
-        2
-      ],
-      "reward_id": [
-        3
-      ],
-      "reward_amount": [
-        10
-      ]
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
     },
     {
       "id": 607,
@@ -16750,15 +16726,9 @@
       "recollection_summary_localize_scenario_id": 2174503687,
       "recollection_resource": "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_837_05",
       "is_recollection_horizon": true,
-      "reward_parcel_type": [
-        2
-      ],
-      "reward_id": [
-        3
-      ],
-      "reward_amount": [
-        10
-      ]
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
     },
     {
       "id": 608,
@@ -26148,6 +26118,318 @@
       "is_omnibus": false,
       "scenario_group_id": [
         10055200
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 927,
+      "event_content_id": 861,
+      "return_scenario_play": true,
+      "replay_display_group": 61,
+      "order": 1,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056005
+      ],
+      "scenario_condition_type": 1,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 928,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 2,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056010
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 929,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 3,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056020
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 930,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 4,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056030
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 931,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 5,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056040
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 932,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 6,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056050
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 933,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 7,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056060
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 934,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 8,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056070
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 935,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 9,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056080
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 936,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 10,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056090
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 937,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 11,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056100
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 938,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 12,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056105
+      ],
+      "scenario_condition_type": 0,
+      "condition_amount": 0,
+      "condition_event_content_id": 0,
+      "cleared_scenario_group_id": 0,
+      "recollection_summary_localize_scenario_id": 0,
+      "recollection_resource": "",
+      "is_recollection_horizon": false,
+      "reward_parcel_type": [],
+      "reward_id": [],
+      "reward_amount": []
+    },
+    {
+      "id": 939,
+      "event_content_id": 861,
+      "return_scenario_play": false,
+      "replay_display_group": 61,
+      "order": 13,
+      "recollection_number": 0,
+      "is_recollection": false,
+      "is_meetup": false,
+      "is_omnibus": false,
+      "scenario_group_id": [
+        10056110
       ],
       "scenario_condition_type": 0,
       "condition_amount": 0,
