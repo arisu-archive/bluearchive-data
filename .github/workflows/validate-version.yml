@@ -24,21 +24,28 @@ jobs:
 
       - name: Validate version files
         run: |
-          python3 - <<'PY'
-          import pathlib
-          import re
-          import sys
-
-          pattern = re.compile(r"^[0-9]+(\.[0-9]+)+-[A-Za-z0-9._-]+$")
-          for name in ("global.txt", "japan.txt"):
-              path = pathlib.Path(name)
-              if not path.is_file():
-                  sys.exit(f"Missing version file: {name}")
-              raw = path.read_text(encoding="utf-8")
-              if "\r" in raw:
-                  sys.exit(f"Invalid line ending in {name}")
-              if raw.endswith("\n"):
-                  raw = raw[:-1]
-              if "\n" in raw or not pattern.fullmatch(raw):
-                  sys.exit(f"Invalid version in {name}: {raw!r}")
-          PY
+          set -euo pipefail
+          export LC_ALL=C
+          pattern='^[0-9]+(\.[0-9]+)+-[A-Za-z0-9._-]+$'
+          for name in global.txt japan.txt; do
+            if [[ ! -f "$name" ]]; then
+              echo "Missing version file: $name" >&2
+              exit 1
+            fi
+            raw=$(cat "$name"; printf x)
+            raw=${raw%x}
+            byte_len=$(wc -c < "$name")
+            if (( byte_len != ${#raw} )); then
+              echo "Invalid NUL byte in $name" >&2
+              exit 1
+            fi
+            if [[ "$raw" == *$'\r'* ]]; then
+              echo "Invalid line ending in $name" >&2
+              exit 1
+            fi
+            raw=${raw%$'\n'}
+            if [[ "$raw" == *$'\n'* || ! "$raw" =~ $pattern ]]; then
+              echo "Invalid version in $name: $raw" >&2
+              exit 1
+            fi
+          done
