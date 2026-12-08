@@ -27108,6 +27108,146 @@
       "voice_hash": []
     },
     {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 1047306432,
+      "state_name": "Base Layer.VitalDyingIng",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 1,
+      "delay": 0,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 30,
+      "audio_clip_path": [],
+      "voice_hash": [
+        3436375298
+      ]
+    },
+    {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 4198288525,
+      "state_name": "Base Layer.Normal.AttackIng",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.73,
+      "delay": 0,
+      "random_pitch_min": -1,
+      "random_pitch_max": 1,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_SMG_01",
+        "SFX_Common_SMG_02",
+        "SFX_Common_SMG_03",
+        "SFX_Common_SMG_04",
+        "SFX_Common_SMG_05"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 2495071527,
+      "state_name": "Base Layer.Normal.Reload",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 1,
+      "delay": 0.12,
+      "random_pitch_min": 0,
+      "random_pitch_max": 1,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_SMG_CH0339_Normal_Reload_01",
+        "SFX_Common_SMG_CH0339_Normal_Reload_02",
+        "SFX_Common_SMG_CH0339_Normal_Reload_03"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 199563541,
+      "state_name": "Base Layer.Kneel.AttackIng",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.73,
+      "delay": 0,
+      "random_pitch_min": -1,
+      "random_pitch_max": 1,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_SMG_01",
+        "SFX_Common_SMG_02",
+        "SFX_Common_SMG_03",
+        "SFX_Common_SMG_04",
+        "SFX_Common_SMG_05"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 3226339727,
+      "state_name": "Base Layer.Kneel.Reload",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 1,
+      "delay": 0.2,
+      "random_pitch_min": 0,
+      "random_pitch_max": 1,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_SMG_CH0339_Kneel_Reload_01",
+        "SFX_Common_SMG_CH0339_Kneel_Reload_02",
+        "SFX_Common_SMG_CH0339_Kneel_Reload_03"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 1931956606,
+      "state_name": "Base Layer.Kneel.AttackStart",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.6,
+      "delay": 0.2,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_SMG_CH0339_Kneel_Attack_Start_01",
+        "SFX_Common_SMG_CH0339_Kneel_Attack_Start_02"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 3050032246,
+      "voice_name_prefix": "CH0339_Controller",
+      "state_name_hash": 2144217603,
+      "state_name": "Base Layer.Kneel.AttackEnd",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.6,
+      "delay": 0.3,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_SMG_CH0339_Kneel_Attack_End_01",
+        "SFX_Common_SMG_CH0339_Kneel_Attack_End_02"
+      ],
+      "voice_hash": []
+    },
+    {
       "controller_name_hash": 1727647704,
       "voice_name_prefix": "EN0002_Controller",
       "state_name_hash": 4198288525,

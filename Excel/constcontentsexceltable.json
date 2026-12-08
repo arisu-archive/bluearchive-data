@@ -5,12 +5,14 @@
       "search_update_time": 0.1,
       "lobby_day_time_from": 7,
       "lobby_night_time_from": 19,
-      "character_usage_raid_recent_season": 0,
-      "character_usage_eliminate_raid_recent_season": 0,
-      "character_usage_min_sample_difficulty": 0,
-      "character_usage_min_account_sample_count": 0,
-      "character_usage_raw_data_retention_in_days": 0,
-      "character_usage_aggregate_cycle_in_hours": 0
+      "character_usage_raid_recent_season": 6,
+      "character_usage_eliminate_raid_recent_season": 6,
+      "character_usage_min_sample_difficulty": 5,
+      "character_usage_min_account_sample_count": 1000,
+      "character_usage_raw_data_retention_in_days": 180,
+      "character_usage_aggregate_cycle_in_hours": 1,
+      "voice_mail_character_cool_time_day": 3,
+      "permanent_mini_game_initials": "YOU"
     }
   ]
 }

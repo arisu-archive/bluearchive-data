@@ -8163,6 +8163,112 @@
       ]
     },
     {
+      "id": 10154,
+      "image_path": "UIs/01_Common/04_Weapon/Weapon_Icon_CH0339",
+      "set_recipe": 0,
+      "stat_level_up_type": 0,
+      "attack_power": 125,
+      "attack_power100": 1250,
+      "max_hp": 1335,
+      "max_hp100": 13352,
+      "heal_power": 140,
+      "heal_power100": 1395,
+      "unlock": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "recipe_id": [
+        10154300,
+        10154301,
+        10154302,
+        10154303
+      ],
+      "max_level": [
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "learn_skill_slot": [
+        "None",
+        "Passive01",
+        "None",
+        "None",
+        "None"
+      ],
+      "stat_type": [
+        0,
+        0,
+        20,
+        78,
+        0
+      ],
+      "stat_value": [
+        0,
+        0,
+        1,
+        1000,
+        0
+      ]
+    },
+    {
+      "id": 10155,
+      "image_path": "UIs/01_Common/04_Weapon/Weapon_Icon_26004",
+      "set_recipe": 0,
+      "stat_level_up_type": 0,
+      "attack_power": 129,
+      "attack_power100": 1293,
+      "max_hp": 600,
+      "max_hp100": 6001,
+      "heal_power": 0,
+      "heal_power100": 0,
+      "unlock": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "recipe_id": [
+        10155300,
+        10155301,
+        10155302,
+        10155303
+      ],
+      "max_level": [
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "learn_skill_slot": [
+        "None",
+        "Passive01",
+        "None",
+        "None",
+        "None"
+      ],
+      "stat_type": [
+        0,
+        0,
+        20,
+        50,
+        0
+      ],
+      "stat_value": [
+        0,
+        0,
+        1,
+        1000,
+        0
+      ]
+    },
+    {
       "id": 13000,
       "image_path": "UIs/01_Common/04_Weapon/Weapon_Icon_13000",
       "set_recipe": 0,
@@ -13432,6 +13538,59 @@
         20063301,
         20063302,
         20063303
+      ],
+      "max_level": [
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "learn_skill_slot": [
+        "None",
+        "Passive01",
+        "None",
+        "None",
+        "None"
+      ],
+      "stat_type": [
+        0,
+        0,
+        22,
+        89,
+        0
+      ],
+      "stat_value": [
+        0,
+        0,
+        1,
+        5000,
+        0
+      ]
+    },
+    {
+      "id": 20064,
+      "image_path": "UIs/01_Common/04_Weapon/Weapon_Icon_CH0340",
+      "set_recipe": 0,
+      "stat_level_up_type": 0,
+      "attack_power": 105,
+      "attack_power100": 1051,
+      "max_hp": 654,
+      "max_hp100": 6537,
+      "heal_power": 196,
+      "heal_power100": 1964,
+      "unlock": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "recipe_id": [
+        20064300,
+        20064301,
+        20064302,
+        20064303
       ],
       "max_level": [
         30,
