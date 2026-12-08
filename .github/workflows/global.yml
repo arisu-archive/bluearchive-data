@@ -11,10 +11,19 @@ on:
         required: false
         default: false
         description: Force update the game version
+      expected_client_version:
+        type: string
+        required: false
+        default: ""
+        description: Expected game client version (text before the first hyphen)
+      assets_dumper_version:
+        type: string
+        required: false
+        default: "latest"
+        description: Version or commit SHA of assets-dumper to install
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   update:
@@ -24,5 +33,8 @@ jobs:
       download_filter: "{Preload/TableBundles/{Battle.zip,Excel.zip,ExcelDB.db,Module.zip},GameData/TableBundles/{ConquestMap.zip,HexaMap.zip}}"
       key_tool: arona
       key_tool_module: github.com/arisu-archive/go-arona/cmd/arona
-      key_tool_version: v1.6.0
       force_update: ${{ inputs.force_update || false }}
+      expected_client_version: ${{ inputs.expected_client_version || '' }}
+      assets_dumper_version: ${{ inputs.assets_dumper_version || 'latest' }}
+    secrets:
+      RELEASE_CHAIN_APP_PRIVATE_KEY: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}

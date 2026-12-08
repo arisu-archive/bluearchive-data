@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - .github/**
+      - key-tools/**
       - scripts/**
       - renovate.json
   push:
@@ -11,6 +12,7 @@ on:
       - master
     paths:
       - .github/**
+      - key-tools/**
       - scripts/**
       - renovate.json
 
@@ -37,3 +39,27 @@ jobs:
 
       - name: Check Python syntax
         run: python -m compileall -q scripts
+
+      - name: Validate key tool pins
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import sys
+
+          pattern = re.compile(r"^v[0-9]+\.[0-9]+\.[0-9]+$")
+          files = sorted(pathlib.Path("key-tools").glob("*.txt"))
+          if not files:
+              sys.exit("No key-tools/*.txt files found")
+          for path in files:
+              raw = path.read_text(encoding="utf-8")
+              if "\r" in raw:
+                  sys.exit(f"Invalid line ending in {path}")
+              if raw.endswith("\n"):
+                  raw = raw[:-1]
+              if "\n" in raw or not pattern.fullmatch(raw):
+                  sys.exit(f"Invalid key tool tag in {path}: {raw!r}")
+          PY
+
+      - name: Run script tests
+        run: python3 -m unittest discover -s scripts/tests -v
