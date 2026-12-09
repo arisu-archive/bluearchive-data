@@ -1,0 +1,51 @@
+name: Validate Version
+
+on:
+  pull_request:
+    branches:
+      - master
+    paths:
+      - global.txt
+      - japan.txt
+
+permissions:
+  contents: read
+
+jobs:
+  validate-version:
+    name: validate-version
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Validate version files
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          pattern='^[0-9]+(\.[0-9]+)+-[A-Za-z0-9._-]+$'
+          for name in global.txt japan.txt; do
+            if [[ ! -f "$name" ]]; then
+              echo "Missing version file: $name" >&2
+              exit 1
+            fi
+            raw=$(cat "$name"; printf x)
+            raw=${raw%x}
+            byte_len=$(wc -c < "$name")
+            if (( byte_len != ${#raw} )); then
+              echo "Invalid NUL byte in $name" >&2
+              exit 1
+            fi
+            if [[ "$raw" == *$'\r'* ]]; then
+              echo "Invalid line ending in $name" >&2
+              exit 1
+            fi
+            raw=${raw%$'\n'}
+            if [[ "$raw" == *$'\n'* || ! "$raw" =~ $pattern ]]; then
+              echo "Invalid version in $name: $raw" >&2
+              exit 1
+            fi
+          done

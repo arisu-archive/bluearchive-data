@@ -1,0 +1,70 @@
+name: Bump Key Tool
+
+on:
+  workflow_dispatch:
+    inputs:
+      key_tool:
+        type: choice
+        required: true
+        options:
+          - arona
+          - plana
+        description: Key tool to bump
+      version:
+        type: string
+        required: true
+        description: Key tool release tag (e.g. v1.6.1)
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bump-key-tool-${{ inputs.key_tool }}
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Update key tool pin
+        env:
+          KEY_TOOL: ${{ inputs.key_tool }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          if [[ "$KEY_TOOL" != "arona" && "$KEY_TOOL" != "plana" ]]; then
+            echo "::error title=Invalid Key Tool::Unsupported key_tool: $KEY_TOOL"
+            exit 1
+          fi
+          if [[ ! "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error title=Invalid Version::Version must match ^v[0-9]+\.[0-9]+\.[0-9]+$: $VERSION"
+            exit 1
+          fi
+          mkdir -p key-tools
+          printf '%s' "$VERSION" > "key-tools/${KEY_TOOL}.txt"
+
+      - name: Mint GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        with:
+          base: master
+          token: ${{ steps.app-token.outputs.token }}
+          branch: chore/bump-${{ inputs.key_tool }}-key-tool-${{ inputs.version }}
+          title: "chore(deps): bump ${{ inputs.key_tool }} key tool to ${{ inputs.version }}"
+          commit-message: "chore(deps): bump ${{ inputs.key_tool }} key tool to ${{ inputs.version }}"
+          body: "Bump `${{ inputs.key_tool }}` key tool pin to `${{ inputs.version }}`."
+          add-paths: key-tools/${{ inputs.key_tool }}.txt
+          delete-branch: true

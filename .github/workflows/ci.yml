@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - .github/**
+      - key-tools/**
       - scripts/**
       - renovate.json
   push:
@@ -11,6 +12,7 @@ on:
       - master
     paths:
       - .github/**
+      - key-tools/**
       - scripts/**
       - renovate.json
 
@@ -37,3 +39,40 @@ jobs:
 
       - name: Check Python syntax
         run: python -m compileall -q scripts
+
+      - name: Validate key tool pins
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          shopt -s nullglob dotglob
+          files=(key-tools/*.txt)
+          if (( ${#files[@]} == 0 )); then
+            echo "No key-tools/*.txt files found" >&2
+            exit 1
+          fi
+          pattern='^v[0-9]+\.[0-9]+\.[0-9]+$'
+          for path in "${files[@]}"; do
+            if [[ ! -f "$path" ]]; then
+              echo "Not a regular file: $path" >&2
+              exit 1
+            fi
+            raw=$(cat "$path"; printf x)
+            raw=${raw%x}
+            byte_len=$(wc -c < "$path")
+            if (( byte_len != ${#raw} )); then
+              echo "Invalid NUL byte in $path" >&2
+              exit 1
+            fi
+            if [[ "$raw" == *$'\r'* ]]; then
+              echo "Invalid line ending in $path" >&2
+              exit 1
+            fi
+            raw=${raw%$'\n'}
+            if [[ "$raw" == *$'\n'* || ! "$raw" =~ $pattern ]]; then
+              echo "Invalid key tool tag in $path: $raw" >&2
+              exit 1
+            fi
+          done
+
+      - name: Run script tests
+        run: bash scripts/tests/test_get_version.sh
