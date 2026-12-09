@@ -24642,6 +24642,89 @@
         80,
         1
       ]
+    },
+    {
+      "id": 101552,
+      "character_id": 10155,
+      "schedule_group_id": 10155,
+      "order_in_group": 1,
+      "location": "샬레",
+      "localize_scenario_id": 2113772774,
+      "favor_rank": 2,
+      "secret_stone_amount": 1,
+      "scenario_sript_group_id": 1015502,
+      "reward_parcel_type": [
+        2
+      ],
+      "reward_parcel_id": [
+        3
+      ],
+      "reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 101553,
+      "character_id": 10155,
+      "schedule_group_id": 10155,
+      "order_in_group": 2,
+      "location": "샬레",
+      "localize_scenario_id": 3080154035,
+      "favor_rank": 3,
+      "secret_stone_amount": 1,
+      "scenario_sript_group_id": 1015503,
+      "reward_parcel_type": [
+        2
+      ],
+      "reward_parcel_id": [
+        3
+      ],
+      "reward_amount": [
+        40
+      ]
+    },
+    {
+      "id": 101555,
+      "character_id": 10155,
+      "schedule_group_id": 10155,
+      "order_in_group": 3,
+      "location": "샬레",
+      "localize_scenario_id": 284669289,
+      "favor_rank": 5,
+      "secret_stone_amount": 1,
+      "scenario_sript_group_id": 1015505,
+      "reward_parcel_type": [
+        2
+      ],
+      "reward_parcel_id": [
+        3
+      ],
+      "reward_amount": [
+        60
+      ]
+    },
+    {
+      "id": 101556,
+      "character_id": 10155,
+      "schedule_group_id": 10155,
+      "order_in_group": 4,
+      "location": "샬레",
+      "localize_scenario_id": 3141936374,
+      "favor_rank": 6,
+      "secret_stone_amount": 1,
+      "scenario_sript_group_id": 1015506,
+      "reward_parcel_type": [
+        2,
+        8
+      ],
+      "reward_parcel_id": [
+        3,
+        10155
+      ],
+      "reward_amount": [
+        80,
+        1
+      ]
     }
   ]
 }

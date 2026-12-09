@@ -171217,6 +171217,1086 @@
       ]
     },
     {
+      "character_voice_unique_id": 1015501,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2912289258,
+      "only_one": true,
+      "priority": 43,
+      "display_order": 740,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Buffed_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Buffed_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015502,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1032352613,
+      "only_one": false,
+      "priority": 43,
+      "display_order": 750,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_BuffSelf_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_BuffSelf_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015503,
+      "character_voice_group_id": 10155,
+      "voice_hash": 623303106,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 560,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Damage_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Damage_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015504,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2787746610,
+      "only_one": true,
+      "priority": 45,
+      "display_order": 670,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Damage_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Damage_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015505,
+      "character_voice_group_id": 10155,
+      "voice_hash": 123827363,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 570,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Damage_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Damage_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015506,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3464738451,
+      "only_one": true,
+      "priority": 45,
+      "display_order": 680,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Damage_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Damage_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015507,
+      "character_voice_group_id": 10155,
+      "voice_hash": 247975840,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 580,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Damage_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Damage_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015508,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1557567302,
+      "only_one": true,
+      "priority": 45,
+      "display_order": 690,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Damage_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Damage_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015509,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1205704054,
+      "only_one": false,
+      "priority": 43,
+      "display_order": 730,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Defense_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Defense_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015510,
+      "character_voice_group_id": 10155,
+      "voice_hash": 595815669,
+      "only_one": true,
+      "priority": 41,
+      "display_order": 100,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Battle_In_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_In_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015511,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2303280336,
+      "only_one": true,
+      "priority": 41,
+      "display_order": 110,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Battle_In_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_In_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015512,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2431507093,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 770,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Move_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Move_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015513,
+      "character_voice_group_id": 10155,
+      "voice_hash": 526540864,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 780,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Move_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Move_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015514,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1357528757,
+      "only_one": true,
+      "priority": 43,
+      "display_order": 510,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Recovery_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Recovery_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015515,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3436375298,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 600,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Retire",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Retire"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015516,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2301418707,
+      "only_one": false,
+      "priority": 44,
+      "display_order": 610,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Shout_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Shout_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015517,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1176449976,
+      "only_one": false,
+      "priority": 44,
+      "display_order": 620,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Shout_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Shout_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015518,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1214175215,
+      "only_one": false,
+      "priority": 44,
+      "display_order": 630,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Battle_Shout_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Shout_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015519,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3028719901,
+      "only_one": false,
+      "priority": 43,
+      "display_order": 760,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_TacticalAction_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_TacticalAction_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015520,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3858814123,
+      "only_one": true,
+      "priority": 45,
+      "display_order": 520,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Victory_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Victory_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015521,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1845013977,
+      "only_one": true,
+      "priority": 45,
+      "display_order": 530,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_Battle_Victory_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Battle_Victory_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015522,
+      "character_voice_group_id": 10155,
+      "voice_hash": 4233706491,
+      "only_one": false,
+      "priority": 41,
+      "display_order": 540,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 5,
+      "localize_cv_group": "CVGroup_CommonSkill",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_CommonSkill"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015523,
+      "character_voice_group_id": 10155,
+      "voice_hash": 4146292030,
+      "only_one": false,
+      "priority": 0,
+      "display_order": 1010,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 10,
+      "localize_cv_group": "CVGroup_ExSkill_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_ExSkill_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015524,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3379910025,
+      "only_one": false,
+      "priority": 0,
+      "display_order": 1020,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 10,
+      "localize_cv_group": "CVGroup_ExSkill_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_ExSkill_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015525,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2612047747,
+      "only_one": false,
+      "priority": 0,
+      "display_order": 1030,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 10,
+      "localize_cv_group": "CVGroup_ExSkill_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_ExSkill_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015526,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2885403546,
+      "only_one": false,
+      "priority": 0,
+      "display_order": 1070,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 10,
+      "localize_cv_group": "CVGroup_ExSkill_Level_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_ExSkill_Level_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015527,
+      "character_voice_group_id": 10155,
+      "voice_hash": 210825593,
+      "only_one": false,
+      "priority": 0,
+      "display_order": 1080,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 10,
+      "localize_cv_group": "CVGroup_ExSkill_Level_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_ExSkill_Level_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015528,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3888193453,
+      "only_one": false,
+      "priority": 0,
+      "display_order": 1090,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 10,
+      "localize_cv_group": "CVGroup_ExSkill_Level_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_ExSkill_Level_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015529,
+      "character_voice_group_id": 10155,
+      "voice_hash": 4150713884,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 10,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Formation_In_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Formation_In_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015530,
+      "character_voice_group_id": 10155,
+      "voice_hash": 4256475579,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 20,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Formation_In_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Formation_In_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015531,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1684012410,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 30,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Formation_Select",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Formation_Select"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015532,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1033179744,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 2510,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 25,
+      "localize_cv_group": "CVGroup_Growup_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Growup_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015533,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1906069564,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 2520,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 25,
+      "localize_cv_group": "CVGroup_Growup_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Growup_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015534,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2472902199,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 2530,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 25,
+      "localize_cv_group": "CVGroup_Growup_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Growup_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015535,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1307556246,
+      "only_one": false,
+      "priority": 45,
+      "display_order": 2540,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 25,
+      "localize_cv_group": "CVGroup_Growup_4",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Growup_4"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015536,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3594429235,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 2010,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 20,
+      "localize_cv_group": "CVGroup_Relationship_Up_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Relationship_Up_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015537,
+      "character_voice_group_id": 10155,
+      "voice_hash": 4175693505,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 2020,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 20,
+      "localize_cv_group": "CVGroup_Relationship_Up_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Relationship_Up_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015538,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3871306021,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 2030,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 20,
+      "localize_cv_group": "CVGroup_Relationship_Up_3",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Relationship_Up_3"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015539,
+      "character_voice_group_id": 10155,
+      "voice_hash": 4161944674,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 2040,
+      "collection_visible": true,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 20,
+      "localize_cv_group": "CVGroup_Relationship_Up_4",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Relationship_Up_4"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015540,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2755408174,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 80,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Tactic_Defeat_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Tactic_Defeat_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015541,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1802513090,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 90,
+      "collection_visible": false,
+      "cv_collection_type": 0,
+      "unlock_favor_rank": 0,
+      "localize_cv_group": "CVGroup_Tactic_Defeat_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Tactic_Defeat_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015542,
+      "character_voice_group_id": 10155,
+      "voice_hash": 3918369306,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 40,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Tactic_In_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Tactic_In_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015543,
+      "character_voice_group_id": 10155,
+      "voice_hash": 538263194,
+      "only_one": false,
+      "priority": 40,
+      "display_order": 50,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Tactic_In_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Tactic_In_2"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015544,
+      "character_voice_group_id": 10155,
+      "voice_hash": 1167879195,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 60,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Tactic_Victory_1",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Tactic_Victory_1"
+      ]
+    },
+    {
+      "character_voice_unique_id": 1015545,
+      "character_voice_group_id": 10155,
+      "voice_hash": 2147520578,
+      "only_one": true,
+      "priority": 40,
+      "display_order": 70,
+      "collection_visible": true,
+      "cv_collection_type": 2,
+      "unlock_favor_rank": 1,
+      "localize_cv_group": "CVGroup_Tactic_Victory_2",
+      "nation": [
+        1
+      ],
+      "volume": [
+        1
+      ],
+      "delay": [
+        0
+      ],
+      "path": [
+        "Audio/VOC_JP/JP_CH0327/CH0327_Tactic_Victory_2"
+      ]
+    },
+    {
       "character_voice_unique_id": 1300001,
       "character_voice_group_id": 13000,
       "voice_hash": 2912289258,
