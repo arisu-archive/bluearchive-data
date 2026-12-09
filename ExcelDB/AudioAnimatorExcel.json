@@ -24290,6 +24290,126 @@
       "voice_hash": []
     },
     {
+      "controller_name_hash": 4291655375,
+      "voice_name_prefix": "CH0327_Controller",
+      "state_name_hash": 1047306432,
+      "state_name": "Base Layer.VitalDyingIng",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 1,
+      "delay": 0,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 30,
+      "audio_clip_path": [],
+      "voice_hash": [
+        3436375298
+      ]
+    },
+    {
+      "controller_name_hash": 4291655375,
+      "voice_name_prefix": "CH0327_Controller",
+      "state_name_hash": 4198288525,
+      "state_name": "Base Layer.Normal.AttackIng",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.6,
+      "delay": 0,
+      "random_pitch_min": -1,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_AR_01",
+        "SFX_Common_AR_02",
+        "SFX_Common_AR_03",
+        "SFX_Common_AR_04",
+        "SFX_Common_AR_05"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 4291655375,
+      "voice_name_prefix": "CH0327_Controller",
+      "state_name_hash": 2495071527,
+      "state_name": "Base Layer.Normal.Reload",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.9,
+      "delay": 0.23,
+      "random_pitch_min": -1,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_AR_CH0327_Normal_Reload_01",
+        "SFX_Common_AR_CH0327_Normal_Reload_02",
+        "SFX_Common_AR_CH0327_Normal_Reload_03",
+        "SFX_Common_AR_CH0327_Normal_Reload_04"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 4291655375,
+      "voice_name_prefix": "CH0327_Controller",
+      "state_name_hash": 1663209987,
+      "state_name": "Base Layer.Normal.ReloadRandom",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.8,
+      "delay": 0.33,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_AR_CH0327_Random_Reload_01",
+        "SFX_Common_AR_CH0327_Random_Reload_02"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 4291655375,
+      "voice_name_prefix": "CH0327_Controller",
+      "state_name_hash": 1198599094,
+      "state_name": "Base Layer.Normal.AttackStart",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.6,
+      "delay": 0.26,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_AR_CH0327_Attack_Start_01",
+        "SFX_Common_AR_CH0327_Attack_Start_02",
+        "SFX_Common_AR_CH0327_Attack_Start_03"
+      ],
+      "voice_hash": []
+    },
+    {
+      "controller_name_hash": 4291655375,
+      "voice_name_prefix": "CH0327_Controller",
+      "state_name_hash": 889720587,
+      "state_name": "Base Layer.Normal.AttackEnd",
+      "ignore_interrupt_delay": false,
+      "ignore_interrupt_play": false,
+      "ignore_velocity": false,
+      "volume": 0.6,
+      "delay": 0.35,
+      "random_pitch_min": 0,
+      "random_pitch_max": 0,
+      "audio_priority": 100,
+      "audio_clip_path": [
+        "SFX_Common_AR_CH0327_Attack_End_01",
+        "SFX_Common_AR_CH0327_Attack_End_02",
+        "SFX_Common_AR_CH0327_Attack_End_03"
+      ],
+      "voice_hash": []
+    },
+    {
       "controller_name_hash": 357191713,
       "voice_name_prefix": "CH0331_Controller",
       "state_name_hash": 1047306432,

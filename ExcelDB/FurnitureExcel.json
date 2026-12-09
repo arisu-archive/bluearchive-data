@@ -39655,7 +39655,7 @@
       "rarity": 2,
       "category": 0,
       "sub_category": 4,
-      "check_floor_decoration": true,
+      "check_floor_decoration": false,
       "localize_etc_id": 2884514363,
       "star_grade_init": 2,
       "tier": 1,
@@ -57638,7 +57638,8 @@
       "tags": [
         339,
         0,
-        402
+        402,
+        913
       ],
       "craft_quality_tier0": 100,
       "craft_quality_tier1": 100,
@@ -57650,7 +57651,9 @@
       "event_collection_id": 0,
       "furniture_bubble_offset_x": 0,
       "furniture_bubble_offset_y": 0,
-      "cafe_character_state_req": [],
+      "cafe_character_state_req": [
+        "R1_211325"
+      ],
       "cafe_character_state_add": [],
       "cafe_character_state_make": [],
       "cafe_character_state_only": [],
