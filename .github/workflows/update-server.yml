@@ -15,13 +15,18 @@ on:
       key_tool_module:
         type: string
         required: true
-      key_tool_version:
-        type: string
-        required: true
       force_update:
         type: boolean
         required: false
         default: false
+      expected_client_version:
+        type: string
+        required: false
+        default: ""
+      assets_dumper_version:
+        type: string
+        required: false
+        default: latest
 
 permissions:
   contents: read
@@ -56,13 +61,17 @@ jobs:
 
       - name: Install assets-dumper
         env:
+          ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
           GOBIN: ${{ runner.temp }}/bin
-        run: go install "github.com/arisu-archive/assets-dumper@latest"
+          GOPRIVATE: github.com/arisu-archive
+        run: go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
 
       - name: Determine asset version
         id: version
         env:
+          EXPECTED_CLIENT_VERSION: ${{ inputs.expected_client_version }}
           FORCE_UPDATE: ${{ inputs.force_update }}
+          GH_TOKEN: ${{ github.token }}
           SERVER: ${{ inputs.server }}
         run: bash scripts/get_version.sh
 
@@ -73,7 +82,6 @@ jobs:
     timeout-minutes: 90
     permissions:
       contents: write
-      pull-requests: write
     steps:
       - name: Checkout data branch
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
@@ -89,7 +97,9 @@ jobs:
           path: automation
           persist-credentials: false
           ref: ${{ github.sha }}
-          sparse-checkout: scripts
+          sparse-checkout: |
+            scripts
+            key-tools
 
       - name: Set up Go
         uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
@@ -98,22 +108,34 @@ jobs:
 
       - name: Install assets-dumper
         env:
+          ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
           GOBIN: ${{ runner.temp }}/bin
-        run: go install "github.com/arisu-archive/assets-dumper@latest"
+          GOPRIVATE: github.com/arisu-archive
+        run: go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
+
+      - name: Read key tool version
+        id: key-tool
+        env:
+          KEY_TOOL: ${{ inputs.key_tool }}
+        run: |
+          version=$(tr -d '\r\n' <"automation/key-tools/$KEY_TOOL.txt")
+          [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
 
       - name: Cache key tool
         id: cache-key-tool
         uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
         with:
           path: ${{ runner.temp }}/bin/${{ inputs.key_tool }}
-          key: tools-${{ runner.os }}-${{ runner.arch }}-${{ inputs.key_tool }}-${{ inputs.key_tool_version }}
+          key: tools-${{ runner.os }}-${{ runner.arch }}-${{ inputs.key_tool }}-${{ steps.key-tool.outputs.version }}
 
       - name: Install key tool
         if: steps.cache-key-tool.outputs.cache-hit != 'true'
         env:
           GOBIN: ${{ runner.temp }}/bin
+          GOPRIVATE: github.com/arisu-archive
           KEY_TOOL_MODULE: ${{ inputs.key_tool_module }}
-          KEY_TOOL_VERSION: ${{ inputs.key_tool_version }}
+          KEY_TOOL_VERSION: ${{ steps.key-tool.outputs.version }}
         run: go install "${KEY_TOOL_MODULE}@${KEY_TOOL_VERSION}"
 
       - name: Download assets
@@ -148,13 +170,23 @@ jobs:
       - name: Split oversized JSON files
         run: python automation/scripts/split_json.py --root "$GITHUB_WORKSPACE/data"
 
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-issues: write
+
       - name: Create asset pull request
         id: create-pr
         uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
           path: data
           base: ${{ inputs.server }}
-          token: ${{ github.token }}
+          token: ${{ steps.app-token.outputs.token }}
           title: "chore(${{ inputs.server }}): bump assets version to ${{ needs.determine-version.outputs.version }}"
           body: "* Version: ${{ needs.determine-version.outputs.version }}"
           branch: chore/bump-${{ inputs.server }}-assets-${{ needs.determine-version.outputs.version }}
@@ -183,8 +215,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read
     steps:
       - name: Checkout default branch
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
@@ -200,15 +231,35 @@ jobs:
         env:
           SERVER: ${{ inputs.server }}
           VERSION: ${{ needs.determine-version.outputs.version }}
-        run: printf '%s' "$VERSION" >"$SERVER.txt"
+        run: |
+          printf '%s' "$VERSION" >"$SERVER.txt"
+          printf '%s\n' "$VERSION" >"$RUNNER_TEMP/version.txt"
+
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-issues: write
 
       - name: Create version pull request
         uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
           base: ${{ github.event.repository.default_branch }}
-          token: ${{ github.token }}
+          token: ${{ steps.app-token.outputs.token }}
           title: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ needs.determine-version.outputs.version }}"
           body: "* Version: ${{ needs.determine-version.outputs.version }}"
           branch: chore/bump-${{ inputs.server }}-version-${{ needs.determine-version.outputs.version }}
           labels: needs-review
           commit-message: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ needs.determine-version.outputs.version }}"
+
+      - name: Upload result artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-chain-result
+          path: ${{ runner.temp }}/version.txt
+          if-no-files-found: error
+          retention-days: 7
