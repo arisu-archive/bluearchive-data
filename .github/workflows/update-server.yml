@@ -40,6 +40,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
+      needs_version_bump: ${{ steps.version.outputs.needs_version_bump }}
+      patch: ${{ steps.version.outputs.patch }}
       skip: ${{ steps.version.outputs.skip }}
       version: ${{ steps.version.outputs.version }}
       version_without_patch: ${{ steps.version.outputs.version_without_patch }}
@@ -57,7 +59,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
         with:
-          go-version: "1.26.2"
+          go-version: "1.26.12"
 
       - name: Install assets-dumper
         env:
@@ -74,6 +76,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           SERVER: ${{ inputs.server }}
         run: bash scripts/get_version.sh
+
+      - name: Upload result artifact
+        if: steps.version.outputs.version != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-chain-result
+          path: ${{ runner.temp }}/version.txt
+          if-no-files-found: error
+          retention-days: 7
 
   update-assets:
     needs: determine-version
@@ -104,7 +115,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
         with:
-          go-version: "1.26.2"
+          go-version: "1.26.12"
 
       - name: Install assets-dumper
         env:
@@ -141,11 +152,15 @@ jobs:
       - name: Download assets
         env:
           DOWNLOAD_FILTER: ${{ inputs.download_filter }}
+          PATCH: ${{ needs.determine-version.outputs.patch }}
           SERVER: ${{ inputs.server }}
+          VERSION: ${{ needs.determine-version.outputs.version_without_patch }}
         run: >-
           "$RUNNER_TEMP/bin/assets-dumper" dl
           -c 16
           -s "$SERVER"
+          --version "$VERSION"
+          --patch "$PATCH"
           -o "$RUNNER_TEMP/downloads"
           -f "$DOWNLOAD_FILTER"
 
@@ -212,6 +227,7 @@ jobs:
     needs:
       - determine-version
       - update-assets
+    if: ${{ !cancelled() && needs.determine-version.result == 'success' && (needs.update-assets.result == 'success' || (needs.update-assets.result == 'skipped' && needs.determine-version.outputs.needs_version_bump == 'true')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -231,9 +247,7 @@ jobs:
         env:
           SERVER: ${{ inputs.server }}
           VERSION: ${{ needs.determine-version.outputs.version }}
-        run: |
-          printf '%s' "$VERSION" >"$SERVER.txt"
-          printf '%s\n' "$VERSION" >"$RUNNER_TEMP/version.txt"
+        run: printf '%s' "$VERSION" >"$SERVER.txt"
 
       - name: Create GitHub App token
         id: app-token
@@ -255,11 +269,3 @@ jobs:
           branch: chore/bump-${{ inputs.server }}-version-${{ needs.determine-version.outputs.version }}
           labels: needs-review
           commit-message: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ needs.determine-version.outputs.version }}"
-
-      - name: Upload result artifact
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: release-chain-result
-          path: ${{ runner.temp }}/version.txt
-          if-no-files-found: error
-          retention-days: 7
