@@ -3,9 +3,13 @@
 set -euo pipefail
 
 version=$("$RUNNER_TEMP/bin/assets-dumper" version -s "$SERVER")
-if [[ -z "$version" ]]; then
+if [[ -z "$version" && -z "${EXPECTED_CLIENT_VERSION:-}" ]]; then
   echo "skip=true" >> "$GITHUB_OUTPUT"
   exit 0
+fi
+if [[ -n "${EXPECTED_CLIENT_VERSION:-}" && "$version" != "${EXPECTED_CLIENT_VERSION}-"* ]]; then
+  echo "::error title=Unexpected Client Version::Expected ${EXPECTED_CLIENT_VERSION}-*, got ${version}"
+  exit 1
 fi
 if [[ ! "$version" =~ ^[A-Za-z0-9._-]+$ ]]; then
   echo "::error title=Invalid Resources Version::assets-dumper returned an invalid version"
@@ -25,8 +29,16 @@ if [[ -f "$SERVER.txt" ]]; then
 fi
 
 skip=false
-if [[ "$FORCE_UPDATE" != "true" && "$current" == "$version" ]]; then
-  skip=true
+if [[ "${FORCE_UPDATE:-false}" != "true" ]]; then
+  if [[ -z "${EXPECTED_CLIENT_VERSION:-}" && -n "$current" && "${version%%-*}" != "${current%%-*}" ]]; then
+    echo "::notice title=Client Version Changed::Skipping automatic update from ${current%%-*} to ${version%%-*}"
+    skip=true
+  elif [[ "$current" == "$version" ]]; then
+    skip=true
+  elif gh release view "${SERVER}-${version}" >/dev/null 2>&1; then
+    echo "::notice title=Release Already Exists::Skipping ${SERVER}-${version}"
+    skip=true
+  fi
 fi
 
 {
