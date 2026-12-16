@@ -37,3 +37,6 @@ jobs:
 
       - name: Check Python syntax
         run: python -m compileall -q scripts
+
+      - name: Run Python unit tests
+        run: python -B -m unittest discover -s scripts -p 'test_*.py' -v

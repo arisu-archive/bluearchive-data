@@ -61,12 +61,41 @@ jobs:
         with:
           go-version: "1.26.12"
 
+      - name: Create read-only DAO token
+        id: dao-read-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
+          owner: arisu-archive
+          repositories: |
+            plana-dao
+            arona-dao
+          permission-contents: read
+
       - name: Install assets-dumper
         env:
           ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
+          DAO_READ_TOKEN: ${{ steps.dao-read-token.outputs.token }}
+          GIT_TERMINAL_PROMPT: "0"
           GOBIN: ${{ runner.temp }}/bin
+          GONOSUMDB: github.com/arisu-archive
           GOPRIVATE: github.com/arisu-archive
-        run: go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
+        run: |
+          set -euo pipefail
+          test -n "$DAO_READ_TOKEN"
+          AUTH_B64="$(printf 'x-access-token:%s' "$DAO_READ_TOKEN" | base64 | tr -d '\n')"
+          echo "::add-mask::$AUTH_B64"
+          export GIT_CONFIG_COUNT=4
+          export GIT_CONFIG_KEY_0="http.https://github.com/arisu-archive/plana-dao.extraheader"
+          export GIT_CONFIG_VALUE_0="Authorization: basic ${AUTH_B64}"
+          export GIT_CONFIG_KEY_1="http.https://github.com/arisu-archive/plana-dao.git.extraheader"
+          export GIT_CONFIG_VALUE_1="Authorization: basic ${AUTH_B64}"
+          export GIT_CONFIG_KEY_2="http.https://github.com/arisu-archive/arona-dao.extraheader"
+          export GIT_CONFIG_VALUE_2="Authorization: basic ${AUTH_B64}"
+          export GIT_CONFIG_KEY_3="http.https://github.com/arisu-archive/arona-dao.git.extraheader"
+          export GIT_CONFIG_VALUE_3="Authorization: basic ${AUTH_B64}"
+          go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
 
       - name: Determine asset version
         id: version
@@ -117,12 +146,41 @@ jobs:
         with:
           go-version: "1.26.12"
 
+      - name: Create read-only DAO token
+        id: dao-read-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
+          owner: arisu-archive
+          repositories: |
+            plana-dao
+            arona-dao
+          permission-contents: read
+
       - name: Install assets-dumper
         env:
           ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
+          DAO_READ_TOKEN: ${{ steps.dao-read-token.outputs.token }}
+          GIT_TERMINAL_PROMPT: "0"
           GOBIN: ${{ runner.temp }}/bin
+          GONOSUMDB: github.com/arisu-archive
           GOPRIVATE: github.com/arisu-archive
-        run: go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
+        run: |
+          set -euo pipefail
+          test -n "$DAO_READ_TOKEN"
+          AUTH_B64="$(printf 'x-access-token:%s' "$DAO_READ_TOKEN" | base64 | tr -d '\n')"
+          echo "::add-mask::$AUTH_B64"
+          export GIT_CONFIG_COUNT=4
+          export GIT_CONFIG_KEY_0="http.https://github.com/arisu-archive/plana-dao.extraheader"
+          export GIT_CONFIG_VALUE_0="Authorization: basic ${AUTH_B64}"
+          export GIT_CONFIG_KEY_1="http.https://github.com/arisu-archive/plana-dao.git.extraheader"
+          export GIT_CONFIG_VALUE_1="Authorization: basic ${AUTH_B64}"
+          export GIT_CONFIG_KEY_2="http.https://github.com/arisu-archive/arona-dao.extraheader"
+          export GIT_CONFIG_VALUE_2="Authorization: basic ${AUTH_B64}"
+          export GIT_CONFIG_KEY_3="http.https://github.com/arisu-archive/arona-dao.git.extraheader"
+          export GIT_CONFIG_VALUE_3="Authorization: basic ${AUTH_B64}"
+          go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
 
       - name: Read key tool version
         id: key-tool
