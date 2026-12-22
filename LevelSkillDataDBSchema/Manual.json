@@ -1,0 +1,1700 @@
+{
+  "data_list": [
+    {
+      "Key": "ConquestGroupBuff_Abydos",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Abydos_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Abydos",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Abydos_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Abydos_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Common",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Common_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Common",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Common_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Common_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Gehenna",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Gehenna_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Gehenna",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Gehenna_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Gehenna_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Hyakkiyako",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Hyakkiyako_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Hyakkiyako",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Hyakkiyako_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Hyakkiyako_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Millennium",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Millennium_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Millennium",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Millennium_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Millennium_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_SRT_RedWinter",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_SRT_RedWinter_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_SRT_RedWinter",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_SRT_RedWinter_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_SRT_RedWinter_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Shanhaijing_Arius",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Shanhaijing_Arius_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Shanhaijing_Arius",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Shanhaijing_Arius_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Shanhaijing_Arius_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Trinity",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Trinity_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Trinity",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Trinity_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Trinity_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "ConquestGroupBuff_Valkyrie_RedWinter",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "ConquestGroupBuff_Valkyrie_RedWinter_Lv_01",
+        "SkillDataKey": "ConquestGroupBuff_Valkyrie_RedWinter",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "ConquestGroupBuff_Valkyrie_RedWinter_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "ConquestGroupBuff_Valkyrie_RedWinter_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower01",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower02",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower02",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower02",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability02",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower02"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower03",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower03",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower03",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability03",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower03"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower04",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower04",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower04",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability04",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower04"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower05",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower05",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower05",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability05",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower05"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower06",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower06",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower06",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability06",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower06"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_AttackPower07",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_AttackPower07",
+        "SkillDataKey": "EventContent_Buff_StatChange_AttackPower07",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_AttackPower01_Ability07",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_AttackPower07"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp01",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp02",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp02",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp02",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability02",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp02"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp03",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp03",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp03",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability03",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp03"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp04",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp04",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp04",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability04",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp04"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp05",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp05",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp05",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability05",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp05"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp06",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp06",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp06",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability06",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp06"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Buff_StatChange_MaxHp07",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Buff_StatChange_MaxHp07",
+        "SkillDataKey": "EventContent_Buff_StatChange_MaxHp07",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Buff_StatChange_MaxHp01_Ability07",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Buff_StatChange_MaxHp07"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_AttackPower01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_AttackPower01",
+        "SkillDataKey": "EventContent_Debuff_StatChange_AttackPower01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_AttackPower01_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_AttackPower01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_AttackPower02",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_AttackPower02",
+        "SkillDataKey": "EventContent_Debuff_StatChange_AttackPower02",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_AttackPower01_Ability02",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_AttackPower02"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_AttackPower03",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_AttackPower03",
+        "SkillDataKey": "EventContent_Debuff_StatChange_AttackPower03",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_AttackPower01_Ability03",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_AttackPower03"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_AttackPower04",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_AttackPower04",
+        "SkillDataKey": "EventContent_Debuff_StatChange_AttackPower04",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_AttackPower01_Ability04",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_AttackPower04"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_AttackPower05",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_AttackPower05",
+        "SkillDataKey": "EventContent_Debuff_StatChange_AttackPower05",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_AttackPower01_Ability05",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_AttackPower05"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_MaxHp01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_MaxHp01",
+        "SkillDataKey": "EventContent_Debuff_StatChange_MaxHp01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_MaxHp01_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_MaxHp01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_MaxHp02",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_MaxHp02",
+        "SkillDataKey": "EventContent_Debuff_StatChange_MaxHp02",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_MaxHp01_Ability02",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_MaxHp02"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_MaxHp03",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_MaxHp03",
+        "SkillDataKey": "EventContent_Debuff_StatChange_MaxHp03",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_MaxHp01_Ability03",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_MaxHp03"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_MaxHp04",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_MaxHp04",
+        "SkillDataKey": "EventContent_Debuff_StatChange_MaxHp04",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_MaxHp01_Ability04",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_MaxHp04"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "EventContent_Debuff_StatChange_MaxHp05",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "EventContent_Debuff_StatChange_MaxHp05",
+        "SkillDataKey": "EventContent_Debuff_StatChange_MaxHp05",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "EventContent_Debuff_StatChange_MaxHp01_Ability05",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "EventContent_Debuff_StatChange_MaxHp05"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 3
+      }
+    },
+    {
+      "Key": "GroupBuff_Abydos",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Abydos_Lv_01",
+        "SkillDataKey": "GroupBuff_Abydos",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Abydos_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Abydos_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Arius",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Arius_Lv_01",
+        "SkillDataKey": "GroupBuff_Arius",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Arius_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Arius_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Gehenna",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Gehenna_Lv_01",
+        "SkillDataKey": "GroupBuff_Gehenna",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Gehenna_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Gehenna_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Highlander",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Highlander_Lv_01",
+        "SkillDataKey": "GroupBuff_Highlander",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Highlander_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Highlander_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Hyakkiyako",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Hyakkiyako_Lv_01",
+        "SkillDataKey": "GroupBuff_Hyakkiyako",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Hyakkiyako_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Hyakkiyako_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Millennium",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Millennium_Lv_01",
+        "SkillDataKey": "GroupBuff_Millennium",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Millennium_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Millennium_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Odyssey",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Odyssey_Lv_01",
+        "SkillDataKey": "GroupBuff_Odyssey",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Odyssey_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Odyssey_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_RedWinter",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_RedWinter_Lv_01",
+        "SkillDataKey": "GroupBuff_RedWinter",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_RedWinter_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_RedWinter_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_SRT",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_SRT_Lv_01",
+        "SkillDataKey": "GroupBuff_SRT",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_SRT_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_SRT_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Shanhaijing",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Shanhaijing_Lv_01",
+        "SkillDataKey": "GroupBuff_Shanhaijing",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Shanhaijing_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Shanhaijing_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Trinity",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Trinity_Lv_01",
+        "SkillDataKey": "GroupBuff_Trinity",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Trinity_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Trinity_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_Valkyrie",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_Valkyrie_Lv_01",
+        "SkillDataKey": "GroupBuff_Valkyrie",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_Valkyrie_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_Valkyrie_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "GroupBuff_WildHunt",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "GroupBuff_WildHunt_Lv_01",
+        "SkillDataKey": "GroupBuff_WildHunt",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "GroupBuff_WildHunt_Ability01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "GroupBuff_WildHunt_Effect01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 1
+      }
+    },
+    {
+      "Key": "StrategyObject_Buff_StatChange_Attack01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "StrategyObject_Buff_StatChange_Attack01",
+        "SkillDataKey": "StrategyObject_Buff_StatChange_Attack01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "StrategyObject_BuffAbility_StatChange_Attack01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "StrategyObject_Buff_StatChange_Attack01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 6
+      }
+    },
+    {
+      "Key": "StrategyObject_Buff_StatChange_Defense01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "StrategyObject_Buff_StatChange_Defense01",
+        "SkillDataKey": "StrategyObject_Buff_StatChange_Defense01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "StrategyObject_BuffAbility_StatChange_Defense01",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "StrategyObject_Buff_StatChange_Defense01"
+            ],
+            "Modifiers": [],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 6
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd01",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge01",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd01",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge01_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect01"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd02",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge02",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd02",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge02_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect02"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd03",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge03",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd03",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge03_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect03"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd04",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge04",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd04",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge04_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect04"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd05",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge05",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd05",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge05_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect05"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd06",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge06",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd06",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge06_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect06"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd07",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge07",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd07",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge07_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect07"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd08",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge08",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd08",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge08_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect08"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd09",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge09",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd09",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge09_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect09"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd10",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge10",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd10",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge10_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect10"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd11",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge11",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd11",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge11_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect11"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd12",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge12",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd12",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge12_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect12"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd13",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge13",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd13",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge13_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect13"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd14",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge14",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd14",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge14_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect14"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd15",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge15",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd15",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge15_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect15"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd16",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge16",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd16",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge16_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect16"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd17",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge17",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd17",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge17_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect17"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd18",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge18",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd18",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge18_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect18"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd19",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge19",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd19",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge19_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect19"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    },
+    {
+      "Key": "TacticalRelayLimitBreakMaxAdd20",
+      "Data": {
+        "$type": "ManualSkillDAO",
+        "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge20",
+        "SkillDataKey": "TacticalRelayLimitBreakMaxAdd20",
+        "Abilities": [
+          {
+            "$type": "LevelOneTimeAbilityDAO",
+            "name": "TacticalRelay_FavorCollectionScoreBonus_MaxLimitBreakGauge20_Ability01_MaxAdd",
+            "StartDelay": 0,
+            "LogicEffectGroupIds": [
+              "TacticalRelay_LimitBreak02_MaxAdd_Effect20"
+            ],
+            "Modifiers": [
+              {
+                "$type": "CharacterIdConditionalModifierDAO",
+                "CheckTarget": 1,
+                "CharacterIdList": [
+                  1407920747
+                ],
+                "TargetSide": 6,
+                "IncludeType": 1
+              }
+            ],
+            "IsReferenceSkillSlot": false,
+            "ReferenceSkillSlot": 0
+          }
+        ],
+        "ManualSkillType": 4
+      }
+    }
+  ]
+}

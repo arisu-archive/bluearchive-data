@@ -1,0 +1,1023 @@
+{
+  "data_list": [
+    {
+      "Key": "EN0024TestExskill01",
+      "Data": {
+        "$type": "TimelineSkillActionDAO",
+        "name": "TestEN0024_Ex01_TimelineSkillAction01",
+        "SkillDataKey": "EN0024TestExskill01",
+        "Range": 1200,
+        "Angle": 0,
+        "MinRange": 0,
+        "CheckCanUseSkillPoint": false,
+        "IsWeaponMountAfterSkill": false,
+        "IsWeaponUnmountUseSkill": false,
+        "InvokerDirection": 2,
+        "InvokerDirectionWorldPosition": {
+          "X": 0,
+          "Y": 0
+        },
+        "RootMotionMoveData": null,
+        "SkipAttackEnterAfterRootMotion": false,
+        "MainEntityData": {
+          "$type": "ObbAreaEntityDAO",
+          "name": "TestEN0024_Ex01_LevelObbAteaEntity01",
+          "EntityName": "BinahExSkill01Entity00",
+          "SpawnRate": 10000,
+          "SpawnDelay": 0,
+          "ApplyType": 4,
+          "DecideTiming": 0,
+          "EntitySpawnIncludeOutOfRangeInputTarget": false,
+          "SpawnPositionType": 1,
+          "SpawnWorldPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionOffset": {
+            "X": 0,
+            "Y": 10
+          },
+          "PositionRandomOffsetRange": 0,
+          "OffsetDirectionType": 1,
+          "SpawnDirectionType": 2,
+          "OverrideTargetingRule": false,
+          "TargetSortRule": {
+            "IsValid": false,
+            "SortCriteria": 0,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 0,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidateRule": {
+            "TargetSide": 0,
+            "TargetingType": 0,
+            "ApplyEntityType": 0,
+            "MaxTargetCount": 0
+          },
+          "OptionalCandidateRule": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          },
+          "HighlightOption": 0,
+          "CheckSpawnPositionMovable": false,
+          "TargetContainerIndex": 0,
+          "AttachTarget": false,
+          "AllowDuplicateHit": false,
+          "RemoveEntityIfSkillCancel": false,
+          "Duration": 50,
+          "RotateEntityDirectionEveryFrame": false,
+          "ApplyOffsetRotateEntityDirection": false,
+          "MovingAreaOption": 0,
+          "HitFrames": [
+            0,
+            16,
+            32,
+            48
+          ],
+          "CollisionProperty": {
+            "TransformType": 3,
+            "TransformCount": 4
+          },
+          "CheckBlockHit": false,
+          "AreaAbilities": [
+            {
+              "$type": "LevelOneTimeAbilityDAO",
+              "name": "TestEN0024_Ex01_LevelOneTimeAbility01",
+              "StartDelay": 0,
+              "LogicEffectGroupIds": [
+                "Binah_Remake_Ex01_Effect01"
+              ],
+              "Modifiers": [],
+              "IsReferenceSkillSlot": false,
+              "ReferenceSkillSlot": 0
+            }
+          ],
+          "HitCheckCouplingKey": "",
+          "Width": 300,
+          "Height": 1800,
+          "AngleOffset": 0
+        },
+        "TargetSortRule": {
+          "IsValid": true,
+          "SortCriteria": 4,
+          "SortStat": 0,
+          "SortParameter": null,
+          "OrderBy": 2,
+          "Reindexing": 0,
+          "AllowedSummonedCount": 0,
+          "RandomTargetSelect": false
+        },
+        "EssentialCandidateRule": {
+          "TargetSide": 8,
+          "TargetingType": 2,
+          "ApplyEntityType": 5,
+          "MaxTargetCount": -1
+        },
+        "OptionalCandidateRule": {
+          "IgnoreUntargetable": false,
+          "AliveState": 0,
+          "SchoolConstraint": {
+            "School": 0,
+            "IncludeType": 0
+          },
+          "PersonalityIdConstraint": {
+            "IncludeType": 0,
+            "PersonalityIds": []
+          },
+          "WeaponConstraint": {
+            "Weapon": 0,
+            "IncludeType": 0
+          },
+          "SquadTypeConstraint": {
+            "SquadType": 0,
+            "IncludeType": 0
+          },
+          "AdaptationConstraint": {
+            "AdaptationType": 0,
+            "AdaptationValues": [],
+            "IncludeType": 0
+          },
+          "BulletConstraint": {
+            "BulletType": 5,
+            "IncludeType": 0
+          },
+          "TacticRangeConstraint": {
+            "TacticRanges": [],
+            "IncludeType": 0
+          },
+          "TagConstraint": {
+            "IncludeType": 0,
+            "TagNamesInt": []
+          },
+          "CoverState": 0,
+          "HPRateConstraint": {
+            "ConstraintType": 0,
+            "HPRate": 0
+          },
+          "TacticRoleConstraint": {
+            "TacticRole": [],
+            "IncludeType": 0
+          },
+          "SpawnSourceConstraint": {
+            "SpawnSources": [],
+            "IncludeType": 0
+          },
+          "BlackboardConstraint": {
+            "KeyType": 0,
+            "KeyString": ""
+          }
+        },
+        "AutoUseRule": {
+          "ConditionType": 0,
+          "ConditionArgument": "",
+          "ConditionCheckTarget": 0,
+          "CoolTimeNotTrigger": 0,
+          "TryCount": 0,
+          "ResetTryCountUseSkill": false,
+          "TriggerRate": 0,
+          "MaxTriggerCount": 0,
+          "CheckMountStatus": false,
+          "TryToUseSkillModifiers": [],
+          "IsValid": true
+        },
+        "Duration": 400,
+        "DistributeType": 0,
+        "RotateTurretOnly": false,
+        "RotateTurretDirectionTargetTracking": false,
+        "RotatingTurretFrameMin": 0,
+        "RotatingTurretFrameMax": 0,
+        "RotateInvokerDirectionEveryFrame": false,
+        "EntityTimeline": [
+          {
+            "Frame": 100,
+            "DamageDistributeRate": 0,
+            "Entity": {
+              "$type": "TargetSkillEntityDAO",
+              "name": "TestEN0024_Ex01_LevelTargetSkillEntity01",
+              "EntityName": "",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 1,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 2,
+                "TargetingType": 1,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": 1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "TestEN0024_Ex01_LevelOneTimeAbility02",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "TestEn0024_Dummyeffect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                },
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "TestEN0024_Ex01_LevelOneTimeAbility03",
+                  "StartDelay": 104,
+                  "LogicEffectGroupIds": [
+                    "TestEn0024_Dummyeffect02"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 226,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "ObbAreaEntityDAO",
+              "name": "TestEN0024_Ex01_LevelObbAteaEntity01",
+              "EntityName": "BinahExSkill01Entity00",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 1,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 10
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 1,
+              "SpawnDirectionType": 2,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "AttachTarget": false,
+              "AllowDuplicateHit": false,
+              "RemoveEntityIfSkillCancel": false,
+              "Duration": 50,
+              "RotateEntityDirectionEveryFrame": false,
+              "ApplyOffsetRotateEntityDirection": false,
+              "MovingAreaOption": 0,
+              "HitFrames": [
+                0,
+                16,
+                32,
+                48
+              ],
+              "CollisionProperty": {
+                "TransformType": 3,
+                "TransformCount": 4
+              },
+              "CheckBlockHit": false,
+              "AreaAbilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "TestEN0024_Ex01_LevelOneTimeAbility01",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "Binah_Remake_Ex01_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ],
+              "HitCheckCouplingKey": "",
+              "Width": 300,
+              "Height": 1800,
+              "AngleOffset": 0
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 400,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "EN0024TestGroundPassiveSkill01",
+      "Data": {
+        "$type": "PassiveSkillDAO",
+        "name": "TestEN0024_GroundPassvsie01_PassiveSkill",
+        "SkillDataKey": "EN0024TestGroundPassiveSkill01",
+        "Duration": -1,
+        "MaxTriggerCount": 0,
+        "CoolTimeNotTrigger": 0,
+        "TryCount": 0,
+        "ResetTryCountUseSkill": false,
+        "TriggerCondition": {
+          "Event": 3,
+          "Parameters": "Ex",
+          "ConditionExpression": "",
+          "TriggerRate": 10000,
+          "EchelonConstraint": {
+            "CountConstraint": {
+              "Count": 0,
+              "DiffOperator": 0
+            },
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            }
+          }
+        },
+        "TriggerSourceFindRule": {
+          "Sort": {
+            "IsValid": true,
+            "SortCriteria": 4,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 2,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidate": {
+            "TargetSide": 2,
+            "TargetingType": 1,
+            "ApplyEntityType": 5,
+            "MaxTargetCount": 1
+          },
+          "OptionalCandidate": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          }
+        },
+        "SkillTargetType": 3,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 0,
+            "Entity": {
+              "$type": "TargetSkillEntityDAO",
+              "name": "TestEN0024_GroundPassive01_LevelTargetSkillEntity01",
+              "EntityName": "",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 0,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 8,
+                "TargetingType": 1,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": -1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "TestEN0024_GroundPassvie01_LevelOneTimeAbility01",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "TestEn0024_Dummyeffect03"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 30,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "EN0024TestPassiveskill01",
+      "Data": {
+        "$type": "PassiveSkillDAO",
+        "name": "TestEn0024_PassiveSkill01",
+        "SkillDataKey": "EN0024TestPassiveskill01",
+        "Duration": -1,
+        "MaxTriggerCount": 0,
+        "CoolTimeNotTrigger": 0,
+        "TryCount": 0,
+        "ResetTryCountUseSkill": false,
+        "TriggerCondition": {
+          "Event": 18,
+          "Parameters": "TestEN0024_DummyEffect_03",
+          "ConditionExpression": "",
+          "TriggerRate": 10000,
+          "EchelonConstraint": {
+            "CountConstraint": {
+              "Count": 0,
+              "DiffOperator": 0
+            },
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            }
+          }
+        },
+        "TriggerSourceFindRule": {
+          "Sort": {
+            "IsValid": true,
+            "SortCriteria": 4,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 2,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidate": {
+            "TargetSide": 2,
+            "TargetingType": 1,
+            "ApplyEntityType": 5,
+            "MaxTargetCount": 1
+          },
+          "OptionalCandidate": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          }
+        },
+        "SkillTargetType": 3,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "TestEN0024_LevelTargetAttachedEntity01",
+              "EntityName": "",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 0,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 2,
+                "TargetingType": 1,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": 1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "TestEn0024_LevelOneTimeAbility01",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "TestEn0024_Dummyeffect04"
+                  ],
+                  "Modifiers": [
+                    {
+                      "$type": "CountLogicEffectTemplateModifierDAO",
+                      "CheckTarget": 0,
+                      "TemplateId": "TestEN0024_DummyEffect_02",
+                      "CountMin": 1,
+                      "CountMax": 99,
+                      "IncludeType": 1
+                    },
+                    {
+                      "$type": "CountLogicEffectTemplateModifierDAO",
+                      "CheckTarget": 0,
+                      "TemplateId": "TestEN0024_DummyEffect_03",
+                      "CountMin": 1,
+                      "CountMax": 99,
+                      "IncludeType": 1
+                    }
+                  ],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 30,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
