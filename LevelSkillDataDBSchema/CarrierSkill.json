@@ -1,0 +1,4363 @@
+{
+  "data_list": [
+    {
+      "Key": "Furious01Ex01",
+      "Data": {
+        "$type": "TimelineSkillActionDAO",
+        "name": "Furious01_Ex01_TimelineSkillAction01",
+        "SkillDataKey": "Furious01Ex01",
+        "Range": 1000,
+        "Angle": 0,
+        "MinRange": 0,
+        "CheckCanUseSkillPoint": false,
+        "IsWeaponMountAfterSkill": false,
+        "IsWeaponUnmountUseSkill": false,
+        "InvokerDirection": 0,
+        "InvokerDirectionWorldPosition": {
+          "X": 0,
+          "Y": 0
+        },
+        "RootMotionMoveData": null,
+        "SkipAttackEnterAfterRootMotion": false,
+        "MainEntityData": {
+          "$type": "CircleAreaEntityDAO",
+          "name": "Furious01_Ex01_LevelCircleAreaEntity01",
+          "EntityName": "Furious01Ex01Entity01",
+          "SpawnRate": 10000,
+          "SpawnDelay": 0,
+          "ApplyType": 4,
+          "DecideTiming": 0,
+          "EntitySpawnIncludeOutOfRangeInputTarget": false,
+          "SpawnPositionType": 2,
+          "SpawnWorldPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionOffset": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionRandomOffsetRange": 0,
+          "OffsetDirectionType": 2,
+          "SpawnDirectionType": 2,
+          "OverrideTargetingRule": true,
+          "TargetSortRule": {
+            "IsValid": true,
+            "SortCriteria": 4,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 2,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidateRule": {
+            "TargetSide": 8,
+            "TargetingType": 2,
+            "ApplyEntityType": 5,
+            "MaxTargetCount": -1
+          },
+          "OptionalCandidateRule": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          },
+          "HighlightOption": 2,
+          "CheckSpawnPositionMovable": false,
+          "TargetContainerIndex": 0,
+          "AttachTarget": false,
+          "AllowDuplicateHit": true,
+          "RemoveEntityIfSkillCancel": false,
+          "Duration": 245,
+          "RotateEntityDirectionEveryFrame": false,
+          "ApplyOffsetRotateEntityDirection": false,
+          "MovingAreaOption": 0,
+          "HitFrames": [
+            157,
+            159,
+            161,
+            163,
+            165,
+            167,
+            169,
+            171,
+            173,
+            175,
+            177,
+            180,
+            183,
+            185,
+            187,
+            189
+          ],
+          "CollisionProperty": {
+            "TransformType": 0,
+            "TransformCount": 0
+          },
+          "CheckBlockHit": false,
+          "AreaAbilities": [
+            {
+              "$type": "LevelOneTimeAbilityDAO",
+              "name": "Furious01_Ex01_LevelOneTimeAbility01",
+              "StartDelay": 0,
+              "LogicEffectGroupIds": [
+                "CarrierSkill_Furious01_Ex01_Effect01"
+              ],
+              "Modifiers": [],
+              "IsReferenceSkillSlot": false,
+              "ReferenceSkillSlot": 0
+            }
+          ],
+          "HitCheckCouplingKey": "",
+          "Radius": 1000
+        },
+        "TargetSortRule": {
+          "IsValid": true,
+          "SortCriteria": 4,
+          "SortStat": 0,
+          "SortParameter": null,
+          "OrderBy": 2,
+          "Reindexing": 0,
+          "AllowedSummonedCount": 0,
+          "RandomTargetSelect": false
+        },
+        "EssentialCandidateRule": {
+          "TargetSide": 8,
+          "TargetingType": 2,
+          "ApplyEntityType": 5,
+          "MaxTargetCount": -1
+        },
+        "OptionalCandidateRule": {
+          "IgnoreUntargetable": false,
+          "AliveState": 0,
+          "SchoolConstraint": {
+            "School": 0,
+            "IncludeType": 0
+          },
+          "PersonalityIdConstraint": {
+            "IncludeType": 0,
+            "PersonalityIds": []
+          },
+          "WeaponConstraint": {
+            "Weapon": 0,
+            "IncludeType": 0
+          },
+          "SquadTypeConstraint": {
+            "SquadType": 0,
+            "IncludeType": 0
+          },
+          "AdaptationConstraint": {
+            "AdaptationType": 0,
+            "AdaptationValues": [],
+            "IncludeType": 0
+          },
+          "BulletConstraint": {
+            "BulletType": 5,
+            "IncludeType": 0
+          },
+          "TacticRangeConstraint": {
+            "TacticRanges": [],
+            "IncludeType": 0
+          },
+          "TagConstraint": {
+            "IncludeType": 0,
+            "TagNamesInt": []
+          },
+          "CoverState": 0,
+          "HPRateConstraint": {
+            "ConstraintType": 0,
+            "HPRate": 0
+          },
+          "TacticRoleConstraint": {
+            "TacticRole": [],
+            "IncludeType": 0
+          },
+          "SpawnSourceConstraint": {
+            "SpawnSources": [],
+            "IncludeType": 0
+          },
+          "BlackboardConstraint": {
+            "KeyType": 0,
+            "KeyString": ""
+          }
+        },
+        "AutoUseRule": {
+          "ConditionType": 0,
+          "ConditionArgument": "",
+          "ConditionCheckTarget": 0,
+          "CoolTimeNotTrigger": 0,
+          "TryCount": 0,
+          "ResetTryCountUseSkill": false,
+          "TriggerRate": 0,
+          "MaxTriggerCount": 0,
+          "CheckMountStatus": false,
+          "TryToUseSkillModifiers": [],
+          "IsValid": true
+        },
+        "Duration": 10,
+        "DistributeType": 0,
+        "RotateTurretOnly": false,
+        "RotateTurretDirectionTargetTracking": false,
+        "RotatingTurretFrameMin": 0,
+        "RotatingTurretFrameMax": 0,
+        "RotateInvokerDirectionEveryFrame": false,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "SkillEntitySpawnerDAO",
+              "name": "Furious01_Ex01_SkillEntitySpawner01",
+              "EntityName": "Furious01Ex01EntitySpawner01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 2,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 2,
+              "SpawnDirectionType": 2,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 8,
+                "TargetingType": 2,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": -1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Duration": 248,
+              "SpawnRule": 0,
+              "RemoveEntityIfSkillCancel": false,
+              "OverrideSkillStartTimingWithSpawnerSpawn": true,
+              "DistributeType": 0,
+              "FireToNextTargetWhenEachToEach": false,
+              "EntityTimeline": [
+                {
+                  "Frame": 1,
+                  "DamageDistributeRate": 625,
+                  "Entity": {
+                    "$type": "CircleAreaEntityDAO",
+                    "name": "Furious01_Ex01_LevelCircleAreaEntity01",
+                    "EntityName": "Furious01Ex01Entity01",
+                    "SpawnRate": 10000,
+                    "SpawnDelay": 0,
+                    "ApplyType": 4,
+                    "DecideTiming": 0,
+                    "EntitySpawnIncludeOutOfRangeInputTarget": false,
+                    "SpawnPositionType": 2,
+                    "SpawnWorldPosition": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionOffset": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionRandomOffsetRange": 0,
+                    "OffsetDirectionType": 2,
+                    "SpawnDirectionType": 2,
+                    "OverrideTargetingRule": true,
+                    "TargetSortRule": {
+                      "IsValid": true,
+                      "SortCriteria": 4,
+                      "SortStat": 0,
+                      "SortParameter": null,
+                      "OrderBy": 2,
+                      "Reindexing": 0,
+                      "AllowedSummonedCount": 0,
+                      "RandomTargetSelect": false
+                    },
+                    "EssentialCandidateRule": {
+                      "TargetSide": 8,
+                      "TargetingType": 2,
+                      "ApplyEntityType": 5,
+                      "MaxTargetCount": -1
+                    },
+                    "OptionalCandidateRule": {
+                      "IgnoreUntargetable": false,
+                      "AliveState": 0,
+                      "SchoolConstraint": {
+                        "School": 0,
+                        "IncludeType": 0
+                      },
+                      "PersonalityIdConstraint": {
+                        "IncludeType": 0,
+                        "PersonalityIds": []
+                      },
+                      "WeaponConstraint": {
+                        "Weapon": 0,
+                        "IncludeType": 0
+                      },
+                      "SquadTypeConstraint": {
+                        "SquadType": 0,
+                        "IncludeType": 0
+                      },
+                      "AdaptationConstraint": {
+                        "AdaptationType": 0,
+                        "AdaptationValues": [],
+                        "IncludeType": 0
+                      },
+                      "BulletConstraint": {
+                        "BulletType": 5,
+                        "IncludeType": 0
+                      },
+                      "TacticRangeConstraint": {
+                        "TacticRanges": [],
+                        "IncludeType": 0
+                      },
+                      "TagConstraint": {
+                        "IncludeType": 0,
+                        "TagNamesInt": []
+                      },
+                      "CoverState": 0,
+                      "HPRateConstraint": {
+                        "ConstraintType": 0,
+                        "HPRate": 0
+                      },
+                      "TacticRoleConstraint": {
+                        "TacticRole": [],
+                        "IncludeType": 0
+                      },
+                      "SpawnSourceConstraint": {
+                        "SpawnSources": [],
+                        "IncludeType": 0
+                      },
+                      "BlackboardConstraint": {
+                        "KeyType": 0,
+                        "KeyString": ""
+                      }
+                    },
+                    "HighlightOption": 2,
+                    "CheckSpawnPositionMovable": false,
+                    "TargetContainerIndex": 0,
+                    "AttachTarget": false,
+                    "AllowDuplicateHit": true,
+                    "RemoveEntityIfSkillCancel": false,
+                    "Duration": 245,
+                    "RotateEntityDirectionEveryFrame": false,
+                    "ApplyOffsetRotateEntityDirection": false,
+                    "MovingAreaOption": 0,
+                    "HitFrames": [
+                      157,
+                      159,
+                      161,
+                      163,
+                      165,
+                      167,
+                      169,
+                      171,
+                      173,
+                      175,
+                      177,
+                      180,
+                      183,
+                      185,
+                      187,
+                      189
+                    ],
+                    "CollisionProperty": {
+                      "TransformType": 0,
+                      "TransformCount": 0
+                    },
+                    "CheckBlockHit": false,
+                    "AreaAbilities": [
+                      {
+                        "$type": "LevelOneTimeAbilityDAO",
+                        "name": "Furious01_Ex01_LevelOneTimeAbility01",
+                        "StartDelay": 0,
+                        "LogicEffectGroupIds": [
+                          "CarrierSkill_Furious01_Ex01_Effect01"
+                        ],
+                        "Modifiers": [],
+                        "IsReferenceSkillSlot": false,
+                        "ReferenceSkillSlot": 0
+                      }
+                    ],
+                    "HitCheckCouplingKey": "",
+                    "Radius": 1000
+                  },
+                  "SpawnCondition": 0,
+                  "SpawnConditionParameter": "",
+                  "SpawnConditionParameterForTag": "",
+                  "SpawnConditionCheckTarget": 0,
+                  "UsePlayTrackBranch": false,
+                  "PlayTrackBranch": {
+                    "PlayTrackGroupName": [],
+                    "MuteTrackGroupName": [],
+                    "InterruptSkillAction": false,
+                    "InterruptSkillActionFrame": 0
+                  }
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 10,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "Furious01Ex02",
+      "Data": {
+        "$type": "TimelineSkillActionDAO",
+        "name": "Furious01_Ex02_TimelineSkillAction01",
+        "SkillDataKey": "Furious01Ex02",
+        "Range": 1000,
+        "Angle": 0,
+        "MinRange": 0,
+        "CheckCanUseSkillPoint": true,
+        "IsWeaponMountAfterSkill": false,
+        "IsWeaponUnmountUseSkill": false,
+        "InvokerDirection": 2,
+        "InvokerDirectionWorldPosition": {
+          "X": 0,
+          "Y": 0
+        },
+        "RootMotionMoveData": null,
+        "SkipAttackEnterAfterRootMotion": false,
+        "MainEntityData": {
+          "$type": "CharacterEntityDAO",
+          "name": "Furious01_Ex02_LevelCharacterEntity01",
+          "EntityName": "Furious01Ex02Entity01",
+          "SpawnRate": 10000,
+          "SpawnDelay": 0,
+          "ApplyType": 4,
+          "DecideTiming": 0,
+          "EntitySpawnIncludeOutOfRangeInputTarget": false,
+          "SpawnPositionType": 2,
+          "SpawnWorldPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionOffset": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionRandomOffsetRange": 0,
+          "OffsetDirectionType": 0,
+          "SpawnDirectionType": 4,
+          "OverrideTargetingRule": false,
+          "TargetSortRule": {
+            "IsValid": false,
+            "SortCriteria": 0,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 0,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidateRule": {
+            "TargetSide": 0,
+            "TargetingType": 0,
+            "ApplyEntityType": 0,
+            "MaxTargetCount": 0
+          },
+          "OptionalCandidateRule": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          },
+          "HighlightOption": 0,
+          "CheckSpawnPositionMovable": true,
+          "TargetContainerIndex": 0,
+          "UniqueName": "SM059000",
+          "AngleOffset": 0,
+          "Duration": 1215,
+          "DestroyAlreadyExist": true,
+          "InitialAreaSpawnerEntity": null,
+          "InitialEntitySpawner": null,
+          "SpawnSameGridLayerAsInvoker": false,
+          "SummonAsEnemy": false,
+          "MovingAreaOption": 0,
+          "CostumeId": 0,
+          "InitialAbilities": [
+            {
+              "$type": "LevelOneTimeAbilityDAO",
+              "name": "Furious01_Ex02_LevelOneTimeAbility01",
+              "StartDelay": 0,
+              "LogicEffectGroupIds": [
+                "CH0165_Ex01_Effect02"
+              ],
+              "Modifiers": [],
+              "IsReferenceSkillSlot": false,
+              "ReferenceSkillSlot": 0
+            }
+          ],
+          "SuccessionFromCasterEquip": true,
+          "SuccessionFromCasterCharacterWeapon": true,
+          "SuccessionFromCasterCharacterGear": false,
+          "InvisibleToStrikerPathing": false,
+          "UseLinkedSummons": false,
+          "UseLinkedFormation": false,
+          "LinkedFormationOffset": [],
+          "IsUseRetreat": false,
+          "RetreatLogicId": {
+            "RetreatLogicEffectGroupIdList": []
+          }
+        },
+        "TargetSortRule": {
+          "IsValid": true,
+          "SortCriteria": 4,
+          "SortStat": 0,
+          "SortParameter": null,
+          "OrderBy": 2,
+          "Reindexing": 0,
+          "AllowedSummonedCount": 0,
+          "RandomTargetSelect": false
+        },
+        "EssentialCandidateRule": {
+          "TargetSide": 4,
+          "TargetingType": 2,
+          "ApplyEntityType": 5,
+          "MaxTargetCount": -1
+        },
+        "OptionalCandidateRule": {
+          "IgnoreUntargetable": false,
+          "AliveState": 0,
+          "SchoolConstraint": {
+            "School": 0,
+            "IncludeType": 0
+          },
+          "PersonalityIdConstraint": {
+            "IncludeType": 0,
+            "PersonalityIds": []
+          },
+          "WeaponConstraint": {
+            "Weapon": 0,
+            "IncludeType": 0
+          },
+          "SquadTypeConstraint": {
+            "SquadType": 0,
+            "IncludeType": 0
+          },
+          "AdaptationConstraint": {
+            "AdaptationType": 0,
+            "AdaptationValues": [],
+            "IncludeType": 0
+          },
+          "BulletConstraint": {
+            "BulletType": 5,
+            "IncludeType": 0
+          },
+          "TacticRangeConstraint": {
+            "TacticRanges": [],
+            "IncludeType": 0
+          },
+          "TagConstraint": {
+            "IncludeType": 0,
+            "TagNamesInt": []
+          },
+          "CoverState": 0,
+          "HPRateConstraint": {
+            "ConstraintType": 0,
+            "HPRate": 0
+          },
+          "TacticRoleConstraint": {
+            "TacticRole": [],
+            "IncludeType": 0
+          },
+          "SpawnSourceConstraint": {
+            "SpawnSources": [],
+            "IncludeType": 0
+          },
+          "BlackboardConstraint": {
+            "KeyType": 0,
+            "KeyString": ""
+          }
+        },
+        "AutoUseRule": {
+          "ConditionType": 0,
+          "ConditionArgument": "",
+          "ConditionCheckTarget": 0,
+          "CoolTimeNotTrigger": 0,
+          "TryCount": 0,
+          "ResetTryCountUseSkill": false,
+          "TriggerRate": 0,
+          "MaxTriggerCount": 0,
+          "CheckMountStatus": false,
+          "TryToUseSkillModifiers": [],
+          "IsValid": true
+        },
+        "Duration": 5,
+        "DistributeType": 0,
+        "RotateTurretOnly": false,
+        "RotateTurretDirectionTargetTracking": false,
+        "RotatingTurretFrameMin": 0,
+        "RotatingTurretFrameMax": 0,
+        "RotateInvokerDirectionEveryFrame": false,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "CharacterEntityDAO",
+              "name": "Furious01_Ex02_LevelCharacterEntity01",
+              "EntityName": "Furious01Ex02Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 2,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 4,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": true,
+              "TargetContainerIndex": 0,
+              "UniqueName": "SM059000",
+              "AngleOffset": 0,
+              "Duration": 1215,
+              "DestroyAlreadyExist": true,
+              "InitialAreaSpawnerEntity": null,
+              "InitialEntitySpawner": null,
+              "SpawnSameGridLayerAsInvoker": false,
+              "SummonAsEnemy": false,
+              "MovingAreaOption": 0,
+              "CostumeId": 0,
+              "InitialAbilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex02_LevelOneTimeAbility01",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CH0165_Ex01_Effect02"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ],
+              "SuccessionFromCasterEquip": true,
+              "SuccessionFromCasterCharacterWeapon": true,
+              "SuccessionFromCasterCharacterGear": false,
+              "InvisibleToStrikerPathing": false,
+              "UseLinkedSummons": false,
+              "UseLinkedFormation": false,
+              "LinkedFormationOffset": [],
+              "IsUseRetreat": false,
+              "RetreatLogicId": {
+                "RetreatLogicEffectGroupIdList": []
+              }
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 3,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "CircleAreaEntityDAO",
+              "name": "Furious01_Ex02_LevelCircleAreaEntity01_HighlightDummy",
+              "EntityName": "Furious01Ex02Entity02",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 2,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 1,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "AttachTarget": false,
+              "AllowDuplicateHit": false,
+              "RemoveEntityIfSkillCancel": false,
+              "Duration": 2,
+              "RotateEntityDirectionEveryFrame": false,
+              "ApplyOffsetRotateEntityDirection": false,
+              "MovingAreaOption": 0,
+              "HitFrames": [
+                1
+              ],
+              "CollisionProperty": {
+                "TransformType": 0,
+                "TransformCount": 0
+              },
+              "CheckBlockHit": false,
+              "AreaAbilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex02_LevelOneTimeAbility02",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSKill_Furious01_Ex02_Effect02"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ],
+              "HitCheckCouplingKey": "",
+              "Radius": 400
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 5,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "Furious01Ex03",
+      "Data": {
+        "$type": "TimelineSkillActionDAO",
+        "name": "Furious01_Ex03_TimelineSkillAction01",
+        "SkillDataKey": "Furious01Ex03",
+        "Range": 1000,
+        "Angle": 0,
+        "MinRange": 0,
+        "CheckCanUseSkillPoint": false,
+        "IsWeaponMountAfterSkill": false,
+        "IsWeaponUnmountUseSkill": false,
+        "InvokerDirection": 0,
+        "InvokerDirectionWorldPosition": {
+          "X": 0,
+          "Y": 0
+        },
+        "RootMotionMoveData": null,
+        "SkipAttackEnterAfterRootMotion": false,
+        "MainEntityData": {
+          "$type": "TargetAttachedEntityDAO",
+          "name": "Furious01_Ex03_LevelTargetAttachedSkillEntity01_Damage",
+          "EntityName": "Furious01Ex03Entity01",
+          "SpawnRate": 10000,
+          "SpawnDelay": 0,
+          "ApplyType": 4,
+          "DecideTiming": 0,
+          "EntitySpawnIncludeOutOfRangeInputTarget": false,
+          "SpawnPositionType": 7,
+          "SpawnWorldPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionOffset": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionRandomOffsetRange": 0,
+          "OffsetDirectionType": 3,
+          "SpawnDirectionType": 3,
+          "OverrideTargetingRule": false,
+          "TargetSortRule": {
+            "IsValid": false,
+            "SortCriteria": 0,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 0,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidateRule": {
+            "TargetSide": 0,
+            "TargetingType": 0,
+            "ApplyEntityType": 0,
+            "MaxTargetCount": 0
+          },
+          "OptionalCandidateRule": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          },
+          "HighlightOption": 2,
+          "CheckSpawnPositionMovable": false,
+          "TargetContainerIndex": 0,
+          "Abilities": [
+            {
+              "$type": "LevelOneTimeAbilityDAO",
+              "name": "Furious01_Ex03_LevelOneTimeAbility01",
+              "StartDelay": 0,
+              "LogicEffectGroupIds": [
+                "CarrierSkill_Furious01_Ex03_Effect01"
+              ],
+              "Modifiers": [],
+              "IsReferenceSkillSlot": false,
+              "ReferenceSkillSlot": 0
+            }
+          ]
+        },
+        "TargetSortRule": {
+          "IsValid": true,
+          "SortCriteria": 4,
+          "SortStat": 0,
+          "SortParameter": null,
+          "OrderBy": 2,
+          "Reindexing": 0,
+          "AllowedSummonedCount": 0,
+          "RandomTargetSelect": false
+        },
+        "EssentialCandidateRule": {
+          "TargetSide": 8,
+          "TargetingType": 1,
+          "ApplyEntityType": 5,
+          "MaxTargetCount": 1
+        },
+        "OptionalCandidateRule": {
+          "IgnoreUntargetable": false,
+          "AliveState": 0,
+          "SchoolConstraint": {
+            "School": 0,
+            "IncludeType": 0
+          },
+          "PersonalityIdConstraint": {
+            "IncludeType": 0,
+            "PersonalityIds": []
+          },
+          "WeaponConstraint": {
+            "Weapon": 0,
+            "IncludeType": 0
+          },
+          "SquadTypeConstraint": {
+            "SquadType": 0,
+            "IncludeType": 0
+          },
+          "AdaptationConstraint": {
+            "AdaptationType": 0,
+            "AdaptationValues": [],
+            "IncludeType": 0
+          },
+          "BulletConstraint": {
+            "BulletType": 5,
+            "IncludeType": 0
+          },
+          "TacticRangeConstraint": {
+            "TacticRanges": [],
+            "IncludeType": 0
+          },
+          "TagConstraint": {
+            "IncludeType": 0,
+            "TagNamesInt": []
+          },
+          "CoverState": 0,
+          "HPRateConstraint": {
+            "ConstraintType": 0,
+            "HPRate": 0
+          },
+          "TacticRoleConstraint": {
+            "TacticRole": [],
+            "IncludeType": 0
+          },
+          "SpawnSourceConstraint": {
+            "SpawnSources": [],
+            "IncludeType": 0
+          },
+          "BlackboardConstraint": {
+            "KeyType": 0,
+            "KeyString": ""
+          }
+        },
+        "AutoUseRule": {
+          "ConditionType": 0,
+          "ConditionArgument": "",
+          "ConditionCheckTarget": 0,
+          "CoolTimeNotTrigger": 0,
+          "TryCount": 0,
+          "ResetTryCountUseSkill": false,
+          "TriggerRate": 0,
+          "MaxTriggerCount": 0,
+          "CheckMountStatus": false,
+          "TryToUseSkillModifiers": [],
+          "IsValid": true
+        },
+        "Duration": 5,
+        "DistributeType": 0,
+        "RotateTurretOnly": false,
+        "RotateTurretDirectionTargetTracking": false,
+        "RotatingTurretFrameMin": 0,
+        "RotatingTurretFrameMax": 0,
+        "RotateInvokerDirectionEveryFrame": false,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "SkillEntitySpawnerDAO",
+              "name": "Furious01_Ex03_SkillEntitySpawner01",
+              "EntityName": "Furious01Ex03Entity04",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 2,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 3,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 8,
+                "TargetingType": 1,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": 1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Duration": 270,
+              "SpawnRule": 0,
+              "RemoveEntityIfSkillCancel": false,
+              "OverrideSkillStartTimingWithSpawnerSpawn": true,
+              "DistributeType": 0,
+              "FireToNextTargetWhenEachToEach": false,
+              "EntityTimeline": [
+                {
+                  "Frame": 1,
+                  "DamageDistributeRate": 10000,
+                  "Entity": {
+                    "$type": "TargetAttachedEntityDAO",
+                    "name": "Furious01_Ex03_LevelTargetAttachedSkillEntity02_Dummy",
+                    "EntityName": "Furious01Ex03Entity02",
+                    "SpawnRate": 10000,
+                    "SpawnDelay": 0,
+                    "ApplyType": 4,
+                    "DecideTiming": 0,
+                    "EntitySpawnIncludeOutOfRangeInputTarget": false,
+                    "SpawnPositionType": 7,
+                    "SpawnWorldPosition": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionOffset": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionRandomOffsetRange": 0,
+                    "OffsetDirectionType": 3,
+                    "SpawnDirectionType": 3,
+                    "OverrideTargetingRule": false,
+                    "TargetSortRule": {
+                      "IsValid": false,
+                      "SortCriteria": 0,
+                      "SortStat": 0,
+                      "SortParameter": null,
+                      "OrderBy": 0,
+                      "Reindexing": 0,
+                      "AllowedSummonedCount": 0,
+                      "RandomTargetSelect": false
+                    },
+                    "EssentialCandidateRule": {
+                      "TargetSide": 0,
+                      "TargetingType": 0,
+                      "ApplyEntityType": 0,
+                      "MaxTargetCount": 0
+                    },
+                    "OptionalCandidateRule": {
+                      "IgnoreUntargetable": false,
+                      "AliveState": 0,
+                      "SchoolConstraint": {
+                        "School": 0,
+                        "IncludeType": 0
+                      },
+                      "PersonalityIdConstraint": {
+                        "IncludeType": 0,
+                        "PersonalityIds": []
+                      },
+                      "WeaponConstraint": {
+                        "Weapon": 0,
+                        "IncludeType": 0
+                      },
+                      "SquadTypeConstraint": {
+                        "SquadType": 0,
+                        "IncludeType": 0
+                      },
+                      "AdaptationConstraint": {
+                        "AdaptationType": 0,
+                        "AdaptationValues": [],
+                        "IncludeType": 0
+                      },
+                      "BulletConstraint": {
+                        "BulletType": 5,
+                        "IncludeType": 0
+                      },
+                      "TacticRangeConstraint": {
+                        "TacticRanges": [],
+                        "IncludeType": 0
+                      },
+                      "TagConstraint": {
+                        "IncludeType": 0,
+                        "TagNamesInt": []
+                      },
+                      "CoverState": 0,
+                      "HPRateConstraint": {
+                        "ConstraintType": 0,
+                        "HPRate": 0
+                      },
+                      "TacticRoleConstraint": {
+                        "TacticRole": [],
+                        "IncludeType": 0
+                      },
+                      "SpawnSourceConstraint": {
+                        "SpawnSources": [],
+                        "IncludeType": 0
+                      },
+                      "BlackboardConstraint": {
+                        "KeyType": 0,
+                        "KeyString": ""
+                      }
+                    },
+                    "HighlightOption": 0,
+                    "CheckSpawnPositionMovable": false,
+                    "TargetContainerIndex": 0,
+                    "Abilities": [
+                      {
+                        "$type": "LevelOneTimeAbilityDAO",
+                        "name": "Furious01_Ex03_LevelOneTimeAbility02_Dummy",
+                        "StartDelay": 0,
+                        "LogicEffectGroupIds": [
+                          "CarrierSkill_Furious01_Ex03_Effect02"
+                        ],
+                        "Modifiers": [],
+                        "IsReferenceSkillSlot": false,
+                        "ReferenceSkillSlot": 0
+                      }
+                    ]
+                  },
+                  "SpawnCondition": 0,
+                  "SpawnConditionParameter": "",
+                  "SpawnConditionParameterForTag": "",
+                  "SpawnConditionCheckTarget": 0,
+                  "UsePlayTrackBranch": false,
+                  "PlayTrackBranch": {
+                    "PlayTrackGroupName": [],
+                    "MuteTrackGroupName": [],
+                    "InterruptSkillAction": false,
+                    "InterruptSkillActionFrame": 0
+                  }
+                },
+                {
+                  "Frame": 128,
+                  "DamageDistributeRate": 10000,
+                  "Entity": {
+                    "$type": "TargetSkillEntityDAO",
+                    "name": "Furious01_Ex03_LevelTargetSkillEntity03",
+                    "EntityName": "Furious01Ex03Entity03",
+                    "SpawnRate": 10000,
+                    "SpawnDelay": 0,
+                    "ApplyType": 4,
+                    "DecideTiming": 0,
+                    "EntitySpawnIncludeOutOfRangeInputTarget": false,
+                    "SpawnPositionType": 7,
+                    "SpawnWorldPosition": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionOffset": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionRandomOffsetRange": 0,
+                    "OffsetDirectionType": 3,
+                    "SpawnDirectionType": 3,
+                    "OverrideTargetingRule": false,
+                    "TargetSortRule": {
+                      "IsValid": false,
+                      "SortCriteria": 0,
+                      "SortStat": 0,
+                      "SortParameter": null,
+                      "OrderBy": 0,
+                      "Reindexing": 0,
+                      "AllowedSummonedCount": 0,
+                      "RandomTargetSelect": false
+                    },
+                    "EssentialCandidateRule": {
+                      "TargetSide": 0,
+                      "TargetingType": 0,
+                      "ApplyEntityType": 0,
+                      "MaxTargetCount": 0
+                    },
+                    "OptionalCandidateRule": {
+                      "IgnoreUntargetable": false,
+                      "AliveState": 0,
+                      "SchoolConstraint": {
+                        "School": 0,
+                        "IncludeType": 0
+                      },
+                      "PersonalityIdConstraint": {
+                        "IncludeType": 0,
+                        "PersonalityIds": []
+                      },
+                      "WeaponConstraint": {
+                        "Weapon": 0,
+                        "IncludeType": 0
+                      },
+                      "SquadTypeConstraint": {
+                        "SquadType": 0,
+                        "IncludeType": 0
+                      },
+                      "AdaptationConstraint": {
+                        "AdaptationType": 0,
+                        "AdaptationValues": [],
+                        "IncludeType": 0
+                      },
+                      "BulletConstraint": {
+                        "BulletType": 5,
+                        "IncludeType": 0
+                      },
+                      "TacticRangeConstraint": {
+                        "TacticRanges": [],
+                        "IncludeType": 0
+                      },
+                      "TagConstraint": {
+                        "IncludeType": 0,
+                        "TagNamesInt": []
+                      },
+                      "CoverState": 0,
+                      "HPRateConstraint": {
+                        "ConstraintType": 0,
+                        "HPRate": 0
+                      },
+                      "TacticRoleConstraint": {
+                        "TacticRole": [],
+                        "IncludeType": 0
+                      },
+                      "SpawnSourceConstraint": {
+                        "SpawnSources": [],
+                        "IncludeType": 0
+                      },
+                      "BlackboardConstraint": {
+                        "KeyType": 0,
+                        "KeyString": ""
+                      }
+                    },
+                    "HighlightOption": 0,
+                    "CheckSpawnPositionMovable": false,
+                    "TargetContainerIndex": 0,
+                    "Abilities": [
+                      {
+                        "$type": "LevelOneTimeAbilityDAO",
+                        "name": "Furious01_Ex03_LevelOneTimeAbility03",
+                        "StartDelay": 0,
+                        "LogicEffectGroupIds": [
+                          "CarrierSkill_Furious01_Ex03_Effect03"
+                        ],
+                        "Modifiers": [],
+                        "IsReferenceSkillSlot": false,
+                        "ReferenceSkillSlot": 0
+                      }
+                    ]
+                  },
+                  "SpawnCondition": 0,
+                  "SpawnConditionParameter": "",
+                  "SpawnConditionParameterForTag": "",
+                  "SpawnConditionCheckTarget": 0,
+                  "UsePlayTrackBranch": false,
+                  "PlayTrackBranch": {
+                    "PlayTrackGroupName": [],
+                    "MuteTrackGroupName": [],
+                    "InterruptSkillAction": false,
+                    "InterruptSkillActionFrame": 0
+                  }
+                },
+                {
+                  "Frame": 130,
+                  "DamageDistributeRate": 3333,
+                  "Entity": {
+                    "$type": "TargetAttachedEntityDAO",
+                    "name": "Furious01_Ex03_LevelTargetAttachedSkillEntity01_Damage",
+                    "EntityName": "Furious01Ex03Entity01",
+                    "SpawnRate": 10000,
+                    "SpawnDelay": 0,
+                    "ApplyType": 4,
+                    "DecideTiming": 0,
+                    "EntitySpawnIncludeOutOfRangeInputTarget": false,
+                    "SpawnPositionType": 7,
+                    "SpawnWorldPosition": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionOffset": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionRandomOffsetRange": 0,
+                    "OffsetDirectionType": 3,
+                    "SpawnDirectionType": 3,
+                    "OverrideTargetingRule": false,
+                    "TargetSortRule": {
+                      "IsValid": false,
+                      "SortCriteria": 0,
+                      "SortStat": 0,
+                      "SortParameter": null,
+                      "OrderBy": 0,
+                      "Reindexing": 0,
+                      "AllowedSummonedCount": 0,
+                      "RandomTargetSelect": false
+                    },
+                    "EssentialCandidateRule": {
+                      "TargetSide": 0,
+                      "TargetingType": 0,
+                      "ApplyEntityType": 0,
+                      "MaxTargetCount": 0
+                    },
+                    "OptionalCandidateRule": {
+                      "IgnoreUntargetable": false,
+                      "AliveState": 0,
+                      "SchoolConstraint": {
+                        "School": 0,
+                        "IncludeType": 0
+                      },
+                      "PersonalityIdConstraint": {
+                        "IncludeType": 0,
+                        "PersonalityIds": []
+                      },
+                      "WeaponConstraint": {
+                        "Weapon": 0,
+                        "IncludeType": 0
+                      },
+                      "SquadTypeConstraint": {
+                        "SquadType": 0,
+                        "IncludeType": 0
+                      },
+                      "AdaptationConstraint": {
+                        "AdaptationType": 0,
+                        "AdaptationValues": [],
+                        "IncludeType": 0
+                      },
+                      "BulletConstraint": {
+                        "BulletType": 5,
+                        "IncludeType": 0
+                      },
+                      "TacticRangeConstraint": {
+                        "TacticRanges": [],
+                        "IncludeType": 0
+                      },
+                      "TagConstraint": {
+                        "IncludeType": 0,
+                        "TagNamesInt": []
+                      },
+                      "CoverState": 0,
+                      "HPRateConstraint": {
+                        "ConstraintType": 0,
+                        "HPRate": 0
+                      },
+                      "TacticRoleConstraint": {
+                        "TacticRole": [],
+                        "IncludeType": 0
+                      },
+                      "SpawnSourceConstraint": {
+                        "SpawnSources": [],
+                        "IncludeType": 0
+                      },
+                      "BlackboardConstraint": {
+                        "KeyType": 0,
+                        "KeyString": ""
+                      }
+                    },
+                    "HighlightOption": 2,
+                    "CheckSpawnPositionMovable": false,
+                    "TargetContainerIndex": 0,
+                    "Abilities": [
+                      {
+                        "$type": "LevelOneTimeAbilityDAO",
+                        "name": "Furious01_Ex03_LevelOneTimeAbility01",
+                        "StartDelay": 0,
+                        "LogicEffectGroupIds": [
+                          "CarrierSkill_Furious01_Ex03_Effect01"
+                        ],
+                        "Modifiers": [],
+                        "IsReferenceSkillSlot": false,
+                        "ReferenceSkillSlot": 0
+                      }
+                    ]
+                  },
+                  "SpawnCondition": 0,
+                  "SpawnConditionParameter": "",
+                  "SpawnConditionParameterForTag": "",
+                  "SpawnConditionCheckTarget": 0,
+                  "UsePlayTrackBranch": false,
+                  "PlayTrackBranch": {
+                    "PlayTrackGroupName": [],
+                    "MuteTrackGroupName": [],
+                    "InterruptSkillAction": false,
+                    "InterruptSkillActionFrame": 0
+                  }
+                },
+                {
+                  "Frame": 175,
+                  "DamageDistributeRate": 3333,
+                  "Entity": {
+                    "$type": "TargetAttachedEntityDAO",
+                    "name": "Furious01_Ex03_LevelTargetAttachedSkillEntity01_Damage",
+                    "EntityName": "Furious01Ex03Entity01",
+                    "SpawnRate": 10000,
+                    "SpawnDelay": 0,
+                    "ApplyType": 4,
+                    "DecideTiming": 0,
+                    "EntitySpawnIncludeOutOfRangeInputTarget": false,
+                    "SpawnPositionType": 7,
+                    "SpawnWorldPosition": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionOffset": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionRandomOffsetRange": 0,
+                    "OffsetDirectionType": 3,
+                    "SpawnDirectionType": 3,
+                    "OverrideTargetingRule": false,
+                    "TargetSortRule": {
+                      "IsValid": false,
+                      "SortCriteria": 0,
+                      "SortStat": 0,
+                      "SortParameter": null,
+                      "OrderBy": 0,
+                      "Reindexing": 0,
+                      "AllowedSummonedCount": 0,
+                      "RandomTargetSelect": false
+                    },
+                    "EssentialCandidateRule": {
+                      "TargetSide": 0,
+                      "TargetingType": 0,
+                      "ApplyEntityType": 0,
+                      "MaxTargetCount": 0
+                    },
+                    "OptionalCandidateRule": {
+                      "IgnoreUntargetable": false,
+                      "AliveState": 0,
+                      "SchoolConstraint": {
+                        "School": 0,
+                        "IncludeType": 0
+                      },
+                      "PersonalityIdConstraint": {
+                        "IncludeType": 0,
+                        "PersonalityIds": []
+                      },
+                      "WeaponConstraint": {
+                        "Weapon": 0,
+                        "IncludeType": 0
+                      },
+                      "SquadTypeConstraint": {
+                        "SquadType": 0,
+                        "IncludeType": 0
+                      },
+                      "AdaptationConstraint": {
+                        "AdaptationType": 0,
+                        "AdaptationValues": [],
+                        "IncludeType": 0
+                      },
+                      "BulletConstraint": {
+                        "BulletType": 5,
+                        "IncludeType": 0
+                      },
+                      "TacticRangeConstraint": {
+                        "TacticRanges": [],
+                        "IncludeType": 0
+                      },
+                      "TagConstraint": {
+                        "IncludeType": 0,
+                        "TagNamesInt": []
+                      },
+                      "CoverState": 0,
+                      "HPRateConstraint": {
+                        "ConstraintType": 0,
+                        "HPRate": 0
+                      },
+                      "TacticRoleConstraint": {
+                        "TacticRole": [],
+                        "IncludeType": 0
+                      },
+                      "SpawnSourceConstraint": {
+                        "SpawnSources": [],
+                        "IncludeType": 0
+                      },
+                      "BlackboardConstraint": {
+                        "KeyType": 0,
+                        "KeyString": ""
+                      }
+                    },
+                    "HighlightOption": 2,
+                    "CheckSpawnPositionMovable": false,
+                    "TargetContainerIndex": 0,
+                    "Abilities": [
+                      {
+                        "$type": "LevelOneTimeAbilityDAO",
+                        "name": "Furious01_Ex03_LevelOneTimeAbility01",
+                        "StartDelay": 0,
+                        "LogicEffectGroupIds": [
+                          "CarrierSkill_Furious01_Ex03_Effect01"
+                        ],
+                        "Modifiers": [],
+                        "IsReferenceSkillSlot": false,
+                        "ReferenceSkillSlot": 0
+                      }
+                    ]
+                  },
+                  "SpawnCondition": 0,
+                  "SpawnConditionParameter": "",
+                  "SpawnConditionParameterForTag": "",
+                  "SpawnConditionCheckTarget": 0,
+                  "UsePlayTrackBranch": false,
+                  "PlayTrackBranch": {
+                    "PlayTrackGroupName": [],
+                    "MuteTrackGroupName": [],
+                    "InterruptSkillAction": false,
+                    "InterruptSkillActionFrame": 0
+                  }
+                },
+                {
+                  "Frame": 223,
+                  "DamageDistributeRate": 3334,
+                  "Entity": {
+                    "$type": "TargetAttachedEntityDAO",
+                    "name": "Furious01_Ex03_LevelTargetAttachedSkillEntity01_Damage",
+                    "EntityName": "Furious01Ex03Entity01",
+                    "SpawnRate": 10000,
+                    "SpawnDelay": 0,
+                    "ApplyType": 4,
+                    "DecideTiming": 0,
+                    "EntitySpawnIncludeOutOfRangeInputTarget": false,
+                    "SpawnPositionType": 7,
+                    "SpawnWorldPosition": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionOffset": {
+                      "X": 0,
+                      "Y": 0
+                    },
+                    "PositionRandomOffsetRange": 0,
+                    "OffsetDirectionType": 3,
+                    "SpawnDirectionType": 3,
+                    "OverrideTargetingRule": false,
+                    "TargetSortRule": {
+                      "IsValid": false,
+                      "SortCriteria": 0,
+                      "SortStat": 0,
+                      "SortParameter": null,
+                      "OrderBy": 0,
+                      "Reindexing": 0,
+                      "AllowedSummonedCount": 0,
+                      "RandomTargetSelect": false
+                    },
+                    "EssentialCandidateRule": {
+                      "TargetSide": 0,
+                      "TargetingType": 0,
+                      "ApplyEntityType": 0,
+                      "MaxTargetCount": 0
+                    },
+                    "OptionalCandidateRule": {
+                      "IgnoreUntargetable": false,
+                      "AliveState": 0,
+                      "SchoolConstraint": {
+                        "School": 0,
+                        "IncludeType": 0
+                      },
+                      "PersonalityIdConstraint": {
+                        "IncludeType": 0,
+                        "PersonalityIds": []
+                      },
+                      "WeaponConstraint": {
+                        "Weapon": 0,
+                        "IncludeType": 0
+                      },
+                      "SquadTypeConstraint": {
+                        "SquadType": 0,
+                        "IncludeType": 0
+                      },
+                      "AdaptationConstraint": {
+                        "AdaptationType": 0,
+                        "AdaptationValues": [],
+                        "IncludeType": 0
+                      },
+                      "BulletConstraint": {
+                        "BulletType": 5,
+                        "IncludeType": 0
+                      },
+                      "TacticRangeConstraint": {
+                        "TacticRanges": [],
+                        "IncludeType": 0
+                      },
+                      "TagConstraint": {
+                        "IncludeType": 0,
+                        "TagNamesInt": []
+                      },
+                      "CoverState": 0,
+                      "HPRateConstraint": {
+                        "ConstraintType": 0,
+                        "HPRate": 0
+                      },
+                      "TacticRoleConstraint": {
+                        "TacticRole": [],
+                        "IncludeType": 0
+                      },
+                      "SpawnSourceConstraint": {
+                        "SpawnSources": [],
+                        "IncludeType": 0
+                      },
+                      "BlackboardConstraint": {
+                        "KeyType": 0,
+                        "KeyString": ""
+                      }
+                    },
+                    "HighlightOption": 2,
+                    "CheckSpawnPositionMovable": false,
+                    "TargetContainerIndex": 0,
+                    "Abilities": [
+                      {
+                        "$type": "LevelOneTimeAbilityDAO",
+                        "name": "Furious01_Ex03_LevelOneTimeAbility01",
+                        "StartDelay": 0,
+                        "LogicEffectGroupIds": [
+                          "CarrierSkill_Furious01_Ex03_Effect01"
+                        ],
+                        "Modifiers": [],
+                        "IsReferenceSkillSlot": false,
+                        "ReferenceSkillSlot": 0
+                      }
+                    ]
+                  },
+                  "SpawnCondition": 0,
+                  "SpawnConditionParameter": "",
+                  "SpawnConditionParameterForTag": "",
+                  "SpawnConditionCheckTarget": 0,
+                  "UsePlayTrackBranch": false,
+                  "PlayTrackBranch": {
+                    "PlayTrackGroupName": [],
+                    "MuteTrackGroupName": [],
+                    "InterruptSkillAction": false,
+                    "InterruptSkillActionFrame": 0
+                  }
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 5,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "Furious01Ex04",
+      "Data": {
+        "$type": "TimelineSkillActionDAO",
+        "name": "Furious01_Ex04_TimelineSkillAction01",
+        "SkillDataKey": "Furious01Ex04",
+        "Range": 1000,
+        "Angle": 0,
+        "MinRange": 0,
+        "CheckCanUseSkillPoint": false,
+        "IsWeaponMountAfterSkill": false,
+        "IsWeaponUnmountUseSkill": false,
+        "InvokerDirection": 3,
+        "InvokerDirectionWorldPosition": {
+          "X": 0,
+          "Y": 0
+        },
+        "RootMotionMoveData": null,
+        "SkipAttackEnterAfterRootMotion": false,
+        "MainEntityData": {
+          "$type": "TargetAttachedEntityDAO",
+          "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+          "EntityName": "Furious01Ex04Entity01",
+          "SpawnRate": 10000,
+          "SpawnDelay": 0,
+          "ApplyType": 4,
+          "DecideTiming": 0,
+          "EntitySpawnIncludeOutOfRangeInputTarget": false,
+          "SpawnPositionType": 3,
+          "SpawnWorldPosition": {
+            "X": 3,
+            "Y": -12
+          },
+          "PositionOffset": {
+            "X": 0,
+            "Y": 0
+          },
+          "PositionRandomOffsetRange": 0,
+          "OffsetDirectionType": 8,
+          "SpawnDirectionType": 3,
+          "OverrideTargetingRule": false,
+          "TargetSortRule": {
+            "IsValid": false,
+            "SortCriteria": 0,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 0,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidateRule": {
+            "TargetSide": 0,
+            "TargetingType": 0,
+            "ApplyEntityType": 0,
+            "MaxTargetCount": 0
+          },
+          "OptionalCandidateRule": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          },
+          "HighlightOption": 0,
+          "CheckSpawnPositionMovable": false,
+          "TargetContainerIndex": 0,
+          "Abilities": [
+            {
+              "$type": "LevelOneTimeAbilityDAO",
+              "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+              "StartDelay": 0,
+              "LogicEffectGroupIds": [
+                "CarrierSkill_Furious01_Ex04_Effect01",
+                "CarrierSkill_Furious01_Ex04_Effect01",
+                "CarrierSkill_Furious01_Ex04_Effect01",
+                "CarrierSkill_Furious01_Ex04_Effect01",
+                "CarrierSkill_Furious01_Ex04_Effect01"
+              ],
+              "Modifiers": [],
+              "IsReferenceSkillSlot": false,
+              "ReferenceSkillSlot": 0
+            }
+          ]
+        },
+        "TargetSortRule": {
+          "IsValid": true,
+          "SortCriteria": 4,
+          "SortStat": 0,
+          "SortParameter": null,
+          "OrderBy": 2,
+          "Reindexing": 0,
+          "AllowedSummonedCount": 0,
+          "RandomTargetSelect": false
+        },
+        "EssentialCandidateRule": {
+          "TargetSide": 8,
+          "TargetingType": 1,
+          "ApplyEntityType": 5,
+          "MaxTargetCount": 1
+        },
+        "OptionalCandidateRule": {
+          "IgnoreUntargetable": false,
+          "AliveState": 0,
+          "SchoolConstraint": {
+            "School": 0,
+            "IncludeType": 0
+          },
+          "PersonalityIdConstraint": {
+            "IncludeType": 0,
+            "PersonalityIds": []
+          },
+          "WeaponConstraint": {
+            "Weapon": 0,
+            "IncludeType": 0
+          },
+          "SquadTypeConstraint": {
+            "SquadType": 0,
+            "IncludeType": 0
+          },
+          "AdaptationConstraint": {
+            "AdaptationType": 0,
+            "AdaptationValues": [],
+            "IncludeType": 0
+          },
+          "BulletConstraint": {
+            "BulletType": 5,
+            "IncludeType": 0
+          },
+          "TacticRangeConstraint": {
+            "TacticRanges": [],
+            "IncludeType": 0
+          },
+          "TagConstraint": {
+            "IncludeType": 0,
+            "TagNamesInt": []
+          },
+          "CoverState": 0,
+          "HPRateConstraint": {
+            "ConstraintType": 0,
+            "HPRate": 0
+          },
+          "TacticRoleConstraint": {
+            "TacticRole": [],
+            "IncludeType": 0
+          },
+          "SpawnSourceConstraint": {
+            "SpawnSources": [],
+            "IncludeType": 0
+          },
+          "BlackboardConstraint": {
+            "KeyType": 0,
+            "KeyString": ""
+          }
+        },
+        "AutoUseRule": {
+          "ConditionType": 0,
+          "ConditionArgument": "",
+          "ConditionCheckTarget": 0,
+          "CoolTimeNotTrigger": 0,
+          "TryCount": 0,
+          "ResetTryCountUseSkill": false,
+          "TriggerRate": 0,
+          "MaxTriggerCount": 0,
+          "CheckMountStatus": false,
+          "TryToUseSkillModifiers": [],
+          "IsValid": true
+        },
+        "Duration": 90,
+        "DistributeType": 0,
+        "RotateTurretOnly": false,
+        "RotateTurretDirectionTargetTracking": false,
+        "RotatingTurretFrameMin": 0,
+        "RotatingTurretFrameMax": 0,
+        "RotateInvokerDirectionEveryFrame": false,
+        "EntityTimeline": [
+          {
+            "Frame": 31,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity02_Effect",
+              "EntityName": "Furious01Ex04Entity02",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility02_EffectDummy",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect02"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                },
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility03_EndLogicDummy",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect03"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 32,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 50,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 60,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 65,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 70,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 75,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 76,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 77,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 78,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 79,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 80,
+            "DamageDistributeRate": 10000,
+            "Entity": {
+              "$type": "TargetAttachedEntityDAO",
+              "name": "Furious01_Ex04_LevelTargetAttachedEntity01_Damage",
+              "EntityName": "Furious01Ex04Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 3,
+              "SpawnWorldPosition": {
+                "X": 3,
+                "Y": -12
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 8,
+              "SpawnDirectionType": 3,
+              "OverrideTargetingRule": false,
+              "TargetSortRule": {
+                "IsValid": false,
+                "SortCriteria": 0,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 0,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 0,
+                "TargetingType": 0,
+                "ApplyEntityType": 0,
+                "MaxTargetCount": 0
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_Ex04_LevelOneTimeAbility01_Damage",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01",
+                    "CarrierSkill_Furious01_Ex04_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 90,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "Furious01Passive01",
+      "Data": {
+        "$type": "PassiveSkillDAO",
+        "name": "Furious01_ExtraPassive01_PassiveSkill01",
+        "SkillDataKey": "Furious01Passive01",
+        "Duration": -1,
+        "MaxTriggerCount": 1,
+        "CoolTimeNotTrigger": 0,
+        "TryCount": 1,
+        "ResetTryCountUseSkill": false,
+        "TriggerCondition": {
+          "Event": 1,
+          "Parameters": "",
+          "ConditionExpression": "",
+          "TriggerRate": 10000,
+          "EchelonConstraint": {
+            "CountConstraint": {
+              "Count": 0,
+              "DiffOperator": 0
+            },
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            }
+          }
+        },
+        "TriggerSourceFindRule": {
+          "Sort": {
+            "IsValid": false,
+            "SortCriteria": 0,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 0,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidate": {
+            "TargetSide": 0,
+            "TargetingType": 0,
+            "ApplyEntityType": 0,
+            "MaxTargetCount": 0
+          },
+          "OptionalCandidate": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          }
+        },
+        "SkillTargetType": 3,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 0,
+            "Entity": {
+              "$type": "TargetSkillEntityDAO",
+              "name": "Furious01_ExtraPassive01_LevelTargetSkillEntity01",
+              "EntityName": "Furious01Passive01Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 0,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 6,
+                "TargetingType": 0,
+                "ApplyEntityType": 13,
+                "MaxTargetCount": -1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "Abilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "Furious01_ExtraPassive01_LevelOneTimeAbility01",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Passive01_Effect02",
+                    "CarrierSkill_Furious01_Passive01_Effect03",
+                    "CarrierSkill_Furious01_Passive01_Effect04"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ]
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 30,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Key": "SM059000Passive01",
+      "Data": {
+        "$type": "PassiveSkillDAO",
+        "name": "SopwithPup_Passive01_PassiveSkill01",
+        "SkillDataKey": "SM059000Passive01",
+        "Duration": -1,
+        "MaxTriggerCount": 1,
+        "CoolTimeNotTrigger": 0,
+        "TryCount": 1,
+        "ResetTryCountUseSkill": false,
+        "TriggerCondition": {
+          "Event": 1,
+          "Parameters": "",
+          "ConditionExpression": "",
+          "TriggerRate": 10000,
+          "EchelonConstraint": {
+            "CountConstraint": {
+              "Count": 0,
+              "DiffOperator": 0
+            },
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            }
+          }
+        },
+        "TriggerSourceFindRule": {
+          "Sort": {
+            "IsValid": false,
+            "SortCriteria": 0,
+            "SortStat": 0,
+            "SortParameter": null,
+            "OrderBy": 0,
+            "Reindexing": 0,
+            "AllowedSummonedCount": 0,
+            "RandomTargetSelect": false
+          },
+          "EssentialCandidate": {
+            "TargetSide": 0,
+            "TargetingType": 0,
+            "ApplyEntityType": 0,
+            "MaxTargetCount": 0
+          },
+          "OptionalCandidate": {
+            "IgnoreUntargetable": false,
+            "AliveState": 0,
+            "SchoolConstraint": {
+              "School": 0,
+              "IncludeType": 0
+            },
+            "PersonalityIdConstraint": {
+              "IncludeType": 0,
+              "PersonalityIds": []
+            },
+            "WeaponConstraint": {
+              "Weapon": 0,
+              "IncludeType": 0
+            },
+            "SquadTypeConstraint": {
+              "SquadType": 0,
+              "IncludeType": 0
+            },
+            "AdaptationConstraint": {
+              "AdaptationType": 0,
+              "AdaptationValues": [],
+              "IncludeType": 0
+            },
+            "BulletConstraint": {
+              "BulletType": 5,
+              "IncludeType": 0
+            },
+            "TacticRangeConstraint": {
+              "TacticRanges": [],
+              "IncludeType": 0
+            },
+            "TagConstraint": {
+              "IncludeType": 0,
+              "TagNamesInt": []
+            },
+            "CoverState": 0,
+            "HPRateConstraint": {
+              "ConstraintType": 0,
+              "HPRate": 0
+            },
+            "TacticRoleConstraint": {
+              "TacticRole": [],
+              "IncludeType": 0
+            },
+            "SpawnSourceConstraint": {
+              "SpawnSources": [],
+              "IncludeType": 0
+            },
+            "BlackboardConstraint": {
+              "KeyType": 0,
+              "KeyString": ""
+            }
+          }
+        },
+        "SkillTargetType": 3,
+        "EntityTimeline": [
+          {
+            "Frame": 1,
+            "DamageDistributeRate": 0,
+            "Entity": {
+              "$type": "CircleAuraEntityDAO",
+              "name": "SopwithPup_Passive01_LevelCircleAuraEntity01_Dummy",
+              "EntityName": "SM059000Passive01Entity01",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 1,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 4,
+                "TargetingType": 2,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": -1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "AttachSpawnTarget": true,
+              "RotateEntityDirectionEveryFrame": false,
+              "ApplyOffsetRotateEntityDirection": false,
+              "RemoveEntityIfAttachSpawnTargetDie": true,
+              "Duration": 1215,
+              "Interval": 0,
+              "RemoveEntityIfSameEntitySpawn": 14,
+              "RemoveEntityIfSkillCancel": false,
+              "MovingAreaOption": 0,
+              "AreaAbilities": [],
+              "BarrierTransferAbilities": [],
+              "Radius": 400
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 117,
+            "DamageDistributeRate": 0,
+            "Entity": {
+              "$type": "CircleAuraEntityDAO",
+              "name": "SopwithPup_Passive01_LevelCircleAuraEntity02",
+              "EntityName": "SM059000Passive01Entity02",
+              "SpawnRate": 10000,
+              "SpawnDelay": 0,
+              "ApplyType": 4,
+              "DecideTiming": 0,
+              "EntitySpawnIncludeOutOfRangeInputTarget": false,
+              "SpawnPositionType": 1,
+              "SpawnWorldPosition": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionOffset": {
+                "X": 0,
+                "Y": 0
+              },
+              "PositionRandomOffsetRange": 0,
+              "OffsetDirectionType": 0,
+              "SpawnDirectionType": 0,
+              "OverrideTargetingRule": true,
+              "TargetSortRule": {
+                "IsValid": true,
+                "SortCriteria": 4,
+                "SortStat": 0,
+                "SortParameter": null,
+                "OrderBy": 2,
+                "Reindexing": 0,
+                "AllowedSummonedCount": 0,
+                "RandomTargetSelect": false
+              },
+              "EssentialCandidateRule": {
+                "TargetSide": 4,
+                "TargetingType": 2,
+                "ApplyEntityType": 5,
+                "MaxTargetCount": -1
+              },
+              "OptionalCandidateRule": {
+                "IgnoreUntargetable": false,
+                "AliveState": 0,
+                "SchoolConstraint": {
+                  "School": 0,
+                  "IncludeType": 0
+                },
+                "PersonalityIdConstraint": {
+                  "IncludeType": 0,
+                  "PersonalityIds": []
+                },
+                "WeaponConstraint": {
+                  "Weapon": 0,
+                  "IncludeType": 0
+                },
+                "SquadTypeConstraint": {
+                  "SquadType": 0,
+                  "IncludeType": 0
+                },
+                "AdaptationConstraint": {
+                  "AdaptationType": 0,
+                  "AdaptationValues": [],
+                  "IncludeType": 0
+                },
+                "BulletConstraint": {
+                  "BulletType": 5,
+                  "IncludeType": 0
+                },
+                "TacticRangeConstraint": {
+                  "TacticRanges": [],
+                  "IncludeType": 0
+                },
+                "TagConstraint": {
+                  "IncludeType": 0,
+                  "TagNamesInt": []
+                },
+                "CoverState": 0,
+                "HPRateConstraint": {
+                  "ConstraintType": 0,
+                  "HPRate": 0
+                },
+                "TacticRoleConstraint": {
+                  "TacticRole": [],
+                  "IncludeType": 0
+                },
+                "SpawnSourceConstraint": {
+                  "SpawnSources": [],
+                  "IncludeType": 0
+                },
+                "BlackboardConstraint": {
+                  "KeyType": 0,
+                  "KeyString": ""
+                }
+              },
+              "HighlightOption": 0,
+              "CheckSpawnPositionMovable": false,
+              "TargetContainerIndex": 0,
+              "AttachSpawnTarget": true,
+              "RotateEntityDirectionEveryFrame": false,
+              "ApplyOffsetRotateEntityDirection": false,
+              "RemoveEntityIfAttachSpawnTargetDie": true,
+              "Duration": 930,
+              "Interval": 0,
+              "RemoveEntityIfSameEntitySpawn": 14,
+              "RemoveEntityIfSkillCancel": false,
+              "MovingAreaOption": 0,
+              "AreaAbilities": [
+                {
+                  "$type": "LevelOneTimeAbilityDAO",
+                  "name": "SopwithPup_Passive01_LevelOneTimeAbility01",
+                  "StartDelay": 0,
+                  "LogicEffectGroupIds": [
+                    "CarrierSkill_Furious01_Ex02_Effect01"
+                  ],
+                  "Modifiers": [],
+                  "IsReferenceSkillSlot": false,
+                  "ReferenceSkillSlot": 0
+                }
+              ],
+              "BarrierTransferAbilities": [],
+              "Radius": 400
+            },
+            "Tag": 2,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Frame": 1215,
+            "DamageDistributeRate": 0,
+            "Entity": null,
+            "Tag": 4,
+            "InvokerDirectionOverride": 0,
+            "InvokerDirectionOverrideWorldPosition": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

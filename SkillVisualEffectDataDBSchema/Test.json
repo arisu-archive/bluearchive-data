@@ -1,0 +1,470 @@
+{
+  "data_list": [
+    {
+      "Key": "EN0024TestExskill01",
+      "Data": {
+        "name": "TestEN0024_Ex01_SkillVisual01",
+        "VisualDataKey": "EN0024TestExskill01",
+        "GuidePrefabPath": "",
+        "ActionEffects": [],
+        "EntityEffects": [],
+        "LogicEffectVisuals": [
+          {
+            "LogicEffectName": "TestEn0024_Dummyeffect01",
+            "StartEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "LoopEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "EndEffect": {
+              "PositionSetting": {
+                "PositionSource": 1,
+                "BoneName": 2,
+                "BoneNameCustom": "",
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": -5,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": "FX_Simplefx_TestEN0024_Sphere_Out",
+              "LinkedEffectPrefabPaths": []
+            },
+            "RemovedEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "ApplyEffect": {
+              "PositionSetting": {
+                "PositionSource": 1,
+                "BoneName": 2,
+                "BoneNameCustom": "",
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": -5,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": "FX_Simplefx_TestEN0024_Sphere_Start",
+              "LinkedEffectPrefabPaths": []
+            },
+            "StackCountEffectList": [],
+            "AccumulateEffectList": [],
+            "AccumulateDamageFromTargetsEffectList": []
+          },
+          {
+            "LogicEffectName": "TestEn0024_Dummyeffect02",
+            "StartEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "LoopEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "EndEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "RemovedEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "ApplyEffect": {
+              "PositionSetting": {
+                "PositionSource": 0,
+                "BoneName": 0,
+                "BoneNameCustom": null,
+                "WorldPosition": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "PositionOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMin": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "RandomPositionOffsetMax": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignRotationOffset": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "AlignDirection": 0,
+                "IsAttachToTarget": false,
+                "IsKeepDirectionUnchanged": false,
+                "UpdateDirectionEveryFrame": false
+              },
+              "StartDelaySecond": 0,
+              "DurationSecond": 0,
+              "RemoveWhenSkillCancel": false,
+              "RemoveWhenLogicEffectIsOff": false,
+              "EffectPositionFixed": false,
+              "IgnorePositionOffsetInMovingAreaWhenEntityIsExpired": false,
+              "PrefabPath": null,
+              "LinkedEffectPrefabPaths": null
+            },
+            "StackCountEffectList": [],
+            "AccumulateEffectList": [],
+            "AccumulateDamageFromTargetsEffectList": []
+          }
+        ],
+        "BattleItems": [],
+        "ParticleEffectDatas": []
+      }
+    }
+  ]
+}

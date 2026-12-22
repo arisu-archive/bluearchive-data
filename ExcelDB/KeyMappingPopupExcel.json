@@ -2777,14 +2777,8 @@
     },
     {
       "prefab_name": "UICardGame_LobbyPopup",
-      "button_name": [
-        "Btn_Ok",
-        "Btn_Cancel"
-      ],
-      "key_mapping_id": [
-        "UI_KeyMapping_Common_BtnOK01",
-        "UI_KeyMapping_Common_BtnCancel01"
-      ]
+      "button_name": [],
+      "key_mapping_id": []
     },
     {
       "prefab_name": "UICardGame_ReplaceCard",
