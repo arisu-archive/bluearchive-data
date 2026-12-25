@@ -6949,6 +6949,122 @@
         1564227853,
         3371712694
       ]
+    },
+    {
+      "id": 60001,
+      "time_attack_dungeon_type": 2,
+      "localize_etc_key": 4233541551,
+      "battle_duration": 180000,
+      "clear_default_point": 500,
+      "clear_time_weight_point": 25000,
+      "time_weight_const": 2500,
+      "difficulty": 1,
+      "recommand_level": 25,
+      "ground_id": 911100001,
+      "ally_passive_skill_id": [],
+      "ally_passive_skill_level": [],
+      "enemy_passive_skill_id": [],
+      "enemy_passive_skill_level": [],
+      "geas_icon_path": [
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Terrain_Outdoor",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_ArmorType_HeavyArmor"
+      ],
+      "geas_localize_etc_key": [
+        990306261,
+        2075498290
+      ]
+    },
+    {
+      "id": 60101,
+      "time_attack_dungeon_type": 2,
+      "localize_etc_key": 1007570906,
+      "battle_duration": 180000,
+      "clear_default_point": 500,
+      "clear_time_weight_point": 50000,
+      "time_weight_const": 10000,
+      "difficulty": 2,
+      "recommand_level": 40,
+      "ground_id": 911100002,
+      "ally_passive_skill_id": [],
+      "ally_passive_skill_level": [],
+      "enemy_passive_skill_id": [],
+      "enemy_passive_skill_level": [],
+      "geas_icon_path": [
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Terrain_Outdoor",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_ArmorType_HeavyArmor"
+      ],
+      "geas_localize_etc_key": [
+        990306261,
+        2075498290
+      ]
+    },
+    {
+      "id": 60201,
+      "time_attack_dungeon_type": 2,
+      "localize_etc_key": 410466650,
+      "battle_duration": 120000,
+      "clear_default_point": 500,
+      "clear_time_weight_point": 75000,
+      "time_weight_const": 20000,
+      "difficulty": 3,
+      "recommand_level": 65,
+      "ground_id": 911100003,
+      "ally_passive_skill_id": [
+        "Ally_Buff_BurnDebuff_TriggerPierceExDamageHit_PassiveSkill01"
+      ],
+      "ally_passive_skill_level": [
+        1
+      ],
+      "enemy_passive_skill_id": [],
+      "enemy_passive_skill_level": [],
+      "geas_icon_path": [
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Terrain_Outdoor",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_ArmorType_HeavyArmor",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Enemy_Special_Burn"
+      ],
+      "geas_localize_etc_key": [
+        990306261,
+        2075498290,
+        3600213358
+      ]
+    },
+    {
+      "id": 60301,
+      "time_attack_dungeon_type": 2,
+      "localize_etc_key": 1036490810,
+      "battle_duration": 150000,
+      "clear_default_point": 500,
+      "clear_time_weight_point": 100000,
+      "time_weight_const": 30000,
+      "difficulty": 4,
+      "recommand_level": 78,
+      "ground_id": 911100004,
+      "ally_passive_skill_id": [
+        "Ally_Buff_BurnDebuff_TriggerPierceExDamageHit_PassiveSkill01"
+      ],
+      "ally_passive_skill_level": [
+        1
+      ],
+      "enemy_passive_skill_id": [
+        "Enemy_Debuff_DamagedRatio2Increase_By_DOT_PassiveSkill01",
+        "Enemy_Buff_StatChange_MaxHP_R100_PassiveSkill01"
+      ],
+      "enemy_passive_skill_level": [
+        1,
+        1
+      ],
+      "geas_icon_path": [
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Terrain_Outdoor",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_ArmorType_HeavyArmor",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Enemy_Special_Burn",
+        "Uis/01_Common/35_TimeAttack/TimeAttackGeas_Icon_Enemy_Debuff_DamageRatio2Increase"
+      ],
+      "geas_localize_etc_key": [
+        990306261,
+        2075498290,
+        3600213358,
+        1365029040
+      ]
     }
   ]
 }

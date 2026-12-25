@@ -2497,6 +2497,22 @@
       "reward_amount": 1
     },
     {
+      "id": 10156,
+      "require_potential_stat_type": [
+        1,
+        2,
+        3
+      ],
+      "require_potential_stat_level": [
+        25,
+        25,
+        25
+      ],
+      "reward_parcel_type": 20,
+      "reward_id": 8101561,
+      "reward_amount": 1
+    },
+    {
       "id": 13000,
       "require_potential_stat_type": [
         1,
@@ -4110,6 +4126,22 @@
       ],
       "reward_parcel_type": 20,
       "reward_id": 8200641,
+      "reward_amount": 1
+    },
+    {
+      "id": 20065,
+      "require_potential_stat_type": [
+        1,
+        2,
+        3
+      ],
+      "require_potential_stat_level": [
+        25,
+        25,
+        25
+      ],
+      "reward_parcel_type": 20,
+      "reward_id": 8200651,
       "reward_amount": 1
     },
     {
