@@ -13423,6 +13423,162 @@
       "hidden_passive_skill_group_id": []
     },
     {
+      "character_skill_list_group_id": 10055,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 2,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0122Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0122Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0122GearPublic01"
+      ],
+      "public_skill_time_line_index": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0122Passive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0122ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": [
+        "CH0122HiddenPassive01"
+      ]
+    },
+    {
+      "character_skill_list_group_id": 10055,
+      "minimum_grade_character_weapon": 2,
+      "minimum_tier_character_gear": 2,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0122Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0122Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0122GearPublic01"
+      ],
+      "public_skill_time_line_index": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0122WeaponPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0122ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": [
+        "CH0122HiddenPassive01"
+      ]
+    },
+    {
       "character_skill_list_group_id": 10056,
       "minimum_grade_character_weapon": 0,
       "minimum_tier_character_gear": 0,
@@ -34501,6 +34657,158 @@
       "hidden_passive_skill_group_id": []
     },
     {
+      "character_skill_list_group_id": 10156,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0358Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0358Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0358Public01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0358Passive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0358ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 10156,
+      "minimum_grade_character_weapon": 2,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0358Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0358Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0358Public01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0358WeaponPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0358ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
       "character_skill_list_group_id": 13000,
       "minimum_grade_character_weapon": 0,
       "minimum_tier_character_gear": 0,
@@ -37521,6 +37829,158 @@
       ],
       "public_skill_time_line_index": [
         0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0140WeaponPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0140ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 13012,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 2,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0140Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0140Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0140GearPublic01"
+      ],
+      "public_skill_time_line_index": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0140Passive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0140ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 13012,
+      "minimum_grade_character_weapon": 2,
+      "minimum_tier_character_gear": 2,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0140Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0140Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0140GearPublic01"
+      ],
+      "public_skill_time_line_index": [
+        1,
         1,
         2,
         3,
@@ -46416,6 +46876,154 @@
       ],
       "public_skill_group_id": [
         "CH0061Public01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0061WeaponPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0061ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 20004,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 2,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0061Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0061GearPublic01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0061Passive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0061ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 20004,
+      "minimum_grade_character_weapon": 2,
+      "minimum_tier_character_gear": 2,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0061Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0061GearPublic01"
       ],
       "public_skill_time_line_index": [
         0,
@@ -57023,6 +57631,154 @@
       "hidden_passive_skill_group_id": [
         "CH0340HiddenPassive01"
       ]
+    },
+    {
+      "character_skill_list_group_id": 20065,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0359Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0359Public01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0359Passive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0359ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 20065,
+      "minimum_grade_character_weapon": 2,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0359Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0359Public01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0359WeaponPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0359ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
     },
     {
       "character_skill_list_group_id": 23000,
@@ -279441,6 +280197,654 @@
       "hidden_passive_skill_group_id": []
     },
     {
+      "character_skill_list_group_id": 8660101,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "CH0358Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "CH0358Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "CH0358Public01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "CH0358Passive01",
+        "866Challenge01IkumiPassive01",
+        "866Challenge01IkumiPassive02",
+        "866Challenge01IkumiPassive03",
+        "866Challenge01IkumiPassive04",
+        "866Challenge01IkumiPassive05",
+        "866Challenge01IkumiPassive06",
+        "866Challenge01IkumiPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [
+        "CH0358ExtraPassive01"
+      ],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660301,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge03TotemPassive01",
+        "866Challenge03TotemPassive02",
+        "866Challenge03TotemPassive03"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660302,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge03BoxcatPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660303,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge03DummyPassive01",
+        "866Challenge03DummyPassive02"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660304,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge03TotemPassive01",
+        "866Challenge03TotemPassive02",
+        "866Challenge03TotemElitePassive03"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660305,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge03BoxcatElitePassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660401,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "KaitoTrinityHG01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "866Challenge04KaitoEx01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [
+        "866Challenge04KaitoPublic01"
+      ],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge04KaitoPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660402,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "TridentOdysseiaSRNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "866Challenge04TridentSREx01",
+        "866Challenge04TridentSREx02"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge04TridentPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 8660403,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "TridentOdysseiaSRNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "866Challenge04TridentSREx01",
+        "866Challenge04TridentSREx02"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "866Challenge04TridentPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
       "character_skill_list_group_id": 9010000,
       "minimum_grade_character_weapon": 0,
       "minimum_tier_character_gear": 0,
@@ -392844,6 +394248,2254 @@
       "hidden_passive_skill_group_id": []
     },
     {
+      "character_skill_list_group_id": 604310101,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604310201,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604310301,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604310401,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604310501,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604310601,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604310701,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320101,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320201,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320301,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320401,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320501,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320601,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604320701,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330101,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330201,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330301,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330401,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330501,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330601,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604330701,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340101,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340201,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340301,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340401,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340501,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusPassive01",
+        "HieronymusPassive02",
+        "HieronymusPassive03",
+        "HieronymusPassive04",
+        "HieronymusPassive05",
+        "HieronymusPassive06",
+        "HieronymusPassive07"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340601,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 604340701,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "HieronymusInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsanePassive07",
+        "HieronymusInsanePassive08"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
       "character_skill_list_group_id": 605110101,
       "minimum_grade_character_weapon": 0,
       "minimum_tier_character_gear": 0,
@@ -481027,6 +484679,2722 @@
     },
     {
       "character_skill_list_group_id": 608330706,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneTerrorUsagibotSlumpiaAR01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozInsaneTerrorUsagibotSlumpiaAR01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340101,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_Normal_L",
+        "GozEliminateElasticArmorEx01_Normal_M",
+        "GozEliminateElasticArmorEx01_Normal_R",
+        "GozEx02",
+        "GozEx03",
+        "GozEx04_0",
+        "GozEx04_1",
+        "GozEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340102,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination01Ex04_1",
+        "Hallucination01Ex04_2",
+        "Hallucination01Ex04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340103,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination02Ex04_2",
+        "Hallucination02Ex04_0",
+        "Hallucination02Ex04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340104,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderEx01",
+        "GozScreamRiderEx02",
+        "GozScreamRiderEx03",
+        "GozScreamRiderEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340105,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozTerrorKumabotPapaSlumpiaSG01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozTerrorKumabotPapaSlumpiaSG01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340106,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozTerrorUsagibotSlumpiaAR01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozTerrorUsagibotSlumpiaAR01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340201,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_Hard_L",
+        "GozEliminateElasticArmorEx01_Hard_M",
+        "GozEliminateElasticArmorEx01_Hard_R",
+        "GozEx02",
+        "GozEx03",
+        "GozEx04_0",
+        "GozEx04_1",
+        "GozEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340202,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination01Ex04_1",
+        "Hallucination01Ex04_2",
+        "Hallucination01Ex04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340203,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination02Ex04_2",
+        "Hallucination02Ex04_0",
+        "Hallucination02Ex04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340204,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderEx01",
+        "GozScreamRiderEx02",
+        "GozScreamRiderEx03",
+        "GozScreamRiderEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340301,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_VeryHard_L",
+        "GozEliminateElasticArmorEx01_VeryHard_M",
+        "GozEliminateElasticArmorEx01_VeryHard_R",
+        "GozEx02",
+        "GozEx03",
+        "GozEx04_0",
+        "GozEx04_1",
+        "GozEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340302,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination01Ex04_1",
+        "Hallucination01Ex04_2",
+        "Hallucination01Ex04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340303,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination02Ex04_2",
+        "Hallucination02Ex04_0",
+        "Hallucination02Ex04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340304,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderEx01",
+        "GozScreamRiderEx02",
+        "GozScreamRiderEx03",
+        "GozScreamRiderEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340401,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_HardCore_L",
+        "GozEliminateElasticArmorEx01_HardCore_M",
+        "GozEliminateElasticArmorEx01_HardCore_R",
+        "GozEx02",
+        "GozEx03",
+        "GozEx04_0",
+        "GozEx04_1",
+        "GozEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340402,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination01Ex04_1",
+        "Hallucination01Ex04_2",
+        "Hallucination01Ex04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340403,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination02Ex04_2",
+        "Hallucination02Ex04_0",
+        "Hallucination02Ex04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340404,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderEx01",
+        "GozScreamRiderEx02",
+        "GozScreamRiderEx03",
+        "GozScreamRiderEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340405,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozTerrorKumabotPapaSlumpiaSG01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozTerrorKumabotPapaSlumpiaSG01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340406,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozTerrorUsagibotSlumpiaAR01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozTerrorUsagibotSlumpiaAR01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340501,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_Extreme_L",
+        "GozEliminateElasticArmorEx01_Extreme_M",
+        "GozEliminateElasticArmorEx01_Extreme_R",
+        "GozEx02",
+        "GozEx03",
+        "GozEx04_0",
+        "GozEx04_1",
+        "GozEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340502,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination01Ex04_1",
+        "Hallucination01Ex04_2",
+        "Hallucination01Ex04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340503,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "Hallucination02Ex04_2",
+        "Hallucination02Ex04_0",
+        "Hallucination02Ex04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340504,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderEx01",
+        "GozScreamRiderEx02",
+        "GozScreamRiderEx03",
+        "GozScreamRiderEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340601,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_Insane_L",
+        "GozEliminateElasticArmorEx01_Insane_M",
+        "GozEliminateElasticArmorEx01_Insane_R",
+        "GozInsaneEx02",
+        "GozInsaneEx03",
+        "GozInsaneEx04_0",
+        "GozInsaneEx04_1",
+        "GozInsaneEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozInsanePassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340602,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "GozInsaneEx04_1",
+        "GozInsaneEx04_2",
+        "GozInsaneEx04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340603,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "GozInsaneEx04_2",
+        "GozInsaneEx04_0",
+        "GozInsaneEx04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340604,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderInsaneEx01",
+        "GozScreamRiderInsaneEx02",
+        "GozScreamRiderInsaneEx03",
+        "GozScreamRiderInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340605,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneTerrorKumabotPapaSlumpiaSG01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozInsaneTerrorKumabotPapaSlumpiaSG01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340606,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneTerrorUsagibotSlumpiaAR01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozInsaneTerrorUsagibotSlumpiaAR01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340701,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": true,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozEliminateElasticArmorEx01_Torment_L",
+        "GozEliminateElasticArmorEx01_Torment_M",
+        "GozEliminateElasticArmorEx01_Torment_R",
+        "GozInsaneEx02",
+        "GozTormentEx03",
+        "GozInsaneEx04_0",
+        "GozInsaneEx04_1",
+        "GozInsaneEx04_2"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "GozInsanePassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340702,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "GozInsaneEx04_1",
+        "GozInsaneEx04_2",
+        "GozInsaneEx04_0"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340703,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneNormal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "EmptySkill",
+        "EmptySkill",
+        "EmptySkill",
+        "Hallucination01Ex02",
+        "Hallucination01Ex03",
+        "GozInsaneEx04_2",
+        "GozInsaneEx04_0",
+        "GozInsaneEx04_1"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [
+        "HallucinationPassive01"
+      ],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340704,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozScreamRiderInsaneEx01",
+        "GozScreamRiderInsaneEx02",
+        "GozScreamRiderInsaneEx03",
+        "GozScreamRiderInsaneEx04"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340705,
+      "minimum_grade_character_weapon": 0,
+      "minimum_tier_character_gear": 0,
+      "form_index": 0,
+      "is_root_motion": false,
+      "is_move_left_right": false,
+      "use_random_ex_skill_timeline": false,
+      "tsa_interaction_id": 0,
+      "normal_skill_group_id": [
+        "GozInsaneTerrorKumabotPapaSlumpiaSG01Normal01"
+      ],
+      "normal_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "select_ex_skill_action_skill_slot": 0,
+      "ex_skill_group_id": [
+        "GozInsaneTerrorKumabotPapaSlumpiaSG01Ex01"
+      ],
+      "ex_skill_cut_in_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ex_skill_level_time_line_index": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "public_skill_group_id": [],
+      "public_skill_time_line_index": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passive_skill_group_id": [],
+      "leader_skill_group_id": [],
+      "extra_passive_skill_group_id": [],
+      "hidden_passive_skill_group_id": []
+    },
+    {
+      "character_skill_list_group_id": 608340706,
       "minimum_grade_character_weapon": 0,
       "minimum_tier_character_gear": 0,
       "form_index": 0,

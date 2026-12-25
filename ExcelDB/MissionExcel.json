@@ -2890,7 +2890,7 @@
       "view_flag": true,
       "limit": false,
       "start_date": "2025-04-23 04:00:00",
-      "end_date": "",
+      "end_date": "2026-12-24 03:59:59",
       "end_day": 0,
       "startable_end_date": "",
       "date_auto_refer": 0,
@@ -2925,6 +2925,66 @@
         1608,
         1609,
         1610,
+        400006,
+        400007
+      ],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        18
+      ],
+      "mission_reward_amount": [
+        100
+      ]
+    },
+    {
+      "id": 1515,
+      "category": 1,
+      "description": 11787445,
+      "reset_type": 1,
+      "toast_display_type": 0,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "2026-12-24 04:00:00",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 220,
+      "pre_mission_id": [],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 3,
+      "complete_condition_count": 5,
+      "complete_condition_parameter": [
+        1502,
+        1503,
+        1504,
+        1505,
+        1507,
+        1508,
+        1509,
+        1510,
+        1512,
+        1513,
+        1600,
+        1601,
+        1602,
+        1603,
+        1604,
+        1605,
+        1606,
+        1607,
+        1609,
+        1610,
+        1611,
         400006,
         400007
       ],
@@ -3276,7 +3336,7 @@
       "view_flag": true,
       "limit": false,
       "start_date": "2024-04-24 04:00:00",
-      "end_date": "",
+      "end_date": "2026-12-24 03:59:59",
       "end_day": 0,
       "startable_end_date": "",
       "date_auto_refer": 0,
@@ -3381,6 +3441,46 @@
       "complete_condition_parameter_tag": [
         183
       ],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        18
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 1611,
+      "category": 9,
+      "description": 3281389811,
+      "reset_type": 1,
+      "toast_display_type": 0,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "2026-12-24 04:00:00",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 100,
+      "pre_mission_id": [],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [
+        0
+      ],
+      "shortcut_ui": [
+        "UIStageSelect"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 203,
+      "complete_condition_count": 20,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
       "reward_icon": "",
       "mission_reward_parcel_type": [
         2
@@ -92898,6 +92998,49 @@
       ]
     },
     {
+      "id": 101256,
+      "category": 3,
+      "description": 3350735169,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 101000,
+      "pre_mission_id": [
+        101211
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UIRaidLobby",
+        "UIEliminateRaidLobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 45,
+      "complete_condition_count": 1,
+      "complete_condition_parameter": [
+        38
+      ],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        100
+      ]
+    },
+    {
       "id": 101110,
       "category": 3,
       "description": 763495104,
@@ -115242,6 +115385,1924 @@
       ]
     },
     {
+      "id": 170000,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 10,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170001,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170000
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 50,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170002,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170001
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 100,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170003,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170002
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 200,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170004,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170003
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 300,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170005,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170004
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 400,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170006,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170005
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170007,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170006
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 600,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170008,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170007
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 700,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170009,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170008
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 900,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170010,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170009
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 1000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170011,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170010
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 2000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170012,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170011
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 3000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170013,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170012
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 5000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170014,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170013
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 7500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170015,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170014
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 10000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170016,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170015
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 12500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170017,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170016
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 15000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170018,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170017
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 17500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170019,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170018
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 20000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170020,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170019
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 22500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170021,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170020
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 25000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170022,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170021
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 27500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170023,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170022
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 30000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170024,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170023
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 32500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170025,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170024
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 35000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170026,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170025
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 37500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170027,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170026
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 40000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170028,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170027
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 42500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170029,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170028
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 45000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170030,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170029
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 47500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170031,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170030
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 50000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170032,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170031
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 52500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170033,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170032
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 55000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170034,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170033
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 57500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170035,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170034
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 60000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170036,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170035
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 62500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170037,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170036
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 65000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170038,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170037
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 67500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170039,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170038
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 70000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170040,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170039
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 72500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170041,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170040
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 75000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170042,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170041
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 77500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170043,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170042
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 80000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170044,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170043
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 82500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170045,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170044
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 85000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170046,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170045
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 87500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
+      "id": 170047,
+      "category": 3,
+      "description": 1794598091,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 170000,
+      "pre_mission_id": [
+        170046
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UITacticalRelay_Lobby"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 194,
+      "complete_condition_count": 90000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        20
+      ]
+    },
+    {
       "id": 200000,
       "category": 3,
       "description": 1999636099,
@@ -125291,6 +127352,422 @@
       ],
       "mission_reward_amount": [
         25
+      ]
+    },
+    {
+      "id": 250000,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 1,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250001,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250000
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 10,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250002,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250001
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 20,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250003,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250002
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 30,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250004,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250003
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 40,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250005,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250004
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 50,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250006,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250005
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 60,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250007,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250006
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 70,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250008,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250007
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 80,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250009,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250008
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 90,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        3
+      ],
+      "mission_reward_amount": [
+        10
+      ]
+    },
+    {
+      "id": 250010,
+      "category": 3,
+      "description": 1565517936,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 250000,
+      "pre_mission_id": [
+        250009
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 202,
+      "complete_condition_count": 100,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        20
+      ],
+      "mission_reward_parcel_id": [
+        108
+      ],
+      "mission_reward_amount": [
+        1
       ]
     },
     {
@@ -146985,6 +149462,2044 @@
       ],
       "mission_reward_amount": [
         2
+      ]
+    },
+    {
+      "id": 374000,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 5,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374001,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374000
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 10,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374002,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374001
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 20,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374003,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374002
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 40,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374004,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374003
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 60,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374005,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374004
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 80,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374006,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374005
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 100,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 374007,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374006
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 200,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374008,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374007
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 300,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374009,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374008
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 400,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374010,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374009
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 500,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374011,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374010
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 600,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374012,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374011
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 700,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374013,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374012
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 800,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374014,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374013
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 900,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374015,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374014
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 1000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374016,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374015
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 2000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374017,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374016
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 3000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374018,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374017
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 4000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374019,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374018
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 5000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374020,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374019
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 6000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374021,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374020
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 7000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374022,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374021
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 8000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374023,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374022
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 9000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374024,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374023
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 10000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374025,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374024
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 11000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374026,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374025
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 12000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374027,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374026
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 13000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374028,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374027
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 14000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374029,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374028
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 15000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374030,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374029
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 16000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374031,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374030
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 17000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374032,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374031
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 18000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374033,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374032
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 19000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374034,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374033
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 20000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374035,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374034
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 25000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374036,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374035
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 30000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374037,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374036
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 35000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374038,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374037
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 40000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374039,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374038
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 45000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374040,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374039
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 50000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374041,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374040
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 55000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374042,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374041
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 60000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374043,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374042
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 65000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374044,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374043
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 70000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374045,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374044
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 75000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374046,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374045
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 80000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374047,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374046
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 85000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374048,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374047
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 90000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374049,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374048
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 95000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
+      ]
+    },
+    {
+      "id": 374050,
+      "category": 3,
+      "description": 664425927,
+      "reset_type": 0,
+      "toast_display_type": 1,
+      "toast_image_path": "UIs/01_Common/01_Character/NPC_Portrait_NP0013",
+      "view_flag": true,
+      "limit": false,
+      "start_date": "",
+      "end_date": "",
+      "end_day": 0,
+      "startable_end_date": "",
+      "date_auto_refer": 0,
+      "display_order": 374000,
+      "pre_mission_id": [
+        374049
+      ],
+      "target_group": 1,
+      "account_level": 1,
+      "content_tags": [],
+      "shortcut_ui": [
+        "UICharacterCollection"
+      ],
+      "challenge_stage_shortcut": 0,
+      "complete_condition_type": 195,
+      "complete_condition_count": 100000,
+      "complete_condition_parameter": [],
+      "complete_condition_parameter_tag": [],
+      "reward_icon": "",
+      "mission_reward_parcel_type": [
+        2
+      ],
+      "mission_reward_parcel_id": [
+        1
+      ],
+      "mission_reward_amount": [
+        750000
       ]
     },
     {

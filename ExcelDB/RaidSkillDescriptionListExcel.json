@@ -1471,6 +1471,51 @@
       ]
     },
     {
+      "boss_group": "Hieronymus",
+      "difficulty": "Lunatic",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 2:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusLunaticEx01",
+        "HieronymusLunaticEx02",
+        "HieronymusLunaticEx03",
+        "HieronymusLunaticEx04",
+        "HieronymusLunaticPassive01",
+        "HieronymusLunaticPassive10",
+        "HieronymusLunaticPassive11",
+        "HieronymusTormentPassiveDummy01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
       "boss_group": "Hieronymus_Street",
       "difficulty": "Normal",
       "phase_name_override_key": "1:Boss_PhaseLabel_Common, 2:PhaseLabel_Relic",
@@ -12770,6 +12815,978 @@
       ]
     },
     {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "Normal",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "Hard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "VeryHard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "Hardcore",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "Extreme",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "Insane",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_LightArmor",
+      "difficulty": "Torment",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "Normal",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "Hard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "VeryHard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "Hardcore",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "Extreme",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "Insane",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_HeavyArmor",
+      "difficulty": "Torment",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "Normal",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "Hard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "VeryHard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "Hardcore",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "Extreme",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "Insane",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_Unarmed",
+      "difficulty": "Torment",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "Normal",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "Hard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "VeryHard",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "Hardcore",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "Extreme",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusEx01",
+        "HieronymusEx02",
+        "HieronymusEx03",
+        "HieronymusEx04",
+        "HieronymusPassive01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "Insane",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusInsanePassive02"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "boss_group": "Hieronymus_Indoor_ElasticArmor",
+      "difficulty": "Torment",
+      "phase_name_override_key": "1:Boss_PhaseLabel_Common, 3:PhaseLabel_Relic",
+      "skill_group_id": [
+        "HieronymusInsaneEx01",
+        "HieronymusInsaneEx02",
+        "HieronymusInsaneEx03",
+        "HieronymusTormentPassiveDummy02",
+        "HieronymusInsaneEx04",
+        "HieronymusInsanePassive01",
+        "HieronymusTormentPassiveDummy01"
+      ],
+      "skill_use_phase": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "show_skill_slot": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ],
+      "highlight_resource": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
       "boss_group": "Kaitenger_Street_LightArmor",
       "difficulty": "Normal",
       "phase_name_override_key": "2:PhaseLabel_KaitenFXMk0",
@@ -18911,7 +19928,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -18948,7 +19965,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -18985,7 +20002,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -19022,7 +20039,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -19059,7 +20076,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -19096,7 +20113,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -19133,7 +20150,7 @@
       ],
       "show_skill_slot": [
         1,
-        1,
+        3,
         1,
         1,
         1,
@@ -19674,7 +20691,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_Normal_L",
+        "GozEliminateElasticArmorEx01_Normal_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -19711,7 +20728,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_Hard_L",
+        "GozEliminateElasticArmorEx01_Hard_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -19748,7 +20765,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_VeryHard_L",
+        "GozEliminateElasticArmorEx01_VeryHard_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -19785,7 +20802,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_HardCore_L",
+        "GozEliminateElasticArmorEx01_HardCore_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -19822,7 +20839,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_Extreme_L",
+        "GozEliminateElasticArmorEx01_Extreme_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -19859,7 +20876,7 @@
         "GozInsaneEx04_0",
         "GozInsaneEx04_2",
         "GozInsaneEx04_1",
-        "GozEliminateUnarmedEx01_Insane_L",
+        "GozEliminateElasticArmorEx01_Insane_L",
         "GozInsaneEx03",
         "GozInsaneEx02"
       ],
@@ -19896,7 +20913,7 @@
         "GozInsaneEx04_0",
         "GozInsaneEx04_2",
         "GozInsaneEx04_1",
-        "GozEliminateUnarmedEx01_Torment_L",
+        "GozEliminateElasticArmorEx01_Torment_L",
         "GozTormentEx03",
         "GozInsaneEx02"
       ],
@@ -20710,7 +21727,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_Normal_L",
+        "GozEliminateElasticArmorEx01_Normal_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -20747,7 +21764,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_Hard_L",
+        "GozEliminateElasticArmorEx01_Hard_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -20784,7 +21801,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_VeryHard_L",
+        "GozEliminateElasticArmorEx01_VeryHard_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -20821,7 +21838,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_HardCore_L",
+        "GozEliminateElasticArmorEx01_HardCore_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -20858,7 +21875,7 @@
         "GozEx04_0",
         "GozEx04_2",
         "GozEx04_1",
-        "GozEliminateUnarmedEx01_Extreme_L",
+        "GozEliminateElasticArmorEx01_Extreme_L",
         "GozEx03",
         "GozEx02"
       ],
@@ -20895,7 +21912,7 @@
         "GozInsaneEx04_0",
         "GozInsaneEx04_2",
         "GozInsaneEx04_1",
-        "GozEliminateUnarmedEx01_Insane_L",
+        "GozEliminateElasticArmorEx01_Insane_L",
         "GozInsaneEx03",
         "GozInsaneEx02"
       ],
@@ -20932,7 +21949,7 @@
         "GozInsaneEx04_0",
         "GozInsaneEx04_2",
         "GozInsaneEx04_1",
-        "GozEliminateUnarmedEx01_Torment_L",
+        "GozEliminateElasticArmorEx01_Torment_L",
         "GozTormentEx03",
         "GozInsaneEx02"
       ],

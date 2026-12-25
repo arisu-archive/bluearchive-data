@@ -1490,14 +1490,15 @@
       ],
       "shortcut_popup_priority": 56,
       "shortcut_ui_name": [
-        "UILobby"
+        "UILobby",
+        "UICharacterCollection"
       ],
       "shortcut_param": 0,
       "scene": "Lobby",
       "hide_when_locked": false,
       "account_level": 1,
       "scenario_mode_id": 0,
-      "campaign_stage_id": 0,
+      "campaign_stage_id": 1051105,
       "multiple_condition_check_type": 0,
       "open_day_of_week": 7,
       "open_hour": 0,
@@ -1506,7 +1507,7 @@
       "opened_cafe_id": 0,
       "cafe_idfor_cafe_rank": 0,
       "cafe_rank": 0,
-      "contents_open_show": false,
+      "contents_open_show": true,
       "contents_open_shortcut_ui": ""
     },
     {

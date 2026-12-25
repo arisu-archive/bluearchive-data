@@ -47384,6 +47384,98 @@
       ]
     },
     {
+      "id": 20283,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SecretStone_CH0358",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        23
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "consume_extra_amount": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        10156
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 20284,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SecretStone_CH0359",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        23
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "consume_extra_amount": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        20065
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
       "id": 30000,
       "type": 2,
       "rarity": 0,
@@ -101173,7 +101265,7 @@
         5
       ],
       "parcel_id": [
-        100010
+        20
       ],
       "parcel_amount": [
         1
@@ -101181,6 +101273,454 @@
     },
     {
       "id": 36401,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36402,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36403,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36404,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36405,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36406,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36407,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36408,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36409,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36410,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36411,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36412,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36413,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        20
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36420,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        120
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [
+        5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        100010
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 36421,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101209,7 +101749,7 @@
       ]
     },
     {
-      "id": 36402,
+      "id": 36422,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101247,7 +101787,7 @@
       ]
     },
     {
-      "id": 36403,
+      "id": 36423,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101276,7 +101816,7 @@
       ]
     },
     {
-      "id": 36404,
+      "id": 36424,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101314,7 +101854,7 @@
       ]
     },
     {
-      "id": 36405,
+      "id": 36425,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101343,7 +101883,7 @@
       ]
     },
     {
-      "id": 36406,
+      "id": 36426,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101381,7 +101921,7 @@
       ]
     },
     {
-      "id": 36407,
+      "id": 36427,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101410,7 +101950,7 @@
       ]
     },
     {
-      "id": 36408,
+      "id": 36428,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101448,7 +101988,7 @@
       ]
     },
     {
-      "id": 36409,
+      "id": 36429,
       "type": 2,
       "rarity": 0,
       "icon_path": "",
@@ -101470,140 +102010,6 @@
       "parcel_id": [
         110050,
         110059
-      ],
-      "parcel_amount": [
-        9,
-        1
-      ]
-    },
-    {
-      "id": 36410,
-      "type": 2,
-      "rarity": 0,
-      "icon_path": "",
-      "consume_parcel_type": [
-        2
-      ],
-      "consume_parcel_id": [
-        4
-      ],
-      "consume_parcel_amount": [
-        120
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [
-        5
-      ],
-      "consume_gacha_ticket_type_amount": [
-        1
-      ],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        5
-      ],
-      "parcel_id": [
-        110070
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 36411,
-      "type": 2,
-      "rarity": 0,
-      "icon_path": "",
-      "consume_parcel_type": [],
-      "consume_parcel_id": [],
-      "consume_parcel_amount": [],
-      "consume_condition": [],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 101,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        5,
-        5
-      ],
-      "parcel_id": [
-        110070,
-        110079
-      ],
-      "parcel_amount": [
-        9,
-        1
-      ]
-    },
-    {
-      "id": 36412,
-      "type": 2,
-      "rarity": 0,
-      "icon_path": "",
-      "consume_parcel_type": [
-        2
-      ],
-      "consume_parcel_id": [
-        4
-      ],
-      "consume_parcel_amount": [
-        120
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [
-        5
-      ],
-      "consume_gacha_ticket_type_amount": [
-        1
-      ],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        5
-      ],
-      "parcel_id": [
-        110090
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 36413,
-      "type": 2,
-      "rarity": 0,
-      "icon_path": "",
-      "consume_parcel_type": [],
-      "consume_parcel_id": [],
-      "consume_parcel_amount": [],
-      "consume_condition": [],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 101,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        5,
-        5
-      ],
-      "parcel_id": [
-        110090,
-        110099
       ],
       "parcel_amount": [
         9,
@@ -191127,6 +191533,1604 @@
       ]
     },
     {
+      "id": 46100,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        10
+      ],
+      "parcel_amount": [
+        5
+      ]
+    },
+    {
+      "id": 46101,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        4
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        11
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 46102,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        8
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        12
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46103,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        40
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        13
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46104,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_Trinity_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        10
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3020
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46105,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_Trinity_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        30
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3021
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46106,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_Trinity_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        100
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3022
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46107,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_Trinity_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        300
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3023
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46108,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        200
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46109,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        201
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46110,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        202
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46111,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        203
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46112,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Rohonc_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        150
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46113,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Rohonc_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        151
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46114,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Rohonc_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        152
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46115,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Rohonc_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        153
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46116,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_27",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5027
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46117,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_28",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5028
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46118,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_Lv2_8",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        300
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5108
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46119,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/16_CafeItem/My_Event099_Minigarden",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        2000
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        13
+      ],
+      "parcel_id": [
+        211326
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46120,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Token_2_S68",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80931
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        80932
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46121,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 46122,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        2
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        2
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46123,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        8
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46124,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        32
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        4
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46125,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Trinity_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4020
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46126,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Trinity_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4021
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46127,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Trinity_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4022
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46128,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Trinity_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4023
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46129,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        210
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46130,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        211
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46131,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        212
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46132,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        213
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46133,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Nebra_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        100
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46134,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Nebra_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        101
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46135,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Nebra_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        102
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46136,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Nebra_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        103
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46137,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_5",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5005
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46138,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_31",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5031
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46139,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_Lv2_9",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        300
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5109
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46140,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80932
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        7500
+      ]
+    },
+    {
+      "id": 46141,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SecretStone",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80933
+      ],
+      "consume_parcel_amount": [
+        2
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        23
+      ],
+      "parcel_amount": [
+        5
+      ]
+    },
+    {
+      "id": 46142,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Ultimate",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80933
+      ],
+      "consume_parcel_amount": [
+        20
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        9999
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 46143,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80933
+      ],
+      "consume_parcel_amount": [
+        8
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        1800000
+      ]
+    },
+    {
+      "id": 46144,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80933
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        950000
+      ]
+    },
+    {
+      "id": 46145,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80933
+      ],
+      "consume_parcel_amount": [
+        3
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        500000
+      ]
+    },
+    {
+      "id": 46146,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80933
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        75000
+      ]
+    },
+    {
       "id": 50000,
       "type": 1,
       "rarity": 1,
@@ -258189,6 +260193,1366 @@
       ]
     },
     {
+      "id": 64300,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        10
+      ],
+      "parcel_amount": [
+        5
+      ]
+    },
+    {
+      "id": 64301,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        4
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        11
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 64302,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        8
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        12
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64303,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        40
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        13
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64304,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_RedWinter_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        10
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3010
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64305,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_RedWinter_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        30
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3011
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64306,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_RedWinter_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        100
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3012
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64307,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_ExSkill_RedWinter_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        300
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        3013
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64308,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Wolfsegg_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        120
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64309,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Wolfsegg_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        121
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64310,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Wolfsegg_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        122
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64311,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Wolfsegg_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        123
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64312,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_9",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5009
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64313,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_23",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5023
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64314,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_Lv2_10",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        300
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5110
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64315,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Token_2_S55",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85481
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        85482
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64316,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 64317,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        2
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        2
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64318,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        8
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64319,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        32
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        4
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64320,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_RedWinter_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4010
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64321,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_RedWinter_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4011
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64322,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_RedWinter_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4012
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64323,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_RedWinter_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        4013
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64324,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Phaistos_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        110
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64325,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Phaistos_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        15
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        111
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64326,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Phaistos_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        50
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        112
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64327,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Phaistos_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        113
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64328,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_29",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5029
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64329,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        200
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5003
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64330,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Favor_Lv2_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        300
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        5103
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64331,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85482
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        5000
+      ]
+    },
+    {
+      "id": 64332,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/16_CafeItem/My_Event086_Salesdesk",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        20
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        13
+      ],
+      "parcel_id": [
+        210387
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64333,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gem",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        4
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        120
+      ]
+    },
+    {
+      "id": 64334,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SecretStone",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        2
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        23
+      ],
+      "parcel_amount": [
+        5
+      ]
+    },
+    {
+      "id": 64335,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Ultimate",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        10
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        9999
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 64336,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        5
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        1200000
+      ]
+    },
+    {
+      "id": 64337,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        3
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        600000
+      ]
+    },
+    {
+      "id": 64338,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        200000
+      ]
+    },
+    {
+      "id": 64339,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85483
+      ],
+      "consume_parcel_amount": [
+        1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        50000
+      ]
+    },
+    {
       "id": 70000,
       "type": 1,
       "rarity": 3,
@@ -283656,6 +287020,2176 @@
       ]
     },
     {
+      "id": 116500,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Token_0_S68",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [],
+      "parcel_id": [],
+      "parcel_amount": []
+    },
+    {
+      "id": 116501,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gem",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        150
+      ]
+    },
+    {
+      "id": 116502,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Token_3_S68",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        80933
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116503,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        150000
+      ]
+    },
+    {
+      "id": 116504,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        75000
+      ]
+    },
+    {
+      "id": 116505,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        37500
+      ]
+    },
+    {
+      "id": 116506,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        10
+      ],
+      "parcel_amount": [
+        3
+      ]
+    },
+    {
+      "id": 116507,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        11
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116508,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        12
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116509,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        13
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116510,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        210
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116511,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        211
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116512,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        212
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116513,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        213
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116514,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Hat_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        501000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116515,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Gloves_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        502000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116516,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Shoes_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        503000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116517,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Bag_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        504000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116518,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Badge_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        505000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116519,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Hairpin_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        506000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116520,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Charm_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        507000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116521,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Watch_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        508000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116522,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Necklace_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        509000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116523,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gem",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        150
+      ]
+    },
+    {
+      "id": 116524,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Token_3_S68",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        80933
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116525,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        150000
+      ]
+    },
+    {
+      "id": 116526,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        75000
+      ]
+    },
+    {
+      "id": 116527,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        2
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        37500
+      ]
+    },
+    {
+      "id": 116528,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        3
+      ]
+    },
+    {
+      "id": 116529,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        2
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 116530,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116531,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        4
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116532,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        200
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116533,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        201
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116534,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        202
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116535,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_TotemPole_3",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        203
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116536,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Hat_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        501000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116537,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Gloves_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        502000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116538,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Shoes_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        503000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116539,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Bag_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        504000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116540,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Badge_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        505000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116541,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Hairpin_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        506000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116542,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Charm_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        507000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116543,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Watch_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        508000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116544,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Necklace_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        509000
+      ],
+      "parcel_amount": [
+        30
+      ]
+    },
+    {
+      "id": 116545,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Token_3_S68",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        80933
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116546,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        10
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 116547,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        11
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116548,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        12
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116549,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        1
+      ],
+      "parcel_amount": [
+        3
+      ]
+    },
+    {
+      "id": 116550,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        2
+      ],
+      "parcel_amount": [
+        2
+      ]
+    },
+    {
+      "id": 116551,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        3
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116552,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        210
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116553,
+      "type": 1,
+      "rarity": 1,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_1",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        211
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116554,
+      "type": 1,
+      "rarity": 2,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Baghdad_2",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        4
+      ],
+      "parcel_id": [
+        212
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 116555,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Hat_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        501000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116556,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Gloves_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        502000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116557,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Shoes_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        503000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116558,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Bag_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        504000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116559,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Badge_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        505000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116560,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Hairpin_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        506000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116561,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Charm_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        507000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116562,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Watch_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        508000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
+      "id": 116563,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Necklace_Useall_Piece",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        80930
+      ],
+      "consume_parcel_amount": [
+        6
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        3
+      ],
+      "parcel_id": [
+        509000
+      ],
+      "parcel_amount": [
+        10
+      ]
+    },
+    {
       "id": 120000,
       "type": 1,
       "rarity": 0,
@@ -283671,7 +289205,7 @@
         1
       ],
       "combined_gacha_cost_id": 0,
-      "product_id": "com.yostarjp.bluearchive.r87_newyear2025",
+      "product_id": "com.yostarjp.bluearchive.r99_newyear2026",
       "consume_extra_step": [],
       "consume_extra_amount": [],
       "state": 1,
@@ -283737,7 +289271,7 @@
         1
       ],
       "combined_gacha_cost_id": 0,
-      "product_id": "com.yostarjp.bluearchive.r87_newyear2025",
+      "product_id": "com.yostarjp.bluearchive.r99_newyear2026",
       "consume_extra_step": [],
       "consume_extra_amount": [],
       "state": 1,
@@ -285114,6 +290648,34 @@
       ],
       "consume_parcel_amount": [
         1
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 0,
+      "parcel_type": [],
+      "parcel_id": [],
+      "parcel_amount": []
+    },
+    {
+      "id": 130045,
+      "type": 1,
+      "rarity": 0,
+      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Event_Item_0",
+      "consume_parcel_type": [
+        4
+      ],
+      "consume_parcel_id": [
+        85480
+      ],
+      "consume_parcel_amount": [
+        170
       ],
       "consume_condition": [
         0
@@ -336966,6 +342528,40 @@
       ]
     },
     {
+      "id": 172270,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/16_CafeItem/My_Event092_Drinkcooler",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        500
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        13
+      ],
+      "parcel_id": [
+        211306
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
       "id": 173000,
       "type": 1,
       "rarity": 3,
@@ -346140,6 +351736,40 @@
       ],
       "parcel_id": [
         211304
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 173270,
+      "type": 1,
+      "rarity": 3,
+      "icon_path": "UIs/01_Common/16_CafeItem/My_Event092_Drinkcooler",
+      "consume_parcel_type": [
+        2
+      ],
+      "consume_parcel_id": [
+        4
+      ],
+      "consume_parcel_amount": [
+        500
+      ],
+      "consume_condition": [
+        0
+      ],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        13
+      ],
+      "parcel_id": [
+        211306
       ],
       "parcel_amount": [
         1
@@ -378344,763 +383974,15 @@
       ]
     },
     {
-      "id": 410000,
-      "type": 1,
+      "id": 800000,
+      "type": 2,
       "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_0",
+      "icon_path": "",
       "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        1
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10
-      ],
-      "parcel_amount": [
-        5
-      ]
-    },
-    {
-      "id": 410001,
-      "type": 1,
-      "rarity": 1,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_1",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        4
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        11
-      ],
-      "parcel_amount": [
-        2
-      ]
-    },
-    {
-      "id": 410002,
-      "type": 1,
-      "rarity": 2,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_2",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        8
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        12
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410003,
-      "type": 1,
-      "rarity": 3,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExpItem_3",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        40
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        13
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410004,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_0",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        1
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        3
-      ],
-      "parcel_id": [
-        1
-      ],
-      "parcel_amount": [
-        2
-      ]
-    },
-    {
-      "id": 410005,
-      "type": 1,
-      "rarity": 1,
-      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_1",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
         2
       ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        3
-      ],
-      "parcel_id": [
-        2
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410006,
-      "type": 1,
-      "rarity": 2,
-      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_2",
-      "consume_parcel_type": [
-        4
-      ],
       "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        8
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        3
-      ],
-      "parcel_id": [
-        3
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410007,
-      "type": 1,
-      "rarity": 3,
-      "icon_path": "UIs/01_Common/02_Equipment/Equipment_Icon_Exp_3",
-      "consume_parcel_type": [
         4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        32
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        3
-      ],
-      "parcel_id": [
-        4
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410008,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExSkillCD_Random_0",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        10
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002000
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410009,
-      "type": 1,
-      "rarity": 1,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExSkillCD_Random_1",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        30
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002001
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410010,
-      "type": 1,
-      "rarity": 2,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExSkillCD_Random_2",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        100
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002002
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410011,
-      "type": 1,
-      "rarity": 3,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_ExSkillCD_Random_3",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        300
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002003
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410012,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Random_0",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        5
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002004
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410013,
-      "type": 1,
-      "rarity": 1,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Random_1",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        15
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002005
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410014,
-      "type": 1,
-      "rarity": 2,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Random_2",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        50
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002006
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410015,
-      "type": 1,
-      "rarity": 3,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_SkillBook_Random_3",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        200
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002007
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410016,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Random_0",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        5
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002008
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410017,
-      "type": 1,
-      "rarity": 1,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Random_1",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        15
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002009
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410018,
-      "type": 1,
-      "rarity": 2,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Random_2",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        50
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002010
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410019,
-      "type": 1,
-      "rarity": 3,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Material_Random_3",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        200
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002011
-      ],
-      "parcel_amount": [
-        1
-      ]
-    },
-    {
-      "id": 410020,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Item_Icon_Equipment_Random_Useall",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        40
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        4
-      ],
-      "parcel_id": [
-        10002012
-      ],
-      "parcel_amount": [
-        100
-      ]
-    },
-    {
-      "id": 410021,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        240
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        2
-      ],
-      "parcel_id": [
-        1
-      ],
-      "parcel_amount": [
-        1000000
-      ]
-    },
-    {
-      "id": 410022,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
       ],
       "consume_parcel_amount": [
         120
@@ -379108,89 +383990,54 @@
       "consume_condition": [
         0
       ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        2
-      ],
-      "parcel_id": [
-        1
-      ],
-      "parcel_amount": [
-        500000
-      ]
-    },
-    {
-      "id": 410023,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        60
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        2
-      ],
-      "parcel_id": [
-        1
-      ],
-      "parcel_amount": [
-        250000
-      ]
-    },
-    {
-      "id": 410024,
-      "type": 1,
-      "rarity": 0,
-      "icon_path": "UIs/01_Common/03_NonEquipment/Currency_Icon_Gold",
-      "consume_parcel_type": [
-        4
-      ],
-      "consume_parcel_id": [
-        10001001
-      ],
-      "consume_parcel_amount": [
-        1
-      ],
-      "consume_condition": [
-        0
-      ],
-      "consume_gacha_ticket_type": [],
-      "consume_gacha_ticket_type_amount": [],
-      "combined_gacha_cost_id": 0,
-      "product_id": "",
-      "consume_extra_step": [],
-      "consume_extra_amount": [],
-      "state": 1,
-      "parcel_type": [
-        2
-      ],
-      "parcel_id": [
-        1
-      ],
-      "parcel_amount": [
+      "consume_gacha_ticket_type": [
         5
+      ],
+      "consume_gacha_ticket_type_amount": [
+        1
+      ],
+      "combined_gacha_cost_id": 0,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5
+      ],
+      "parcel_id": [
+        8000090
+      ],
+      "parcel_amount": [
+        1
+      ]
+    },
+    {
+      "id": 800001,
+      "type": 2,
+      "rarity": 0,
+      "icon_path": "",
+      "consume_parcel_type": [],
+      "consume_parcel_id": [],
+      "consume_parcel_amount": [],
+      "consume_condition": [],
+      "consume_gacha_ticket_type": [],
+      "consume_gacha_ticket_type_amount": [],
+      "combined_gacha_cost_id": 101,
+      "product_id": "",
+      "consume_extra_step": [],
+      "consume_extra_amount": [],
+      "state": 1,
+      "parcel_type": [
+        5,
+        5
+      ],
+      "parcel_id": [
+        8000090,
+        8000099
+      ],
+      "parcel_amount": [
+        9,
+        1
       ]
     },
     {

@@ -2332,6 +2332,13 @@
       "mail": true
     },
     {
+      "protocol": "MiniGame_RoadPuzzleSelectSkill",
+      "open_condition_content": 21,
+      "currency": false,
+      "inventory": false,
+      "mail": false
+    },
+    {
       "protocol": "MiniGame_CCGLobby",
       "open_condition_content": 29,
       "currency": false,

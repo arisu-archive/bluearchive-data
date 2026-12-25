@@ -1838,7 +1838,7 @@
     },
     {
       "id": 100023,
-      "name_kr": "1_1차 픽업 SSR 마나미",
+      "name_kr": "1_1차 픽업 SSR 이쿠미",
       "is_recursive": false,
       "group_type": 1
     },
@@ -1886,7 +1886,7 @@
     },
     {
       "id": 100043,
-      "name_kr": "1_2차 픽업 SSR 우라라",
+      "name_kr": "1_2차 픽업 SSR 마미",
       "is_recursive": false,
       "group_type": 1
     },
@@ -1934,7 +1934,7 @@
     },
     {
       "id": 110023,
-      "name_kr": "2_1차 픽업 SSR 시미코(매지컬)",
+      "name_kr": "2_1차 픽업 SSR 타카네",
       "is_recursive": false,
       "group_type": 1
     },
@@ -1982,7 +1982,7 @@
     },
     {
       "id": 110043,
-      "name_kr": "2_2차 픽업 SSR 한정_스즈미(매지컬)",
+      "name_kr": "2_2차 픽업 SSR 야쿠모",
       "is_recursive": false,
       "group_type": 1
     },
@@ -2030,109 +2030,13 @@
     },
     {
       "id": 110063,
-      "name_kr": "2_3차 픽업 SSR 한정_레이사(매지컬)",
+      "name_kr": "2_3차 픽업 SSR 마리나",
       "is_recursive": false,
       "group_type": 1
     },
     {
       "id": 110064,
       "name_kr": "2_3차 픽업 반천장",
-      "is_recursive": true,
-      "group_type": 1
-    },
-    {
-      "id": 110070,
-      "name_kr": "2_4차 픽업",
-      "is_recursive": true,
-      "group_type": 1
-    },
-    {
-      "id": 110071,
-      "name_kr": "2_4차 픽업 R",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110072,
-      "name_kr": "2_4차 픽업 SR",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110073,
-      "name_kr": "2_4차 픽업 SSR",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110079,
-      "name_kr": "2_4차 픽업 SR + SSR (10번째)",
-      "is_recursive": true,
-      "group_type": 1
-    },
-    {
-      "id": 110082,
-      "name_kr": "2_4차 픽업 SR 더미",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110083,
-      "name_kr": "2_4차 픽업 SSR 우이",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110084,
-      "name_kr": "2_4차 픽업 반천장",
-      "is_recursive": true,
-      "group_type": 1
-    },
-    {
-      "id": 110090,
-      "name_kr": "2_5차 픽업",
-      "is_recursive": true,
-      "group_type": 1
-    },
-    {
-      "id": 110091,
-      "name_kr": "2_5차 픽업 R",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110092,
-      "name_kr": "2_5차 픽업 SR",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110093,
-      "name_kr": "2_5차 픽업 SSR",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110099,
-      "name_kr": "2_5차 픽업 SR + SSR (10번째)",
-      "is_recursive": true,
-      "group_type": 1
-    },
-    {
-      "id": 110102,
-      "name_kr": "2_5차 픽업 SR 더미",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110103,
-      "name_kr": "2_5차 픽업 SSR 츠쿠요",
-      "is_recursive": false,
-      "group_type": 1
-    },
-    {
-      "id": 110104,
-      "name_kr": "2_5차 픽업 반천장",
       "is_recursive": true,
       "group_type": 1
     },
@@ -8215,6 +8119,12 @@
       "group_type": 1
     },
     {
+      "id": 500300,
+      "name_kr": "택티컬 릴레이 스테이지 통합 가챠 박스 - 만능 설계도",
+      "is_recursive": false,
+      "group_type": 1
+    },
+    {
       "id": 500310,
       "name_kr": "택티컬릴레이BETA상점 - 하급 전술교육BD 랜덤권",
       "is_recursive": false,
@@ -9130,6 +9040,54 @@
       "id": 6000103,
       "name_kr": "R93 - 신규 유저 대상 기간 한정 모집 픽업 데이터 당첨 픽업",
       "is_recursive": false,
+      "group_type": 1
+    },
+    {
+      "id": 8000090,
+      "name_kr": "리콜렉트 모집 픽업 데이터",
+      "is_recursive": true,
+      "group_type": 1
+    },
+    {
+      "id": 8000091,
+      "name_kr": "리콜렉트 모집 픽업 데이터 R",
+      "is_recursive": false,
+      "group_type": 1
+    },
+    {
+      "id": 8000092,
+      "name_kr": "리콜렉트 모집 픽업 데이터 SR",
+      "is_recursive": false,
+      "group_type": 1
+    },
+    {
+      "id": 8000093,
+      "name_kr": "리콜렉트 모집 픽업 데이터 SSR",
+      "is_recursive": false,
+      "group_type": 1
+    },
+    {
+      "id": 8000099,
+      "name_kr": "리콜렉트 모집 픽업 데이터 SR + SSR (10번째)",
+      "is_recursive": true,
+      "group_type": 1
+    },
+    {
+      "id": 8000102,
+      "name_kr": "리콜렉트 모집 픽업 데이터 SR 더미",
+      "is_recursive": false,
+      "group_type": 1
+    },
+    {
+      "id": 8000103,
+      "name_kr": "리콜렉트 모집 픽업 데이터 당첨 픽업",
+      "is_recursive": false,
+      "group_type": 1
+    },
+    {
+      "id": 8000104,
+      "name_kr": "리콜렉트 모집 픽업 데이터 반천장",
+      "is_recursive": true,
       "group_type": 1
     },
     {

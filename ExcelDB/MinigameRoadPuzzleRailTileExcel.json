@@ -6,7 +6,8 @@
       "group_id": 100,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_Straight_001",
-      "rail_tile_type": 1
+      "rail_tile_type": 1,
+      "is_universal": false
     },
     {
       "event_content_id": 846,
@@ -14,7 +15,8 @@
       "group_id": 100,
       "original_tile": false,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_Straight_002",
-      "rail_tile_type": 1
+      "rail_tile_type": 1,
+      "is_universal": false
     },
     {
       "event_content_id": 846,
@@ -22,7 +24,8 @@
       "group_id": 200,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_LongCurve",
-      "rail_tile_type": 2
+      "rail_tile_type": 2,
+      "is_universal": false
     },
     {
       "event_content_id": 846,
@@ -30,7 +33,8 @@
       "group_id": 300,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_ShortCurve",
-      "rail_tile_type": 3
+      "rail_tile_type": 3,
+      "is_universal": false
     },
     {
       "event_content_id": 854,
@@ -38,7 +42,8 @@
       "group_id": 100100,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_Straight_001",
-      "rail_tile_type": 1
+      "rail_tile_type": 1,
+      "is_universal": false
     },
     {
       "event_content_id": 854,
@@ -46,7 +51,8 @@
       "group_id": 100100,
       "original_tile": false,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_Straight_002",
-      "rail_tile_type": 1
+      "rail_tile_type": 1,
+      "is_universal": false
     },
     {
       "event_content_id": 854,
@@ -54,7 +60,8 @@
       "group_id": 100200,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_LongCurve",
-      "rail_tile_type": 2
+      "rail_tile_type": 2,
+      "is_universal": false
     },
     {
       "event_content_id": 854,
@@ -62,7 +69,8 @@
       "group_id": 100300,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_ShortCurve",
-      "rail_tile_type": 3
+      "rail_tile_type": 3,
+      "is_universal": false
     },
     {
       "event_content_id": 10846,
@@ -70,7 +78,8 @@
       "group_id": 10100,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_Straight_001",
-      "rail_tile_type": 1
+      "rail_tile_type": 1,
+      "is_universal": false
     },
     {
       "event_content_id": 10846,
@@ -78,7 +87,8 @@
       "group_id": 10100,
       "original_tile": false,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_Straight_002",
-      "rail_tile_type": 1
+      "rail_tile_type": 1,
+      "is_universal": false
     },
     {
       "event_content_id": 10846,
@@ -86,7 +96,8 @@
       "group_id": 10200,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_LongCurve",
-      "rail_tile_type": 2
+      "rail_tile_type": 2,
+      "is_universal": false
     },
     {
       "event_content_id": 10846,
@@ -94,7 +105,71 @@
       "group_id": 10300,
       "original_tile": true,
       "prefab_name": "RoadPuzzle_846_Tile_Rail_ShortCurve",
-      "rail_tile_type": 3
+      "rail_tile_type": 3,
+      "is_universal": false
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10110,
+      "group_id": 10110,
+      "original_tile": true,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_Straight_001",
+      "rail_tile_type": 1,
+      "is_universal": false
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10111,
+      "group_id": 10110,
+      "original_tile": false,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_Straight_002",
+      "rail_tile_type": 1,
+      "is_universal": false
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10210,
+      "group_id": 10210,
+      "original_tile": true,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_LongCurve",
+      "rail_tile_type": 2,
+      "is_universal": false
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10310,
+      "group_id": 10310,
+      "original_tile": true,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_ShortCurve",
+      "rail_tile_type": 3,
+      "is_universal": false
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10410,
+      "group_id": 10410,
+      "original_tile": true,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_Straight_001",
+      "rail_tile_type": 1,
+      "is_universal": true
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10510,
+      "group_id": 10510,
+      "original_tile": true,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_LongCurve",
+      "rail_tile_type": 2,
+      "is_universal": true
+    },
+    {
+      "event_content_id": 10846,
+      "unique_id": 10610,
+      "group_id": 10610,
+      "original_tile": true,
+      "prefab_name": "RoadPuzzle_867_Tile_Rail_ShortCurve",
+      "rail_tile_type": 3,
+      "is_universal": true
     }
   ]
 }

@@ -11,8 +11,11 @@
       "character_usage_min_account_sample_count": 1000,
       "character_usage_raw_data_retention_in_days": 180,
       "character_usage_aggregate_cycle_in_hours": 1,
-      "voice_mail_character_cool_time_day": 3,
-      "permanent_mini_game_initials": "YOU"
+      "voice_mail_character_cool_time_day": 5,
+      "permanent_mini_game_initials": "YOU",
+      "voice_mail_bgm_volume_percent": 5,
+      "voice_mail_voice_volume_percent": 1,
+      "voice_mail_sfx_volume_percent": 5
     }
   ]
 }
