@@ -2,6 +2,20 @@
 
 set -euo pipefail
 
+case "$SERVER" in
+  japan) client=plana ;;
+  global) client=arona ;;
+  *) echo "::error::Unsupported server: $SERVER"; exit 1 ;;
+esac
+
+# definitions_version prints the game version that assets-dumper's module was generated from.
+definitions_version() {
+  local module="github.com/arisu-archive/${client}-$1" pinned directory
+  pinned=$(go version -m "$RUNNER_TEMP/bin/assets-dumper" | awk -v m="$module" '$1 == "dep" && $2 == m { print $3 }')
+  directory=$(go mod download -json "$module@$pinned" | jq -r .Dir)
+  tr -d '\r\n' < "$directory/version.txt"
+}
+
 version=$("$RUNNER_TEMP/bin/assets-dumper" version -s "$SERVER")
 if [[ -z "$version" && -z "${EXPECTED_CLIENT_VERSION:-}" ]]; then
   {
@@ -39,11 +53,26 @@ fi
 
 skip=false
 needs_version_bump=false
+
+# The data is right only if assets-dumper was built with the definitions of this very game version.
+for module in flatbuffers dao; do
+  built_for=$(definitions_version "$module")
+  if [[ "$built_for" != "$version_without_patch" ]]; then
+    message="${module} in assets-dumper is for ${built_for:-an unknown version}, the game is ${version_without_patch}"
+    if [[ -n "${EXPECTED_CLIENT_VERSION:-}" ]]; then
+      echo "::error title=Wrong Definitions::${message}"
+      exit 1
+    fi
+    echo "::warning title=Waiting For Definitions::${message}"
+    {
+      echo "skip=true"
+      echo "needs_version_bump=false"
+    } >> "$GITHUB_OUTPUT"
+    exit 0
+  fi
+done
 if [[ "${FORCE_UPDATE:-false}" != "true" ]]; then
-  if [[ -z "${EXPECTED_CLIENT_VERSION:-}" && -n "$current" && "$version_without_patch" != "${current%%-*}" ]]; then
-    echo "::notice title=Client Version Changed::Skipping automatic update from ${current%%-*} to ${version_without_patch}"
-    skip=true
-  elif [[ "$current" == "$version" ]]; then
+  if [[ "$current" == "$version" ]]; then
     skip=true
   elif gh release view "${SERVER}-${version}" >/dev/null 2>&1; then
     echo "::notice title=Release Already Exists::Skipping ${SERVER}-${version}"
