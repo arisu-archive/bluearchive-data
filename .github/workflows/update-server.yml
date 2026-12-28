@@ -271,6 +271,19 @@ jobs:
           PULL_REQUEST_HEAD_SHA: ${{ steps.create-pr.outputs.pull-request-head-sha }}
         run: '[[ "$PULL_REQUEST_HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]'
 
+      # Runs before the release: once the release exists, later runs skip this job and could not repair the tag.
+      - name: Move latest tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.create-pr.outputs.pull-request-head-sha }}
+          TAG: ${{ inputs.server }}-latest
+        run: |
+          if gh api --silent "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" 2>/dev/null; then
+            gh api --silent -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/$TAG" -f sha="$SHA" -F force=true
+          else
+            gh api --silent "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$SHA"
+          fi
+
       - name: Create GitHub release
         uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
         env:
