@@ -34,7 +34,7 @@ jobs:
       server: global
       download_filter: "{Preload/TableBundles/{Battle.zip,Excel.zip,ExcelDB.db,Module.zip,LogicEffectDataDBSchema.db,LevelSkillDataDBSchema.db,SkillVisualEffectDataDBSchema.db},GameData/TableBundles/{ConquestMap.zip,HexaMap.zip}}"
       key_tool: arona
-      key_tool_module: github.com/arisu-archive/go-arona/cmd/arona
+      key_tool_module: github.com/arisu-archive/go-arona/v2/cmd/arona
       force_update: ${{ inputs.force_update || false }}
       expected_client_version: ${{ inputs.expected_client_version || '' }}
       assets_dumper_version: ${{ inputs.assets_dumper_version || 'latest' }}
