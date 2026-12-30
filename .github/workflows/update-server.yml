@@ -9,6 +9,9 @@ on:
       download_filter:
         type: string
         required: true
+      rawdata_download_filter:
+        type: string
+        required: true
       key_tool:
         type: string
         required: true
@@ -229,3 +232,25 @@ jobs:
           branch: chore/bump-${{ inputs.server }}-version-${{ steps.version.outputs.version }}
           labels: needs-review
           commit-message: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ steps.version.outputs.version }}"
+
+      - name: Publish rawdata
+        if: steps.version.outputs.version != ''
+        working-directory: automation
+        env:
+          FORCE_UPDATE: ${{ inputs.force_update }}
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+          PATCH: ${{ steps.version.outputs.patch }}
+          RAWDATA_DOWNLOAD_FILTER: ${{ inputs.rawdata_download_filter }}
+          SERVER: ${{ inputs.server }}
+          TAG: ${{ inputs.server }}-${{ steps.version.outputs.version }}
+          VERSION: ${{ steps.version.outputs.version_without_patch }}
+        run: >-
+          python scripts/publish_rawdata.py
+          --server "$SERVER"
+          --version "$VERSION"
+          --patch "$PATCH"
+          --tag "$TAG"
+          --download-filter "$RAWDATA_DOWNLOAD_FILTER"
+          --assets-dumper "$RUNNER_TEMP/bin/assets-dumper"
+          --force "$FORCE_UPDATE"

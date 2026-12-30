@@ -33,6 +33,7 @@ jobs:
     with:
       server: global
       download_filter: "{Preload/TableBundles/{Battle.zip,Excel.zip,ExcelDB.db,Module.zip,LogicEffectDataDBSchema.db,LevelSkillDataDBSchema.db,SkillVisualEffectDataDBSchema.db},GameData/TableBundles/{ConquestMap.zip,HexaMap.zip}}"
+      rawdata_download_filter: "{Catalog/TableBundles/TableCatalog.bytes,{Preload,GameData}/TableBundles/*.zip}"
       key_tool: arona
       force_update: ${{ inputs.force_update || false }}
       expected_client_version: ${{ inputs.expected_client_version || '' }}
