@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -12,6 +13,7 @@ import tempfile
 import zipfile
 
 SERVERS = ("japan", "global")
+ASSETS_NAME = "assets.zip"
 ASSET_NAME = "rawdata.zip"
 CATALOG_NAME = "TableCatalog.bytes"
 REQUIRED_FAMILIES = ("rawdata/ground/grid", "rawdata/ground/nodelayer", "rawdata/ground/stage/bytes", "rawdata/rootmotion", "rawdata/proprootmotion")
@@ -28,6 +30,14 @@ def parse_bool(value: str) -> bool:
     raise argparse.ArgumentTypeError(f"expected 'true' or 'false', got {value!r}")
 
 
+def file_digest(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        while chunk := fh.read(1 << 20):
+            h.update(chunk)
+    return f"sha256:{h.hexdigest()}"
+
+
 def run_cmd(cmd: list[str], **kwargs) -> bytes:
     try:
         res = subprocess.run(cmd, stdin=subprocess.DEVNULL, capture_output=True, **kwargs)
@@ -40,6 +50,66 @@ def run_cmd(cmd: list[str], **kwargs) -> bytes:
                 err = err.replace(secret, "[REDACTED]")
         raise RuntimeError(f"{cmd[0]} exited {res.returncode}" + (f": {err[:500]}" if err else ""))
     return res.stdout
+
+
+def view_release(gh_cmd: str, tag: str, fields: str, *, allow_missing: bool = False) -> dict | None:
+    try:
+        rel = json.loads(run_cmd([gh_cmd, "release", "view", tag, "--json", fields]))
+    except RuntimeError as exc:
+        if allow_missing and "release not found" in str(exc).lower():
+            return None
+        raise
+    if not isinstance(rel, dict) or not isinstance(rel.get("isDraft"), bool) or not isinstance(rel.get("assets"), list) or not all(isinstance(a, dict) for a in rel["assets"]):
+        raise ValueError("invalid gh release view payload")
+    return rel
+
+
+def uploaded_digest(release: dict, name: str) -> str | None:
+    matches = [a for a in release["assets"] if a.get("name") == name]
+    if not matches or not all(a.get("state") == "uploaded" for a in matches):
+        return None
+    digests = {a.get("digest") for a in matches}
+    d = next(iter(digests))
+    return d if len(digests) == 1 and isinstance(d, str) and d.startswith("sha256:") and len(d) > 7 else None
+
+
+def sync_latest_release(
+    gh_cmd: str, *, server: str, version: str, patch: str, tag: str, latest_tag: str,
+    version_rel: dict, force: bool, local_assets: dict[str, Path], runner_temp: str | None,
+) -> bool:
+    want = {
+        n: file_digest(local_assets[n]) if n == ASSET_NAME and n in local_assets else uploaded_digest(version_rel, n)
+        for n in (ASSETS_NAME, ASSET_NAME)
+    }
+    if any(not d for d in want.values()):
+        raise RuntimeError(f"release {tag!r} is missing uploaded assets with sha256 digest")
+    latest_rel = view_release(gh_cmd, latest_tag, "assets,isDraft,body", allow_missing=True)
+    title, notes = f"{server} latest", f"* Version: {version}-{patch}"
+    to_upload = [n for n in (ASSETS_NAME, ASSET_NAME) if latest_rel is None or force or uploaded_digest(latest_rel, n) != want[n]]
+    needs_meta = latest_rel is None or latest_rel["isDraft"] or (latest_rel.get("body") or "").strip() != notes
+    if not to_upload and not needs_meta:
+        print(f"{latest_tag} is already synced with {tag}; skipping", flush=True)
+        return False
+    with tempfile.TemporaryDirectory(prefix="latest-sync-", dir=runner_temp) as tmp:
+        sync_dir, upload_paths = Path(tmp), []
+        for name in to_upload:
+            cand = local_assets.get(name)
+            if cand and cand.is_file() and cand.name == name and file_digest(cand) == want[name]:
+                upload_paths.append(cand)
+            else:
+                run_cmd([gh_cmd, "release", "download", tag, "-p", name, "-D", str(sync_dir), "--clobber"])
+                dl = sync_dir / name
+                if not dl.is_file() or file_digest(dl) != want[name]:
+                    raise RuntimeError(f"downloaded {name} from {tag!r} did not match expected digest")
+                upload_paths.append(dl)
+        if latest_rel is None:
+            run_cmd([gh_cmd, "release", "create", latest_tag, "--verify-tag", "--latest=false", "--title", title, "--notes", notes])
+        elif needs_meta:
+            run_cmd([gh_cmd, "release", "edit", latest_tag, "--draft=false", "--latest=false", "--title", title, "--notes", notes])
+        if upload_paths:
+            run_cmd([gh_cmd, "release", "upload", latest_tag, *(str(p) for p in upload_paths), "--clobber"])
+    print(f"Synced {latest_tag} with {tag}", flush=True)
+    return True
 
 
 def build_rawdata_zip(extract_dir: Path, output_zip: Path) -> int:
@@ -84,26 +154,30 @@ def build_rawdata_zip(extract_dir: Path, output_zip: Path) -> int:
 
 
 def publish_rawdata(
-    *, server: str, version: str, patch: str, tag: str,
-    download_filter: str, assets_dumper: str, gh: str = "gh", force: bool = False,
+    *, server: str, version: str, patch: str, tag: str, download_filter: str, assets_dumper: str,
+    gh: str = "gh", force: bool = False, latest_tag: str = "", assets_zip: str = "",
 ) -> bool:
     if server not in SERVERS or not download_filter or "\x00" in download_filter:
         raise ValueError("invalid server or download_filter")
-    if any(not ID_RE.fullmatch(v) for v in (version, patch, tag)):
+    if any(not ID_RE.fullmatch(v) for v in (version, patch, tag)) or (latest_tag and not ID_RE.fullmatch(latest_tag)):
         raise ValueError("invalid version, patch, or tag")
     gh_cmd, dumper = (str(Path(c).resolve()) if os.sep in c or (os.altsep and os.altsep in c) else c for c in (gh, assets_dumper))
-    release = json.loads(run_cmd([gh_cmd, "release", "view", tag, "--json", "assets,isDraft"]))
-    if not isinstance(release, dict) or not isinstance(release.get("isDraft"), bool) or not isinstance(release.get("assets"), list) or not all(isinstance(a, dict) for a in release["assets"]):
-        raise ValueError("invalid gh release view payload")
+    local_assets = {ASSETS_NAME: Path(assets_zip).resolve()} if assets_zip else {}
+    release = view_release(gh_cmd, tag, "assets,isDraft")
+    assert release is not None
     if release["isDraft"]:
         raise RuntimeError(f"release {tag!r} is a draft; refusing to publish {ASSET_NAME}")
+    runner_temp = os.environ.get("RUNNER_TEMP", "").strip() or None
     matches = [a for a in release["assets"] if a.get("name") == ASSET_NAME]
-    if matches and all(a.get("state") == "uploaded" for a in matches) and not force:
+    raw_uploaded = bool(matches) and all(a.get("state") == "uploaded" for a in matches)
+    if raw_uploaded and not force:
         print(f"{ASSET_NAME} is already uploaded on release {tag}; skipping", flush=True)
-        return False
+        return bool(latest_tag) and sync_latest_release(
+            gh_cmd, server=server, version=version, patch=patch, tag=tag, latest_tag=latest_tag,
+            version_rel=release, force=force, local_assets=local_assets, runner_temp=runner_temp)
 
     dumper_env = {k: v for k, v in os.environ.items() if k not in STRIPPED_ENV}
-    with tempfile.TemporaryDirectory(prefix="rawdata-", dir=os.environ.get("RUNNER_TEMP", "").strip() or None) as tmp:
+    with tempfile.TemporaryDirectory(prefix="rawdata-", dir=runner_temp) as tmp:
         work = Path(tmp)
         dl_dir, out_dir, archive = work / "downloads", work / "extracted", work / ASSET_NAME
         dl_dir.mkdir()
@@ -116,6 +190,10 @@ def publish_rawdata(
         count = build_rawdata_zip(out_dir, archive)
         run_cmd([gh_cmd, "release", "upload", tag, str(archive), "--clobber"])
         print(f"Uploaded {ASSET_NAME} ({count} files) to release {tag}", flush=True)
+        if latest_tag:
+            local_assets[ASSET_NAME] = archive
+            sync_latest_release(gh_cmd, server=server, version=version, patch=patch, tag=tag, latest_tag=latest_tag,
+                                version_rel=release, force=force, local_assets=local_assets, runner_temp=runner_temp)
         return True
 
 
@@ -126,6 +204,8 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument(flag, required=True)
     p.add_argument("--gh", default="gh")
     p.add_argument("--force", type=parse_bool, default=False)
+    p.add_argument("--latest-tag", default="")
+    p.add_argument("--assets-zip", default="")
     publish_rawdata(**vars(p.parse_args(argv)))
     return 0
 

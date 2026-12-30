@@ -240,6 +240,7 @@ jobs:
           FORCE_UPDATE: ${{ inputs.force_update }}
           GH_REPO: ${{ github.repository }}
           GH_TOKEN: ${{ github.token }}
+          LATEST_TAG: ${{ inputs.server }}-latest
           PATCH: ${{ steps.version.outputs.patch }}
           RAWDATA_DOWNLOAD_FILTER: ${{ inputs.rawdata_download_filter }}
           SERVER: ${{ inputs.server }}
@@ -251,6 +252,8 @@ jobs:
           --version "$VERSION"
           --patch "$PATCH"
           --tag "$TAG"
+          --latest-tag "$LATEST_TAG"
+          --assets-zip "$RUNNER_TEMP/assets.zip"
           --download-filter "$RAWDATA_DOWNLOAD_FILTER"
           --assets-dumper "$RUNNER_TEMP/bin/assets-dumper"
           --force "$FORCE_UPDATE"
