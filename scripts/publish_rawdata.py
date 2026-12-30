@@ -12,6 +12,8 @@ import sys
 import tempfile
 import zipfile
 
+import release_manifest
+
 SERVERS = ("japan", "global")
 ASSETS_NAME = "assets.zip"
 ASSET_NAME = "rawdata.zip"
@@ -187,6 +189,7 @@ def publish_rawdata(
         if len(cats) != 1 or not stat.S_ISREG(os.lstat(cats[0]).st_mode):
             raise (FileNotFoundError if not cats else ValueError)(f"expected 1 regular {CATALOG_NAME}, found {len(cats)}")
         run_cmd([dumper, "x", "-s", server, "-i", str(dl_dir), "-o", str(out_dir), "--catalog", str(cats[0])], cwd=work, env=dumper_env)
+        release_manifest.write_manifest(out_dir / "rawdata", kind="rawdata", region=server, client=version, revision=patch)
         count = build_rawdata_zip(out_dir, archive)
         run_cmd([gh_cmd, "release", "upload", tag, str(archive), "--clobber"])
         print(f"Uploaded {ASSET_NAME} ({count} files) to release {tag}", flush=True)

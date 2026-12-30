@@ -124,12 +124,14 @@ jobs:
         if: steps.version.outputs.skip == 'false'
         env:
           KEY_TOOL: ${{ inputs.key_tool }}
+          PATCH: ${{ steps.version.outputs.patch }}
           SERVER: ${{ inputs.server }}
           VERSION: ${{ steps.version.outputs.version_without_patch }}
         run: >-
           python automation/scripts/extract_assets.py
           --server "$SERVER"
           --version "$VERSION"
+          --patch "$PATCH"
           --download-dir "$RUNNER_TEMP/downloads"
           --output-dir "$GITHUB_WORKSPACE/data"
           --assets-dumper "$RUNNER_TEMP/bin/assets-dumper"

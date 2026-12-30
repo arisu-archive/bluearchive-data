@@ -12,6 +12,8 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
+import release_manifest
+
 
 VERSION_PATTERN = re.compile(r"[A-Za-z0-9._-]+")
 SENSITIVE_NAMES = {"id_ed25519", "id_rsa"}
@@ -282,6 +284,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Decrypt downloaded asset bundles")
     parser.add_argument("--server", choices=tuple(SERVERS), required=True)
     parser.add_argument("--version", required=True)
+    parser.add_argument("--patch", required=True)
     parser.add_argument("--download-dir", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--assets-dumper", required=True)
@@ -290,6 +293,8 @@ def main() -> None:
 
     if not VERSION_PATTERN.fullmatch(args.version):
         raise ValueError("version has an invalid format")
+    if not VERSION_PATTERN.fullmatch(args.patch):
+        raise ValueError("patch has an invalid format")
 
     config = SERVERS[args.server]
     runner_temp = Path(os.environ["RUNNER_TEMP"])
@@ -318,6 +323,13 @@ def main() -> None:
             output_dir=args.output_dir,
             assets_dumper=args.assets_dumper,
             sqlcipher_key_bytes=sqlcipher_key_bytes,
+        )
+        release_manifest.write_manifest(
+            args.output_dir,
+            kind="assets",
+            region=args.server,
+            client=args.version,
+            revision=args.patch,
         )
 
 

@@ -75,7 +75,7 @@ elif sub not in (["release", "create"], ["release", "edit"]):
 
 
 def make_fake_dumper(path: Path, log: Path, *, dl_mode="valid", x_mode="valid", omit="", empty="", dl_exit=0, x_exit=0) -> None:
-    x_files = {} if x_mode == "root_symlink" else {
+    x_files = {} if x_mode in ("root_symlink", "missing_rawdata") else {
         r: ("" if empty and r.startswith(f"{empty}/") else d.decode())
         for r, d in SAMPLE_FILES if not (omit and r.startswith(f"{omit}/"))
     }
@@ -109,6 +109,8 @@ elif sub == "x":
         os.symlink(out.parent / "real_rd", out / "rawdata")
     elif {x_mode!r} == "symlink":
         os.symlink(out / "rawdata/260317.wlt", out / "rawdata/rootmotion/link.bytes")
+    elif {x_mode!r} == "manifest_symlink":
+        os.symlink(out / "rawdata/260317.wlt", out / "rawdata/manifest.json")
 """)
 
 
@@ -157,6 +159,11 @@ class PublishRawdataTests(unittest.TestCase):
                 with zipfile.ZipFile(cap / tag / "rawdata.zip") as zf:
                     names = zf.namelist()
                     self.assertIsNone(zf.testzip())
+                    self.assertNotIn("manifest.json", names)
+                    self.assertIn("rawdata/manifest.json", names)
+                    manifest = json.loads(zf.read("rawdata/manifest.json"))
+                    self.assertIs(type(manifest["format"]), int)
+                    self.assertEqual(manifest, {"format": 1, "kind": "rawdata", "region": server, "client": version, "revision": patch})
                     self.assertEqual((names, zf.read("rawdata/260317.wlt")), (sorted(names), b"wlt-metadata-file"))
                     self.assertTrue(all(any(n.startswith(f"{fam}/") and n.endswith(".bytes") for n in names) for fam in publish_rawdata.REQUIRED_FAMILIES))
                     self.assertTrue(all((i.date_time, i.compress_type, i.external_attr) == ((1980, 1, 1, 0, 0, 0), zipfile.ZIP_DEFLATED, (stat.S_IFREG | 0o644) << 16) for i in zf.infolist()))
@@ -178,6 +185,16 @@ class PublishRawdataTests(unittest.TestCase):
             self.assertEqual((ba, hashlib.sha256(ba).hexdigest()), (bb, hashlib.sha256(bb).hexdigest()))
             with zipfile.ZipFile(za) as zf:
                 self.assertTrue(zf.testzip() is None and "rawdata/260317.wlt" in zf.namelist())
+            captures = []
+            for run in ("r1", "r2"):
+                run_dir = root / run
+                run_dir.mkdir()
+                cap = run_dir / "cap"
+                _, _, args = self._setup(run_dir, gh_kw=dict(capture=cap))
+                with mock.patch.dict(os.environ, {"RUNNER_TEMP": str(run_dir)}), mock.patch("sys.stdout", new_callable=io.StringIO):
+                    self.assertTrue(publish_rawdata.publish_rawdata(**args))
+                captures.append((cap / args["tag"] / "rawdata.zip").read_bytes())
+            self.assertEqual(captures[0], captures[1])
 
     def test_idempotency_starter_force_draft_and_view_error(self) -> None:
         for label, payload, exit_code, force, expect_up, expect_err in (
@@ -208,7 +225,8 @@ class PublishRawdataTests(unittest.TestCase):
             ("symlink_catalog", dict(dl_mode="symlink_catalog"), ValueError), ("dl_fail", dict(dl_exit=2), RuntimeError), ("x_fail", dict(x_exit=3), RuntimeError),
             *[(f"omit:{f}", dict(omit=f), ValueError) for f in publish_rawdata.REQUIRED_FAMILIES],
             *[(f"empty:{f}", dict(empty=f), ValueError) for f in publish_rawdata.REQUIRED_FAMILIES],
-            *[(f"unsafe:{m}", dict(x_mode=m), ValueError) for m in (*UNSAFE_EXTRA, "symlink", "root_symlink")],
+            ("unsafe:missing_rawdata", dict(x_mode="missing_rawdata"), FileNotFoundError),
+            *[(f"unsafe:{m}", dict(x_mode=m), ValueError) for m in (*UNSAFE_EXTRA, "symlink", "root_symlink", "manifest_symlink")],
         ):
             with self.subTest(case=label), tempfile.TemporaryDirectory() as tmp:
                 gh_log, _, args = self._setup(Path(tmp), d_kw=d_kw)
