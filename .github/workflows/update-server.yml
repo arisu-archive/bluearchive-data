@@ -87,7 +87,7 @@ jobs:
         with:
           path: data
           persist-credentials: false
-          ref: ${{ inputs.server }}
+          ref: refs/heads/${{ inputs.server }}
 
       - name: Download key tool
         if: steps.version.outputs.skip == 'false'
@@ -203,7 +203,7 @@ jobs:
         with:
           path: version
           persist-credentials: false
-          ref: ${{ github.event.repository.default_branch }}
+          ref: refs/heads/${{ github.event.repository.default_branch }}
           sparse-checkout: |
             global.txt
             japan.txt
