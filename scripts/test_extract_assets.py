@@ -124,64 +124,12 @@ class WorkflowContractTests(unittest.TestCase):
         )
         self.assertEqual(extract_assets.SERVERS["japan"]["plain"], ())
 
-    def test_update_server_workflow_private_module_auth_and_ordering(self) -> None:
+    def test_update_server_workflow_archives_before_splitting(self) -> None:
         content = (REPO_ROOT / ".github/workflows/update-server.yml").read_text(
             encoding="utf-8"
         )
-
-        # Split jobs by top-level 2-space indentation.
-        job_matches = list(re.finditer(r"^  ([a-z0-9-]+):\s*$", content, re.MULTILINE))
-        jobs: dict[str, str] = {}
-        for idx, match in enumerate(job_matches):
-            start = match.start()
-            end = job_matches[idx + 1].start() if idx + 1 < len(job_matches) else len(content)
-            jobs[match.group(1)] = content[start:end]
-
-        for job_name in ("determine-version", "update-assets"):
-            with self.subTest(job=job_name):
-                body = jobs[job_name]
-                token_match = re.search(
-                    r"- name: Create read-only DAO token.*?(?=\n      - name: |\Z)",
-                    body,
-                    re.DOTALL,
-                )
-                self.assertIsNotNone(token_match, f"missing DAO token step in {job_name}")
-                token_block = token_match.group(0)
-                self.assertIn("actions/create-github-app-token@", token_block)
-                self.assertIn("RELEASE_CHAIN_APP_CLIENT_ID", token_block)
-                self.assertIn("RELEASE_CHAIN_APP_PRIVATE_KEY", token_block)
-                self.assertIn("plana-dao", token_block)
-                self.assertIn("arona-dao", token_block)
-                self.assertIn("permission-contents: read", token_block)
-                self.assertNotIn("permission-contents: write", token_block)
-
-                install_match = re.search(
-                    r"- name: Install assets-dumper.*?(?=\n      - name: |\Z)",
-                    body,
-                    re.DOTALL,
-                )
-                self.assertIsNotNone(install_match, f"missing Install assets-dumper in {job_name}")
-                install_block = install_match.group(0)
-                self.assertLess(token_match.start(), install_match.start())
-                self.assertIn("GOPRIVATE: github.com/arisu-archive", install_block)
-                self.assertIn("GONOSUMDB: github.com/arisu-archive", install_block)
-                self.assertIn("GIT_TERMINAL_PROMPT:", install_block)
-                self.assertIn("GIT_CONFIG_COUNT=", install_block)
-                self.assertIn("plana-dao.extraheader", install_block)
-                self.assertIn("plana-dao.git.extraheader", install_block)
-                self.assertIn("arona-dao.extraheader", install_block)
-                self.assertIn("arona-dao.git.extraheader", install_block)
-                self.assertIn("::add-mask::", install_block)
-                self.assertIn(
-                    'go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"',
-                    install_block,
-                )
-                self.assertNotIn("git config --global", install_block)
-
-        # Ensure full unsplit release archive precedes JSON splitting.
-        update_assets = jobs["update-assets"]
-        archive_pos = update_assets.index("- name: Create release archive")
-        split_pos = update_assets.index("- name: Split oversized JSON files")
+        archive_pos = content.index("- name: Create release archive")
+        split_pos = content.index("- name: Split oversized JSON files")
         self.assertLess(archive_pos, split_pos)
 
     def test_ci_workflow_runs_python_unit_tests_offline(self) -> None:

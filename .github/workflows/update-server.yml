@@ -12,9 +12,6 @@ on:
       key_tool:
         type: string
         required: true
-      key_tool_module:
-        type: string
-        required: true
       force_update:
         type: boolean
         required: false
@@ -36,69 +33,38 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  determine-version:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    outputs:
-      needs_version_bump: ${{ steps.version.outputs.needs_version_bump }}
-      patch: ${{ steps.version.outputs.patch }}
-      skip: ${{ steps.version.outputs.skip }}
-      version: ${{ steps.version.outputs.version }}
-      version_without_patch: ${{ steps.version.outputs.version_without_patch }}
+    timeout-minutes: 90
+    permissions:
+      contents: write
     steps:
-      - name: Checkout version script
+      - name: Checkout automation files
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
+          path: automation
           persist-credentials: false
+          ref: ${{ github.sha }}
           sparse-checkout: |
-            scripts/get_version.sh
+            scripts
+            key-tools
             global.txt
             japan.txt
           sparse-checkout-cone-mode: false
 
-      - name: Set up Go
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
-        with:
-          go-version: "1.26.12"
-
-      - name: Create read-only DAO token
-        id: dao-read-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
-          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
-          owner: arisu-archive
-          repositories: |
-            plana-dao
-            arona-dao
-          permission-contents: read
-
-      - name: Install assets-dumper
+      - name: Download assets-dumper
         env:
           ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
-          DAO_READ_TOKEN: ${{ steps.dao-read-token.outputs.token }}
-          GIT_TERMINAL_PROMPT: "0"
-          GOBIN: ${{ runner.temp }}/bin
-          GONOSUMDB: github.com/arisu-archive
-          GOPRIVATE: github.com/arisu-archive
         run: |
-          set -euo pipefail
-          test -n "$DAO_READ_TOKEN"
-          AUTH_B64="$(printf 'x-access-token:%s' "$DAO_READ_TOKEN" | base64 | tr -d '\n')"
-          echo "::add-mask::$AUTH_B64"
-          export GIT_CONFIG_COUNT=4
-          export GIT_CONFIG_KEY_0="http.https://github.com/arisu-archive/plana-dao.extraheader"
-          export GIT_CONFIG_VALUE_0="Authorization: basic ${AUTH_B64}"
-          export GIT_CONFIG_KEY_1="http.https://github.com/arisu-archive/plana-dao.git.extraheader"
-          export GIT_CONFIG_VALUE_1="Authorization: basic ${AUTH_B64}"
-          export GIT_CONFIG_KEY_2="http.https://github.com/arisu-archive/arona-dao.extraheader"
-          export GIT_CONFIG_VALUE_2="Authorization: basic ${AUTH_B64}"
-          export GIT_CONFIG_KEY_3="http.https://github.com/arisu-archive/arona-dao.git.extraheader"
-          export GIT_CONFIG_VALUE_3="Authorization: basic ${AUTH_B64}"
-          go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
+          mkdir -p "$RUNNER_TEMP/bin"
+          curl -fsSL --retry 30 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/bin/assets-dumper" \
+            "https://github.com/arisu-archive/assets-dumper/releases/download/binaries/assets-dumper-${ASSETS_DUMPER_VERSION:-latest}"
+          chmod +x "$RUNNER_TEMP/bin/assets-dumper"
 
       - name: Determine asset version
         id: version
+        working-directory: automation
         env:
           EXPECTED_CLIENT_VERSION: ${{ inputs.expected_client_version }}
           FORCE_UPDATE: ${{ inputs.force_update }}
@@ -115,104 +81,33 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-  update-assets:
-    needs: determine-version
-    if: needs.determine-version.outputs.skip == 'false'
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
-    permissions:
-      contents: write
-    steps:
       - name: Checkout data branch
+        if: steps.version.outputs.skip == 'false'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
-          fetch-depth: 0
           path: data
           persist-credentials: false
-          ref: ${{ inputs.server }}
+          ref: refs/heads/${{ inputs.server }}
 
-      - name: Checkout automation scripts
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
-        with:
-          path: automation
-          persist-credentials: false
-          ref: ${{ github.sha }}
-          sparse-checkout: |
-            scripts
-            key-tools
-
-      - name: Set up Go
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
-        with:
-          go-version: "1.26.12"
-
-      - name: Create read-only DAO token
-        id: dao-read-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
-          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
-          owner: arisu-archive
-          repositories: |
-            plana-dao
-            arona-dao
-          permission-contents: read
-
-      - name: Install assets-dumper
-        env:
-          ASSETS_DUMPER_VERSION: ${{ inputs.assets_dumper_version }}
-          DAO_READ_TOKEN: ${{ steps.dao-read-token.outputs.token }}
-          GIT_TERMINAL_PROMPT: "0"
-          GOBIN: ${{ runner.temp }}/bin
-          GONOSUMDB: github.com/arisu-archive
-          GOPRIVATE: github.com/arisu-archive
-        run: |
-          set -euo pipefail
-          test -n "$DAO_READ_TOKEN"
-          AUTH_B64="$(printf 'x-access-token:%s' "$DAO_READ_TOKEN" | base64 | tr -d '\n')"
-          echo "::add-mask::$AUTH_B64"
-          export GIT_CONFIG_COUNT=4
-          export GIT_CONFIG_KEY_0="http.https://github.com/arisu-archive/plana-dao.extraheader"
-          export GIT_CONFIG_VALUE_0="Authorization: basic ${AUTH_B64}"
-          export GIT_CONFIG_KEY_1="http.https://github.com/arisu-archive/plana-dao.git.extraheader"
-          export GIT_CONFIG_VALUE_1="Authorization: basic ${AUTH_B64}"
-          export GIT_CONFIG_KEY_2="http.https://github.com/arisu-archive/arona-dao.extraheader"
-          export GIT_CONFIG_VALUE_2="Authorization: basic ${AUTH_B64}"
-          export GIT_CONFIG_KEY_3="http.https://github.com/arisu-archive/arona-dao.git.extraheader"
-          export GIT_CONFIG_VALUE_3="Authorization: basic ${AUTH_B64}"
-          go install "github.com/arisu-archive/assets-dumper@${ASSETS_DUMPER_VERSION:-latest}"
-
-      - name: Read key tool version
-        id: key-tool
+      - name: Download key tool
+        if: steps.version.outputs.skip == 'false'
         env:
           KEY_TOOL: ${{ inputs.key_tool }}
         run: |
           version=$(tr -d '\r\n' <"automation/key-tools/$KEY_TOOL.txt")
           [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          echo "version=$version" >> "$GITHUB_OUTPUT"
-
-      - name: Cache key tool
-        id: cache-key-tool
-        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
-        with:
-          path: ${{ runner.temp }}/bin/${{ inputs.key_tool }}
-          key: tools-${{ runner.os }}-${{ runner.arch }}-${{ inputs.key_tool }}-${{ steps.key-tool.outputs.version }}
-
-      - name: Install key tool
-        if: steps.cache-key-tool.outputs.cache-hit != 'true'
-        env:
-          GOBIN: ${{ runner.temp }}/bin
-          GOPRIVATE: github.com/arisu-archive
-          KEY_TOOL_MODULE: ${{ inputs.key_tool_module }}
-          KEY_TOOL_VERSION: ${{ steps.key-tool.outputs.version }}
-        run: go install "${KEY_TOOL_MODULE}@${KEY_TOOL_VERSION}"
+          curl -fsSL --retry 30 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/bin/$KEY_TOOL" \
+            "https://github.com/arisu-archive/go-${KEY_TOOL}/releases/download/${version}/${KEY_TOOL}-linux-amd64"
+          chmod +x "$RUNNER_TEMP/bin/$KEY_TOOL"
 
       - name: Download assets
+        if: steps.version.outputs.skip == 'false'
         env:
           DOWNLOAD_FILTER: ${{ inputs.download_filter }}
-          PATCH: ${{ needs.determine-version.outputs.patch }}
+          PATCH: ${{ steps.version.outputs.patch }}
           SERVER: ${{ inputs.server }}
-          VERSION: ${{ needs.determine-version.outputs.version_without_patch }}
+          VERSION: ${{ steps.version.outputs.version_without_patch }}
         run: >-
           "$RUNNER_TEMP/bin/assets-dumper" dl
           -c 16
@@ -223,10 +118,11 @@ jobs:
           -f "$DOWNLOAD_FILTER"
 
       - name: Extract assets
+        if: steps.version.outputs.skip == 'false'
         env:
           KEY_TOOL: ${{ inputs.key_tool }}
           SERVER: ${{ inputs.server }}
-          VERSION: ${{ needs.determine-version.outputs.version_without_patch }}
+          VERSION: ${{ steps.version.outputs.version_without_patch }}
         run: >-
           python automation/scripts/extract_assets.py
           --server "$SERVER"
@@ -237,14 +133,17 @@ jobs:
           --key-tool "$RUNNER_TEMP/bin/$KEY_TOOL"
 
       - name: Create release archive
+        if: steps.version.outputs.skip == 'false'
         working-directory: data
         run: '{ git ls-files; git ls-files --others --exclude-standard; } | zip -r "$RUNNER_TEMP/assets.zip" -@'
 
       - name: Split oversized JSON files
+        if: steps.version.outputs.skip == 'false'
         run: python automation/scripts/split_json.py --root "$GITHUB_WORKSPACE/data"
 
       - name: Create GitHub App token
         id: app-token
+        if: steps.version.outputs.needs_version_bump == 'true'
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
@@ -255,24 +154,27 @@ jobs:
 
       - name: Create asset pull request
         id: create-pr
+        if: steps.version.outputs.skip == 'false'
         uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
           path: data
           base: ${{ inputs.server }}
           token: ${{ steps.app-token.outputs.token }}
-          title: "chore(${{ inputs.server }}): bump assets version to ${{ needs.determine-version.outputs.version }}"
-          body: "* Version: ${{ needs.determine-version.outputs.version }}"
-          branch: chore/bump-${{ inputs.server }}-assets-${{ needs.determine-version.outputs.version }}
+          title: "chore(${{ inputs.server }}): bump assets version to ${{ steps.version.outputs.version }}"
+          body: "* Version: ${{ steps.version.outputs.version }}"
+          branch: chore/bump-${{ inputs.server }}-assets-${{ steps.version.outputs.version }}
           labels: needs-review
-          commit-message: "chore(${{ inputs.server }}): bump assets version to ${{ needs.determine-version.outputs.version }}"
+          commit-message: "chore(${{ inputs.server }}): bump assets version to ${{ steps.version.outputs.version }}"
 
       - name: Validate pull-request head
+        if: steps.version.outputs.skip == 'false'
         env:
           PULL_REQUEST_HEAD_SHA: ${{ steps.create-pr.outputs.pull-request-head-sha }}
         run: '[[ "$PULL_REQUEST_HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]'
 
-      # Runs before the release: once the release exists, later runs skip this job and could not repair the tag.
+      # Runs before the release: once the release exists, later runs skip these steps and could not repair the tag.
       - name: Move latest tag
+        if: steps.version.outputs.skip == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ steps.create-pr.outputs.pull-request-head-sha }}
@@ -285,58 +187,45 @@ jobs:
           fi
 
       - name: Create GitHub release
+        if: steps.version.outputs.skip == 'false'
         uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
         env:
           GITHUB_TOKEN: ${{ github.token }}
         with:
-          tag_name: ${{ inputs.server }}-${{ needs.determine-version.outputs.version }}
-          name: ${{ inputs.server }} ${{ needs.determine-version.outputs.version }}
+          tag_name: ${{ inputs.server }}-${{ steps.version.outputs.version }}
+          name: ${{ inputs.server }} ${{ steps.version.outputs.version }}
           target_commitish: ${{ steps.create-pr.outputs.pull-request-head-sha }}
           files: ${{ runner.temp }}/assets.zip
 
-  bump-version:
-    needs:
-      - determine-version
-      - update-assets
-    if: ${{ !cancelled() && needs.determine-version.result == 'success' && (needs.update-assets.result == 'success' || (needs.update-assets.result == 'skipped' && needs.determine-version.outputs.needs_version_bump == 'true')) }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: read
-    steps:
       - name: Checkout default branch
+        if: steps.version.outputs.needs_version_bump == 'true'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
+          path: version
           persist-credentials: false
-          ref: ${{ github.event.repository.default_branch }}
+          ref: refs/heads/${{ github.event.repository.default_branch }}
           sparse-checkout: |
             global.txt
             japan.txt
           sparse-checkout-cone-mode: false
 
       - name: Write version
+        if: steps.version.outputs.needs_version_bump == 'true'
+        working-directory: version
         env:
           SERVER: ${{ inputs.server }}
-          VERSION: ${{ needs.determine-version.outputs.version }}
+          VERSION: ${{ steps.version.outputs.version }}
         run: printf '%s' "$VERSION" >"$SERVER.txt"
 
-      - name: Create GitHub App token
-        id: app-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          client-id: ${{ vars.RELEASE_CHAIN_APP_CLIENT_ID }}
-          private-key: ${{ secrets.RELEASE_CHAIN_APP_PRIVATE_KEY }}
-          permission-contents: write
-          permission-pull-requests: write
-          permission-issues: write
-
       - name: Create version pull request
+        if: steps.version.outputs.needs_version_bump == 'true'
         uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
+          path: version
           base: ${{ github.event.repository.default_branch }}
           token: ${{ steps.app-token.outputs.token }}
-          title: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ needs.determine-version.outputs.version }}"
-          body: "* Version: ${{ needs.determine-version.outputs.version }}"
-          branch: chore/bump-${{ inputs.server }}-version-${{ needs.determine-version.outputs.version }}
+          title: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ steps.version.outputs.version }}"
+          body: "* Version: ${{ steps.version.outputs.version }}"
+          branch: chore/bump-${{ inputs.server }}-version-${{ steps.version.outputs.version }}
           labels: needs-review
-          commit-message: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ needs.determine-version.outputs.version }}"
+          commit-message: "chore(${{ inputs.server }}): bump ${{ inputs.server }} version to ${{ steps.version.outputs.version }}"
