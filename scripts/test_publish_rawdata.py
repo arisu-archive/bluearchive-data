@@ -35,20 +35,41 @@ def read_jsonl(path: Path) -> list[dict]:
     return [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines() if ln] if path.exists() else []
 
 
-def make_fake_gh(path: Path, log: Path, *, payload=None, view_exit=0, expected_token=None, capture="") -> None:
-    view_json = json.dumps(payload or {"isDraft": False, "assets": [{"name": "assets.zip", "state": "uploaded"}]})
+def make_fake_gh(
+    path: Path, log: Path, *, payload=None, view_exit=0, expected_token=None, capture="",
+    releases=None, errors=None, dl_sources=None,
+) -> None:
+    rel_map = releases if releases is not None else {"*": payload or {"isDraft": False, "assets": [{"name": "assets.zip", "state": "uploaded"}]}}
+    err_map = errors or ({ "*": (view_exit, "gh error") } if view_exit else {})
+    dl_map = {k: str(v) for k, v in (dl_sources or {}).items()}
     write_exec(path, f"""#!{sys.executable}
 import json, os, shutil, sys
 from pathlib import Path
-args = sys.argv[1:]
-if args[:2] == ["release", "upload"] and {str(capture)!r}:
-    src = next(a for a in args[3:] if not a.startswith("-"))
-    Path({str(capture)!r}).mkdir(parents=True, exist_ok=True)
-    shutil.copy2(src, Path({str(capture)!r}) / Path(src).name)
+args, rels, errs, dls = sys.argv[1:], {json.dumps(rel_map)!r}, {json.dumps(err_map)!r}, {json.dumps(dl_map)!r}
+rels, errs, dls = json.loads(rels), json.loads(errs), json.loads(dls)
 open({str(log)!r}, "a").write(json.dumps({{"argv": args, "token_ok": os.environ.get("GH_TOKEN") == {expected_token!r}}}) + "\\n")
-if args[:2] == ["release", "view"]:
-    sys.exit({view_exit}) if {view_exit} else sys.stdout.write({view_json!r})
-elif args[:2] != ["release", "upload"]:
+sub = args[:2]
+if sub == ["release", "view"]:
+    tag = args[2]
+    if tag in errs or "*" in errs:
+        rc, msg = errs.get(tag, errs.get("*"))
+        sys.stderr.write(msg + "\\n")
+        sys.exit(rc)
+    if tag not in rels and "*" not in rels:
+        sys.stderr.write("release not found\\n")
+        sys.exit(1)
+    sys.stdout.write(json.dumps(rels.get(tag, rels.get("*"))))
+elif sub == ["release", "upload"]:
+    if {str(capture)!r}:
+        cap_dir = Path({str(capture)!r}) / args[2]
+        cap_dir.mkdir(parents=True, exist_ok=True)
+        for src in (a for a in args[3:] if not a.startswith("-")):
+            shutil.copy2(src, cap_dir / Path(src).name)
+elif sub == ["release", "download"]:
+    name, dest = args[args.index("-p") + 1], Path(args[args.index("-D") + 1])
+    dest.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(dls[name], dest / name)
+elif sub not in (["release", "create"], ["release", "edit"]):
     sys.exit(2)
 """)
 
@@ -133,7 +154,7 @@ class PublishRawdataTests(unittest.TestCase):
                 dl_out = Path(dl_a[dl_a.index("-o") + 1])
                 self.assertEqual((dl_call["subcmd"], dl_a[dl_a.index("-s") + 1], dl_a[dl_a.index("--version") + 1], dl_a[dl_a.index("--patch") + 1], dl_a[dl_a.index("-f") + 1]), ("dl", server, version, patch, flt))
                 self.assertEqual((x_call["subcmd"], x_a[x_a.index("-s") + 1], Path(x_a[x_a.index("-i") + 1]), Path(x_a[x_a.index("--catalog") + 1])), ("x", server, dl_out, dl_out / cat_rel))
-                with zipfile.ZipFile(cap / "rawdata.zip") as zf:
+                with zipfile.ZipFile(cap / tag / "rawdata.zip") as zf:
                     names = zf.namelist()
                     self.assertIsNone(zf.testzip())
                     self.assertEqual((names, zf.read("rawdata/260317.wlt")), (sorted(names), b"wlt-metadata-file"))
@@ -194,6 +215,74 @@ class PublishRawdataTests(unittest.TestCase):
                 with mock.patch.dict(os.environ, {"RUNNER_TEMP": tmp}), self.assertRaises(exc_type):
                     publish_rawdata.publish_rawdata(**args)
                 self.assertEqual([c["argv"][:2] for c in read_jsonl(gh_log)], [["release", "view"]])
+
+    def test_latest_release_sync_create_reuse_backfill_skip_force_and_errors(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            a_src, r_src, stale_a = root / "assets.zip", root / "rawdata.zip", root / "stale" / "assets.zip"
+            a_src.write_bytes(b"real-assets-bytes")
+            r_src.write_bytes(b"real-rawdata-bytes")
+            stale_a.parent.mkdir()
+            stale_a.write_bytes(b"stale-assets-bytes")
+            a_dig, r_dig = publish_rawdata.file_digest(a_src), publish_rawdata.file_digest(r_src)
+            v_tag, l_tag = "japan-1.76.490871-r99_test", "japan-latest"
+            v_full = {"isDraft": False, "assets": [{"name": "assets.zip", "state": "uploaded", "digest": a_dig}, {"name": "rawdata.zip", "state": "uploaded", "digest": r_dig}]}
+            l_synced = {"isDraft": False, "body": "* Version: 1.76.490871-r99_test", "assets": v_full["assets"]}
+
+            # 1. Backfill missing latest release: downloads both from versioned tag, creates with --verify-tag --latest=false, uploads both.
+            s1 = root / "s1"
+            s1.mkdir()
+            cap1 = s1 / "cap"
+            gh_log, dump_log, args = self._setup(s1, gh_kw=dict(releases={v_tag: v_full}, dl_sources={"assets.zip": a_src, "rawdata.zip": r_src}, capture=cap1), latest_tag=l_tag, assets_zip=str(stale_a))
+            with mock.patch.dict(os.environ, {"RUNNER_TEMP": str(s1)}), mock.patch("sys.stdout", new_callable=io.StringIO):
+                self.assertTrue(publish_rawdata.publish_rawdata(**args))
+            self.assertEqual(read_jsonl(dump_log), [])
+            cmds = [c["argv"] for c in read_jsonl(gh_log)]
+            self.assertEqual([c[:2] for c in cmds], [["release", "view"], ["release", "view"], ["release", "download"], ["release", "download"], ["release", "create"], ["release", "upload"]])
+            self.assertEqual(cmds[4], ["release", "create", l_tag, "--verify-tag", "--latest=false", "--title", "japan latest", "--notes", "* Version: 1.76.490871-r99_test"])
+            self.assertEqual((cmds[5][:3], sorted(Path(p).name for p in cmds[5][3:-1]), cmds[5][-1]), (["release", "upload", l_tag], ["assets.zip", "rawdata.zip"], "--clobber"))
+            self.assertEqual((cap1 / l_tag / "assets.zip").read_bytes(), b"real-assets-bytes")
+
+            # 2. Already synced -> skips with only 2 view calls.
+            s2 = root / "s2"
+            s2.mkdir()
+            gh_log, dump_log, args = self._setup(s2, gh_kw=dict(releases={v_tag: v_full, l_tag: l_synced}), latest_tag=l_tag, assets_zip=str(a_src))
+            with mock.patch.dict(os.environ, {"RUNNER_TEMP": str(s2)}), mock.patch("sys.stdout", new_callable=io.StringIO):
+                self.assertFalse(publish_rawdata.publish_rawdata(**args))
+            self.assertEqual(([c["argv"][:2] for c in read_jsonl(gh_log)], read_jsonl(dump_log)), ([["release", "view"], ["release", "view"]], []))
+
+            # 3. New release (or force on synced latest) with matching local assets.zip -> reuses both local files without gh release download.
+            for label, v_rel, l_rel, force_flag, expect_ops in (
+                ("new", {"isDraft": False, "assets": [{"name": "assets.zip", "state": "uploaded", "digest": a_dig}]},
+                 {"isDraft": False, "body": "* Version: old", "assets": []}, False,
+                 [["release", "view"], ["release", "upload"], ["release", "view"], ["release", "edit"], ["release", "upload"]]),
+                ("force_synced", v_full, l_synced, True,
+                 [["release", "view"], ["release", "upload"], ["release", "view"], ["release", "upload"]]),
+            ):
+                with self.subTest(case=label):
+                    s3 = root / f"s3_{label}"
+                    s3.mkdir()
+                    gh_log, _, args = self._setup(s3, gh_kw=dict(releases={v_tag: v_rel, l_tag: l_rel}), latest_tag=l_tag, assets_zip=str(a_src), force=force_flag)
+                    with mock.patch.dict(os.environ, {"RUNNER_TEMP": str(s3)}), mock.patch("sys.stdout", new_callable=io.StringIO):
+                        self.assertTrue(publish_rawdata.publish_rawdata(**args))
+                    cmds = [c["argv"] for c in read_jsonl(gh_log)]
+                    self.assertEqual([c[:2] for c in cmds], expect_ops)
+                    self.assertEqual(sorted(Path(p).name for p in cmds[-1][3:-1]), ["assets.zip", "rawdata.zip"])
+                    if label == "new":
+                        self.assertEqual(cmds[3], ["release", "edit", l_tag, "--draft=false", "--latest=false", "--title", "japan latest", "--notes", "* Version: 1.76.490871-r99_test"])
+
+            # 4. Non-404 error on latest view or missing assets.zip digest on versioned tag -> aborts without create/upload.
+            for label, gh_kw in (
+                ("api_error", dict(releases={v_tag: v_full}, errors={l_tag: (1, "HTTP 500 internal error")})),
+                ("missing_assets_digest", dict(releases={v_tag: {"isDraft": False, "assets": [{"name": "rawdata.zip", "state": "uploaded", "digest": r_dig}]}})),
+            ):
+                with self.subTest(case=label):
+                    se = root / label
+                    se.mkdir()
+                    gh_log, _, args = self._setup(se, gh_kw=gh_kw, latest_tag=l_tag)
+                    with mock.patch.dict(os.environ, {"RUNNER_TEMP": str(se)}), mock.patch("sys.stdout", new_callable=io.StringIO), self.assertRaises(RuntimeError):
+                        publish_rawdata.publish_rawdata(**args)
+                    self.assertTrue(all(c["argv"][:2] == ["release", "view"] for c in read_jsonl(gh_log)))
 
 
 if __name__ == "__main__":

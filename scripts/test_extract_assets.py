@@ -177,9 +177,11 @@ class WorkflowContractTests(unittest.TestCase):
         step = content[p["Publish rawdata"]:]
         for tok in ("if: steps.version.outputs.version != ''", "scripts/publish_rawdata.py",
                     "RAWDATA_DOWNLOAD_FILTER: ${{ inputs.rawdata_download_filter }}",
+                    "LATEST_TAG: ${{ inputs.server }}-latest",
+                    '--latest-tag "$LATEST_TAG"', '--assets-zip "$RUNNER_TEMP/assets.zip"',
                     "FORCE_UPDATE: ${{ inputs.force_update }}", "GH_TOKEN: ${{ github.token }}"):
             self.assertIn(tok, step)
-        for forbidden in ("assets.zip", "key_tool", "GITHUB_WORKSPACE/data"):
+        for forbidden in ("key_tool", "GITHUB_WORKSPACE/data"):
             self.assertNotIn(forbidden, step)
 
     def test_exactly_one_workflow_per_server(self) -> None:
