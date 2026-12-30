@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import base64
+import fnmatch
 import io
 import json
 import os
@@ -137,6 +138,56 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn("actionlint", content)
         self.assertIn("compileall", content)
         self.assertIn("unittest discover -s scripts", content)
+
+    def test_rawdata_download_filter_contracts(self) -> None:
+        cases = [
+            ("japan", "TableBundles/{TableCatalog.bytes,*.zip}",
+             ["TableBundles/TableCatalog.bytes", "TableBundles/*.zip"],
+             ["TableBundles/TableCatalog.bytes", "TableBundles/TablePatchPack_GroundGrid_1.zip",
+              "TableBundles/TablePack_FutureRawdata.zip"],
+             ["TableBundles/ExcelDB.db", "Catalog/TableBundles/TableCatalog.bytes",
+              "Preload/TableBundles/TablePatchPack_GroundGrid_1.zip"]),
+            ("global", "{Catalog/TableBundles/TableCatalog.bytes,{Preload,GameData}/TableBundles/*.zip}",
+             ["Catalog/TableBundles/TableCatalog.bytes", "Preload/TableBundles/*.zip", "GameData/TableBundles/*.zip"],
+             ["Catalog/TableBundles/TableCatalog.bytes", "Preload/TableBundles/TablePatchPack_GroundGrid_1.zip",
+              "GameData/TableBundles/TablePatchPack_RootMotion_1.zip"],
+             ["TableBundles/TableCatalog.bytes", "Preload/TableBundles/ExcelDB.db",
+              "GameData/TableBundles/TableCatalog.bytes"]),
+        ]
+        for server, expected_raw, expected_expanded, good, bad in cases:
+            with self.subTest(server=server):
+                text = (REPO_ROOT / f".github/workflows/{server}.yml").read_text(encoding="utf-8")
+                match = re.search(r'(?m)^\s*rawdata_download_filter:\s*"([^"]+)"\s*$', text)
+                self.assertIsNotNone(match)
+                self.assertEqual(match.group(1), expected_raw)
+                expanded = expand_braces(match.group(1))
+                self.assertEqual(expanded, expected_expanded)
+                for s in good:
+                    self.assertTrue(any(fnmatch.fnmatchcase(s, p) for p in expanded), s)
+                for s in bad:
+                    self.assertFalse(any(fnmatch.fnmatchcase(s, p) for p in expanded), s)
+
+    def test_update_server_workflow_publish_rawdata_order_and_isolation(self) -> None:
+        content = (REPO_ROOT / ".github/workflows/update-server.yml").read_text(encoding="utf-8")
+        self.assertRegex(content, r"(?m)^\s*rawdata_download_filter:\n\s+type:\s*string\n\s+required:\s*true\s*$")
+        p = {n: content.index(f"- name: {n}") for n in (
+            "Create release archive", "Create GitHub release", "Create version pull request", "Publish rawdata")}
+        self.assertTrue(p["Create release archive"] < p["Create GitHub release"] < p["Publish rawdata"])
+        self.assertLess(p["Create version pull request"], p["Publish rawdata"])
+        step = content[p["Publish rawdata"]:]
+        for tok in ("if: steps.version.outputs.version != ''", "scripts/publish_rawdata.py",
+                    "RAWDATA_DOWNLOAD_FILTER: ${{ inputs.rawdata_download_filter }}",
+                    "FORCE_UPDATE: ${{ inputs.force_update }}", "GH_TOKEN: ${{ github.token }}"):
+            self.assertIn(tok, step)
+        for forbidden in ("assets.zip", "key_tool", "GITHUB_WORKSPACE/data"):
+            self.assertNotIn(forbidden, step)
+
+    def test_exactly_one_workflow_per_server(self) -> None:
+        files = sorted(p for p in (REPO_ROOT / ".github/workflows").iterdir() if p.suffix in {".yml", ".yaml"})
+        for server in ("japan", "global"):
+            with self.subTest(server=server):
+                hits = [p.name for p in files if re.search(rf"(?m)^\s*server:\s*{re.escape(server)}\s*$", p.read_text())]
+                self.assertEqual(hits, [f"{server}.yml"])
 
 
 class SecretHygieneTests(unittest.TestCase):
