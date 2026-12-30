@@ -129,9 +129,18 @@ class WorkflowContractTests(unittest.TestCase):
         content = (REPO_ROOT / ".github/workflows/update-server.yml").read_text(
             encoding="utf-8"
         )
+        extract_pos = content.index("- name: Extract assets")
         archive_pos = content.index("- name: Create release archive")
         split_pos = content.index("- name: Split oversized JSON files")
+        self.assertLess(extract_pos, archive_pos)
         self.assertLess(archive_pos, split_pos)
+        extract_step = content[extract_pos:archive_pos]
+        for tok in (
+            "scripts/extract_assets.py",
+            "PATCH: ${{ steps.version.outputs.patch }}",
+            '--patch "$PATCH"',
+        ):
+            self.assertIn(tok, extract_step)
 
     def test_ci_workflow_runs_python_unit_tests_offline(self) -> None:
         content = (REPO_ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
@@ -487,6 +496,11 @@ else:
                     )
                 # Unrelated file outside extracted stems must remain untouched.
                 (output_dir / "README.md").write_text("keep", encoding="utf-8")
+                # Seed an older manifest that must be replaced on extraction.
+                (output_dir / "manifest.json").write_text(
+                    '{"format":1,"kind":"assets","region":"old","client":"0.0.0","revision":"stale"}\n',
+                    encoding="utf-8",
+                )
 
                 invocations_log = root / "invocations.jsonl"
                 fake_dumper = root / "assets-dumper"
@@ -510,7 +524,11 @@ print(json.dumps({{"key": {self.raw_key.hex()!r}}}))
                     def __exit__(self, *args: object) -> None:
                         self.close()
 
-                def run_cli(generation: str, oversized: bool = False) -> None:
+                version = "1.75.479435" if server == "japan" else "1.96.484093"
+                patch_gen1 = "r99_patch1" if server == "japan" else "1823"
+                patch_gen2 = "r99_patch2" if server == "japan" else "1824"
+
+                def run_cli(generation: str, *, patch: str, oversized: bool = False) -> None:
                     env_updates = {
                         "RUNNER_TEMP": str(runner_temp),
                         "TEST_GENERATION": generation,
@@ -521,7 +539,9 @@ print(json.dumps({{"key": {self.raw_key.hex()!r}}}))
                         "--server",
                         server,
                         "--version",
-                        "1.75.479435" if server == "japan" else "1.96.484093",
+                        version,
+                        "--patch",
+                        patch,
                         "--download-dir",
                         str(download_dir),
                         "--output-dir",
@@ -544,9 +564,35 @@ print(json.dumps({{"key": {self.raw_key.hex()!r}}}))
                         extract_assets.main()
 
                 # First extraction run.
-                run_cli("gen1", oversized=False)
-                # Second successive extraction run with oversized battle DB table.
-                run_cli("gen2", oversized=True)
+                run_cli("gen1", patch=patch_gen1, oversized=False)
+                manifest_gen1 = json.loads(
+                    (output_dir / "manifest.json").read_text(encoding="utf-8")
+                )
+                self.assertIs(type(manifest_gen1["format"]), int)
+                self.assertEqual(
+                    manifest_gen1,
+                    {
+                        "format": 1,
+                        "kind": "assets",
+                        "region": server,
+                        "client": version,
+                        "revision": patch_gen1,
+                    },
+                )
+                # Second successive extraction run with oversized battle DB table and new patch.
+                run_cli("gen2", patch=patch_gen2, oversized=True)
+                expected_manifest = {
+                    "format": 1,
+                    "kind": "assets",
+                    "region": server,
+                    "client": version,
+                    "revision": patch_gen2,
+                }
+                manifest_gen2 = json.loads(
+                    (output_dir / "manifest.json").read_text(encoding="utf-8")
+                )
+                self.assertIs(type(manifest_gen2["format"]), int)
+                self.assertEqual(manifest_gen2, expected_manifest)
 
                 # Verify CLI invocations: --key-stdin for encrypted, no key for plain, never -k or secret in argv.
                 records = [
@@ -625,6 +671,9 @@ print(json.dumps({{"key": {self.raw_key.hex()!r}}}))
 
                 with zipfile.ZipFile(archive_path) as zf:
                     archived = set(zf.namelist())
+                    archived_manifest = json.loads(zf.read("manifest.json"))
+                self.assertIn("manifest.json", archived)
+                self.assertEqual(archived_manifest, expected_manifest)
                 self.assertIn("Excel/characterdialogemojiexceltable.json", archived)
                 self.assertIn("ExcelDB/CharacterDialogEmojiExcel.json", archived)
                 self.assertIn("Excel/gachaselectpickupgroupexceltable.json", archived)
@@ -667,11 +716,48 @@ print(json.dumps({{"key": {self.raw_key.hex()!r}}}))
                     )
                 self.assertEqual(recombined, original_items)
 
-                # Both same-named Excel and ExcelDB files survive split step untouched.
+                # Both same-named Excel and ExcelDB files and manifest.json survive split step untouched.
+                self.assertEqual(
+                    json.loads((output_dir / "manifest.json").read_text(encoding="utf-8")),
+                    expected_manifest,
+                )
                 self.assertTrue((output_dir / "Excel/characterdialogemojiexceltable.json").is_file())
                 self.assertTrue((output_dir / "ExcelDB/CharacterDialogEmojiExcel.json").is_file())
                 self.assertTrue((output_dir / "Excel/gachaselectpickupgroupexceltable.json").is_file())
                 self.assertTrue((output_dir / "ExcelDB/GachaSelectPickupGroupExcel.json").is_file())
+
+    def test_extract_assets_requires_valid_patch(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            base_argv = [
+                "extract_assets.py",
+                "--server",
+                "japan",
+                "--version",
+                "1.76.490871",
+                "--download-dir",
+                str(root / "downloads"),
+                "--output-dir",
+                str(root / "data"),
+                "--assets-dumper",
+                str(root / "assets-dumper"),
+                "--key-tool",
+                str(root / "key-tool"),
+            ]
+            with (
+                mock.patch.object(sys, "argv", base_argv),
+                mock.patch("sys.stderr", new_callable=io.StringIO),
+                self.assertRaises(SystemExit) as ctx,
+            ):
+                extract_assets.main()
+            self.assertNotEqual(ctx.exception.code, 0)
+
+            with (
+                mock.patch.object(sys, "argv", [*base_argv, "--patch", "bad/patch"]),
+                self.assertRaises(ValueError),
+            ):
+                extract_assets.main()
+            self.assertFalse((root / "data" / "manifest.json").exists())
 
 
 if __name__ == "__main__":
